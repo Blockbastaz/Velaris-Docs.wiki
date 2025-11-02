@@ -22,20 +22,6 @@ Derzeit ist **Citybuild** der primäre Spielmodus. Die Systeme sind auf Langlebi
 
 ---
 
-## Hauptfunktionen
-
-| Feature                | Kurzbeschreibung                                                            |
-| ---------------------- | ---------------------------------------------------------------------------- |
-| **Citybuild**          | Klassisches Citybuild mit moderner Wirtschaft und Spielmechaniken           |
-| **Spieler-Upgrades**   | Upgrade-System zur Verbesserung von Einkommen und Komfort                   |
-| **Navigator**          | Einfaches Teleport-/Schnellzugriffs-System                                  |
-| **Währungen**          | Drei Währungen: Geld, Credits, Galaxy Chips                                 |
-| **Arena / PvP**        | PvP-Arena mit einem Versicherungs- und Belohnungssystem                     |
-| **AFK-System**         | AFK-Belohnungen, klar definierte Regeln                                     |
-| **Support (Discord)**  | Support durch echte Supporter und Community-Hilfe                           |
-
----
-
 ## Community & Support
 
 Für Fragen, Support oder Team-Anfragen nutze bitte unseren Discord: dort erhältst du Hilfe von echten Support-Mitgliedern. Die Community organisiert zudem Events und Tauschbörsen.
@@ -49,34 +35,13 @@ Für Fragen, Support oder Team-Anfragen nutze bitte unseren Discord: dort erhäl
 - Instagram: `#`  
 - YouTube: `#`  
 - Twitch: `#`
-
-(Ersetze die `#`-Links mit deinen tatsächlichen Social-URLs.)
-
----
-
-## Wiki-Übersicht
-
-Dieses Wiki ist die zentrale Anlaufstelle für Spieler. Beginne mit den Grundlagenseiten:
-
-| Bereich | Ziel / Inhalt |
-| ------- | ------------- |
-| [Commands](./Commands) | Übersicht aller spielrelevanten Befehle (Kategorie: Navigator, Enderchest, Allgemein) |
-| [Player Upgrades](./Player-Upgrades) | Alle verfügbaren Upgrades, Kosten & Effekte |
-| [Navigator](./Navigator) | Erklärung des Navigators und alle zugehörigen Commands |
-| [Enderchest](./Enderchest) | Funktionen, Berechtigungen und Commands zur Enderchest |
-| [General Commands](./General-Commands) | Allgemeine Spielerbefehle (Chat, Teleport, Settings usw.) |
-| [Ranks](./Ranks) | Ränge, Vorteile und Rang-Vergleich |
-| [AFK System](./AFK-System) | Regeln, Belohnungen und Einschränkungen |
-| [Currencies](./Currencies) | Geld, Credits, Galaxy Chips – Verwendung & Tauschen |
-| [Arena](./Arena) | PvP/Arena Regeln, Belohnungen und das Versicherungssystem |
-
 ---
 
 ## Erste Schritte für neue Spieler
 
 1. Verbinde dich mit `avenox.eu`.  
 2. Öffne das Wiki und lese die Seiten **Commands** und **Navigator**.  
-3. Tritt dem Discord bei, um Support und Community-Events zu finden.  
+3. Tritt dem [Discord](https://discord.gg/W7bgfrtpYJ) bei, um Support und Community-Events zu finden.  
 4. Starte mit einem kleinen Bauprojekt oder Job, um Economy-Mechaniken kennenzulernen.
 
 ---
