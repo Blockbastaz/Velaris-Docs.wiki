@@ -1,6 +1,6 @@
 # Avenox Wiki
 
-![Avenox Logo](https://github.com/DEINUSERNAME/DEINREPO/raw/main/icon.png)
+![Avenox Logo](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Logo.png)
 
 <p align="center">
   <a href="https://avenox.eu"><img src="https://img.shields.io/badge/Server-Avenox.eu-2b8a3e?style=for-the-badge" alt="Avenox.eu"></a>
