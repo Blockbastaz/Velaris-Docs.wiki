@@ -127,17 +127,17 @@ Bleibe auf dem Laufenden über Updates, Events und Clips:
 Dieses Wiki dient als offizielle Dokumentation für alle Spieler auf Avenox.
 Hier findest du Informationen zu Befehlen, Jobs, Systemen und Spielmechaniken.
 
-| Bereich                                  | Inhalt                                              |
-| ---------------------------------------- | --------------------------------------------------- |
-| [[Commands](https://chatgpt.com/c/Commands)](./Commands)                   | Übersicht aller wichtigen Befehle für Spieler       |
-| [[Spieler Upgrades](https://chatgpt.com/c/Player-Upgrades)](./Player-Upgrades)    | Erklärung aller verfügbaren Upgrades                |
-| [[Navigator](https://chatgpt.com/c/Navigator)](./Navigator)                 | Beschreibung des Navigationssystems und der Befehle |
-| [[Enderchest](https://chatgpt.com/c/Enderchest)](./Enderchest)               | Erklärung der Enderchest-Funktion                   |
-| [[Allgemeine Befehle](https://chatgpt.com/c/General-Commands)](./General-Commands) | Befehle, die jedem Spieler zur Verfügung stehen     |
-| [[Ränge](https://chatgpt.com/c/Ranks)](./Ranks)                         | Rangsystem, Vorteile und Übersicht                  |
-| [[AFK-Bereich](https://chatgpt.com/c/AFK-System)](./AFK-System)              | AFK-Belohnungen und Mechanik                        |
-| [[Währungen](https://chatgpt.com/c/Currencies)](./Currencies)                | Geld, Credits und Galaxy Chips im Detail            |
-| [[Arena](https://chatgpt.com/c/Arena)](./Arena)                         | PvP-System, Belohnungen und Versicherung            |
+* | Bereich                                  | Inhalt                                              |
+* | ---------------------------------------- | --------------------------------------------------- |
+* | [[Commands](https://chatgpt.com/c/Commands)](./Commands)                   | Übersicht aller wichtigen Befehle für Spieler       |
+* | [[Spieler Upgrades](https://chatgpt.com/c/Player-Upgrades)](./Player-Upgrades)    | Erklärung aller verfügbaren Upgrades                |
+* | [[Navigator](https://chatgpt.com/c/Navigator)](./Navigator)                 | Beschreibung des Navigationssystems und der Befehle |
+* | [[Enderchest](https://chatgpt.com/c/Enderchest)](./Enderchest)               | Erklärung der Enderchest-Funktion                   |
+* | [[Allgemeine Befehle](https://chatgpt.com/c/General-Commands)](./General-Commands) | Befehle, die jedem Spieler zur Verfügung stehen     |
+* | [[Ränge](https://chatgpt.com/c/Ranks)](./Ranks)                         | Rangsystem, Vorteile und Übersicht                  |
+* | [[AFK-Bereich](https://chatgpt.com/c/AFK-System)](./AFK-System)              | AFK-Belohnungen und Mechanik                        |
+* | [[Währungen](https://chatgpt.com/c/Currencies)](./Currencies)                | Geld, Credits und Galaxy Chips im Detail            |
+* | [[Arena](https://chatgpt.com/c/Arena)](./Arena)                         | PvP-System, Belohnungen und Versicherung            |
 
 ---
 
