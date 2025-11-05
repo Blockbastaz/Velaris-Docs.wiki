@@ -1,6 +1,6 @@
 # Commands
 
-Auf unserem Server stehen dir verschiedene Commands zur Verfügung, um dich schneller zurechtzufinden und zu navigieren.
+Auf unserem Server stehen dir verschiedene Commands zur Verfügung, hier ist eine Auflistung.
 
 ---
 
