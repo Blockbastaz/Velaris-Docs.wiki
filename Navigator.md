@@ -29,7 +29,5 @@ Im Navigator findest du aktuell folgende Spielmodi:
   Der Hauptmodus des Servers.
 
 - **Placeholder**  
-  Reservierter Platz für zukünftige Spielmodi.
 
 - **Placeholder**  
-  Reservierter Platz für zukünftige Spielmodi.
