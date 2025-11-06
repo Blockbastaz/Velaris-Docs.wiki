@@ -14,7 +14,7 @@ Zeigt dir eine **Liste aller verfügbaren Server**, mit denen du dich verbinden 
 
 ---
 
-## `[/navigator](https://github.com/Blockbastaz/Avenox-Docs/wiki/Navigator)`
+## `/[navigator](https://github.com/Blockbastaz/Avenox-Docs/wiki/Navigator)`
 Öffnet das **Navigator-Menü**, das du auch über den **Navigator im Inventar** aufrufen kannst.  
 Im Menü kannst du zwischen verschiedenen **Spielmodi** wechseln.
 
