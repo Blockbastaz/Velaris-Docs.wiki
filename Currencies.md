@@ -1,4 +1,4 @@
-# Credits
+# Currencies
 
 Hier findest du eine kurze Erklärung zu den **Währungen** auf unserem Server.
 
