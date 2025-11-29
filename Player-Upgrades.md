@@ -15,12 +15,12 @@ Erhöht das **Trichter-Limit** auf deinem Plot. Dadurch kannst du mehr Trichter 
 ---
 
 ## `Enderchest erweitern`
-Fügt deiner Enderchest **weitere Seiten** hinzu. Perfekt, wenn dir der Platz ausgeht.
+Fügt deiner Enderchest **weitere Seiten** hinzufügen. Perfekt, wenn dir der Platz ausgeht.
 
 ---
 
 ## `Mob-Limit erhöhen`
-Erhöht, wie viele Mobs deine **Spawner gleichzeitig spawnen** dürfen. Das macht Farmen schneller und effektiver.
+Erhöht, wie viele Mobs deine **Spawner gleichzeitig spawnen** können. Das macht Farmen schneller und effektiver.
 
 ---
 
