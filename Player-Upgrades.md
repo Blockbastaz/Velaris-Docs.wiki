@@ -1,4 +1,4 @@
-# Commands
+# Functionen
 
 Hier findest du eine kurze Erklärung zu den **Upgrade-NPC Upgrades** – im gleichen Stil wie dein Wiki.
 
