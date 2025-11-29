@@ -9,8 +9,8 @@ Teleportiert dich direkt zum **Spawn**.
 
 ---
 
-## `/server`
-Zeigt dir eine **Liste aller verfügbaren Server**, mit denen du dich verbinden kannst.
+## `/lobby`
+Teleportiert dich in die **Lobby**.
 
 ---
 
