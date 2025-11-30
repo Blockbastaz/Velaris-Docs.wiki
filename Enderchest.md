@@ -6,6 +6,7 @@ Hier findest du eine kurze Erklärung zur **Enderchest** und wie du sie über da
 ## `/enderchest`
 Öffnet deine **eigene Enderchest** direkt, ohne dass du eine Endertruhe platzieren musst.
 
+>![Enderchest](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Enderchest%20Men%C3%BC.png)
 ---
 
 ## `/enderchest <Spieler>`
