@@ -15,7 +15,7 @@ Erhöht das **Trichter-Limit** auf deinem Plot. Dadurch kannst du mehr Trichter 
 ---
 
 ## `Enderchest erweitern`
-Fügt deiner Enderchest **weitere Seiten** hinzufügen. Perfekt, wenn dir der Platz ausgeht.
+Fügt deiner [Enderchest](https://github.com/Blockbastaz/Avenox-Docs/wiki/Enderchest) **weitere Seiten** hinzufügen. Perfekt, wenn dir der Platz ausgeht.
 
 ---
 
