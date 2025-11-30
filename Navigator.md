@@ -16,7 +16,7 @@ Der Navigator kann auf zwei Arten geöffnet werden:
    Von Anfang an befindet sich ein Item in deinem Inventar, mit dem du den Navigator ebenfalls öffnen kannst.  
    Du kannst selbst entscheiden, welche Methode du verwenden möchtest.
 
-> [Navigator.png](Navigator.png)
+> Screenshoot einfügen
 
 ---
 
