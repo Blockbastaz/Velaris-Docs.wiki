@@ -16,7 +16,7 @@ Damit kannst du die **Enderchest eines anderen Spielers** öffnen.
 ---
 
 ## `Enderchest erweitern`
-Im **Upgrade-Menü** kannst du deine Enderchest erweitern:
+Im **[Upgrade-Menü](https://github.com/Blockbastaz/Avenox-Docs/wiki/Player-Upgrades)** kannst du deine Enderchest erweitern:
 - Fügt **weitere Seiten** hinzu, damit du mehr Items speichern kannst.
 - Jedes Upgrade erhöht die Anzahl der Seiten.
 - Du kannst sehen, welche Upgrades du bereits gekauft hast unter **Informationen**.
