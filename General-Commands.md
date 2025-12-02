@@ -25,7 +25,7 @@ Im Menü kannst du zwischen verschiedenen **Spielmodi** wechseln.
 
 ---
 
-## `/[enderchest](Enderchest)`
+## `/[enderchest](https://github.com/Blockbastaz/Avenox-Docs/wiki/Enderchest)`
 Öffnet deine **Eigene Enderchest** direkt, ohne dass du eine Endertruhe platzieren musst.
 
 ---
