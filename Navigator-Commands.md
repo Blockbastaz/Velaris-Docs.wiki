@@ -5,7 +5,7 @@ Hier findest du eine kurze Erklärung zum **Navigator** und wie er funktioniert.
 
 ## `Navigator öffnen`
 - Halte das **Navigator-Item** in der Hand.
-- **Rechtsklick**, um das **Navigator-Menü** zu öffnen.
+- **Rechtsklick**, um das **Navigator-Menü** zu öffnen.![alt](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Navigator%20Klicked.png)
 
 ---
 
