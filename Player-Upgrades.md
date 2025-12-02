@@ -1,7 +1,7 @@
 # Functionen
 
-Hier findest du eine kurze Erklärung zu den **Upgrade-NPC Upgrades** – im gleichen Stil wie dein Wiki.
-
+Hier findest du eine kurze Erklärung zu den **Upgrade-NPC Upgrades**
+![alt](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Upgrade%20Men%C3%BC.png)
 ---
 
 ## `Weiter Plots freischalten`
