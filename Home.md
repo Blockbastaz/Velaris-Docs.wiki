@@ -30,7 +30,7 @@ Für Fragen, Support oder Team-Anfragen nutze bitte unseren Discord: dort erhäl
 
 ## Social Media (Platzhalter)
 
-- Discord: `https://discord.gg/3NB3nQtwtW`  
+- Discord: `#`  
 - TikTok: `#`  
 - Instagram: `#`  
 - YouTube: `#`  
