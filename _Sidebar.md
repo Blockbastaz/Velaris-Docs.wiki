@@ -5,7 +5,7 @@
 - [Server Overview](./Server-Overview)
 
 ### ⚙️ Spielsysteme
-- [Player Upgrades](./Player-Upgrades)
+- [Ränge](./Ränge)
 - [AFK-System](./AFK-System)
 - [Currencies](./Currencies)
 
