@@ -2,5 +2,5 @@
 
 ### 🏠 Allgemein
 - [Home](./Home)
-- [Server Overview](./Server-Overview)
+- [Commands](./Commands)
 - [Ränge](./Ränge)
