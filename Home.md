@@ -1,14 +1,14 @@
-# Avenox Wiki
+# Zavion Wiki
 
 ![Zavion Logo](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Logo.png)
 
 <p align="center">
-  <a href="https://Zavion.de"><img src="https://img.shields.io/badge/Server-Zavion.de-2b8a3e?style=for-the-badge" alt="Zavion.de"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="#"><img src="https://img.shields.io/badge/TikTok-@Zavion-black?style=for-the-badge&logo=tiktok" alt="TikTok"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-@Zavion-E4405F?style=for-the-badge&logo=instagram" alt="Instagram"></a>
-  <a href="#"><img src="https://img.shields.io/badge/YouTube-Zavion-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Twitch-Zavion-9146FF?style=for-the-badge&logo=twitch" alt="Twitch"></a>
+  <a href="https://Zavion.de">
+    <img src="https://img.shields.io/badge/Server-Zavion.de-2b8a3e?style=for-the-badge" alt="Zavion.de">
+  </a>
+  <a href="https://discord.gg/3NB3nQtwtW">
+    <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  </a>
 </p>
 
 ---
@@ -16,36 +16,89 @@
 ## Überblick
 
 **Zavion** ist ein Minecraft-Netzwerk mit Schwerpunkt auf **Citybuild**.  
-Baue dein Grundstück, wirtschaften, verbessere deine Ausrüstung und spiele gemeinsam mit einer aktiven Community.
+Baue dein Grundstück, verdiene Geld, verbessere deine Ausrüstung und spiele gemeinsam mit anderen Spielern.
 
-Derzeit ist **Citybuild** der primäre Spielmodus. Die Systeme sind auf Langlebigkeit, Balance und Spielerfahrung ausgelegt.
+Derzeit ist **Citybuild** der primäre Spielmodus.
+
+---
+
+## Schnellstart
+
+1. Verbinde dich mit:
+   `Zavion.de`
+
+2. Nutze wichtige Commands:
+   - `/spawn`
+   - `/navigator`
+   - `/enderchest`
+
+3. Verdiene Geld durch:
+   - Farmen
+   - Quests
+
+4. Nutze Server-Systeme:
+   - AFK-Arena
+   - PvP-Arena
+   - Upgrades
+
+5. Tritt dem Discord bei:
+   https://discord.gg/3NB3nQtwtW  
+
+---
+
+## Navigation
+
+- [Commands](Commands)
+- [Navigator](Navigator)
+- [AFK-Arena](AFK-Arena)
+- [Currencies](Currencies)
+- [Enderchest](Enderchest)
+- [PvP-Arena](PvP-Arena)
+
+---
+
+## Systeme
+
+### AFK-Arena
+Verdiene automatisch **Galaxy-Chips**, indem du AFK bist.  
+Je nach Rang erhältst du unterschiedlich viele Chips pro Minute.
+
+---
+
+### Währungen
+
+- **Coins** → normale Währung  
+- **Galaxy-Chips** → Premium-Währung (AFK-Arena oder Kauf)
+
+---
+
+### PvP-Arena
+
+- Kämpfe gegen andere Spieler  
+- Sammle Punkte und Level  
+- Nutze eine Versicherung, um Items zu schützen  
+
+---
+
+### Enderchest
+
+- `/enderchest` → Zugriff von überall  
+- Erweiterbar durch Upgrades  
 
 ---
 
 ## Community & Support
 
-Für Fragen, Support oder Team-Anfragen nutze bitte unseren Discord: dort erhältst du Hilfe von echten Support-Mitgliedern. Die Community organisiert zudem Events und Tauschbörsen.
+Für Support oder Fragen nutze den Discord:  
+https://discord.gg/3NB3nQtwtW  
 
 ---
 
-## Social Media (Platzhalter)
+## Hinweis
 
-- Discord: `#`  
-- TikTok: `#`  
-- Instagram: `#`  
-- YouTube: `#`  
-- Twitch: `#`
----
-
-## Erste Schritte für neue Spieler
-
-1. Verbinde dich mit `Zavion.de`.  
-2. Öffne das Wiki und lese die Seiten **Commands** und **Navigator**.  
-3. Tritt dem [Discord](https://discord.gg/3NB3nQtwtW) bei, um Support und Community-Events zu finden.  
-4. Starte mit einem kleinen Bauprojekt oder Job, um Economy-Mechaniken kennenzulernen.
+Dieses Wiki richtet sich an Spieler.  
+Technische oder Entwickler-Infos sind hier nicht enthalten.
 
 ---
 
 © Zavion.de — Offizielles Citybuild-Netzwerk
-
-> Hinweis: Dieses Wiki richtet sich an Spieler. Technische oder Entwickler-Infos sind hier nicht enthalten.
