@@ -1,103 +1,186 @@
-# Zavion Wiki
+# 🏠 Startseite
 
-![Zavion Logo](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Logo.png)
+Willkommen im offiziellen **Zavion Wiki**.
 
-<p align="center">
-  <a href="https://Zavion.de">
-    <img src="https://img.shields.io/badge/Server-Zavion.de-2b8a3e?style=for-the-badge" alt="Zavion.de">
-  </a>
-  <a href="https://discord.gg/3NB3nQtwtW">
-    <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-  </a>
-</p>
+**Zavion** ist ein Minecraft-Netzwerk mit Fokus auf **Citybuild**, Wirtschaft und langfristige Progression.  
+Dieses Wiki hilft dir, alle Systeme, Commands und Mechaniken schnell zu verstehen.
 
 ---
 
-## Überblick
+## 📌 Überblick
 
-**Zavion** ist ein Minecraft-Netzwerk mit Schwerpunkt auf **Citybuild**.  
-Baue dein Grundstück, verdiene Geld, verbessere deine Ausrüstung und spiele gemeinsam mit anderen Spielern.
+Auf Zavion kannst du:
 
-Derzeit ist **Citybuild** der primäre Spielmodus.
-
----
-
-## Schnellstart
-
-1. Verbinde dich mit:
-   `Zavion.de`
-
-2. Nutze wichtige Commands:
-   - `/spawn`
-   - `/navigator`
-   - `/enderchest`
-
-3. Verdiene Geld durch:
-   - Farmen
-   - Quests
-
-4. Nutze Server-Systeme:
-   - AFK-Arena
-   - PvP-Arena
-   - Upgrades
-
-5. Tritt dem Discord bei:
-   https://discord.gg/3NB3nQtwtW  
+- 🏗️ dein eigenes Grundstück bauen  
+- 💰 Geld verdienen durch Farmen, Quests und Systeme  
+- 🔄 mit anderen Spielern handeln  
+- ⚙️ Upgrades freischalten und Fortschritt machen  
+- 🧍 passiv Belohnungen sammeln (AFK-Systeme)  
+- ⚔️ dich mit anderen Spielern messen  
 
 ---
 
-## Navigation
+## 🚀 Schnellstart
 
-- [Commands](Commands)
-- [Navigator](Navigator)
-- [AFK-Arena](AFK-Arena)
-- [Currencies](Currencies)
-- [Enderchest](Enderchest)
-- [PvP-Arena](PvP-Arena)
+### 1. Server beitreten
+Zavion.de
 
 ---
 
-## Systeme
+### 2. Wichtige Commands
 
-### AFK-Arena
-Verdiene automatisch **Galaxy-Chips**, indem du AFK bist.  
-Je nach Rang erhältst du unterschiedlich viele Chips pro Minute.
-
----
-
-### Währungen
-
-- **Coins** → normale Währung  
-- **Galaxy-Chips** → Premium-Währung (AFK-Arena oder Kauf)
+- `/spawn` → zum Spawn  
+- `/navigator` → Server & Modi wechseln  
+- `/enderchest` → Zugriff auf Items  
 
 ---
 
-### PvP-Arena
+### 3. Geld verdienen
 
+- Farmen  
+- Quests  
+- AFK-Arena  
+
+---
+
+### 4. Systeme nutzen
+
+- AFK-Arena  
+- PvP-Arena  
+- Upgrades  
+
+---
+
+### 5. Community
+
+👉 https://discord.gg/3NB3nQtwtW  
+
+---
+
+## 🧭 Orientierung
+
+Wenn du neu bist, folge dieser Reihenfolge:
+
+1. Grundstück aufbauen  
+2. Farm erstellen  
+3. Coins verdienen  
+4. Systeme freischalten  
+5. Upgrades kaufen  
+
+---
+
+## 🏙️ Spielmodus: Citybuild
+
+Der Hauptmodus auf Zavion.
+
+Hier kannst du:
+- dein eigenes Grundstück besitzen  
+- bauen und gestalten  
+- automatische Farmen erstellen  
+- mit anderen Spielern handeln  
+
+---
+
+## ⚙️ Systeme im Überblick
+
+### 🧍 AFK-Arena
+- Verdiene **Galaxy-Chips**, indem du AFK bist  
+- Einnahmen hängen von deinem Rang ab  
+- Bestenliste zeigt aktive Spieler  
+
+---
+
+### ⚔️ PvP-Arena
 - Kämpfe gegen andere Spieler  
-- Sammle Punkte und Level  
-- Nutze eine Versicherung, um Items zu schützen  
+- Sammle **Punkte und Level**  
+- Versicherung schützt deine Items  
 
 ---
 
-### Enderchest
-
-- `/enderchest` → Zugriff von überall  
+### 📦 Enderchest
+- Zugriff von überall mit `/enderchest`  
 - Erweiterbar durch Upgrades  
 
 ---
 
-## Community & Support
-
-Für Support oder Fragen nutze den Discord:  
-https://discord.gg/3NB3nQtwtW  
+### 🔧 Upgrades
+- Mehr Plots freischalten  
+- Trichterlimit erhöhen  
+- Mob-Limit erhöhen  
+- Biom ändern  
 
 ---
 
-## Hinweis
+### 🧭 Navigator
+- Wechsel zwischen Servern und Modi  
+- Zugriff per Command oder Item  
+
+---
+
+## 💰 Währungen
+
+### Coins
+- Normale Währung  
+- Verdient durch Farmen, Quests und Gameplay  
+
+---
+
+### Galaxy-Chips
+- Premium-Währung  
+- Verdient durch AFK-Arena oder Kauf  
+
+---
+
+## 🧠 Spielstrategie (wichtig)
+
+Effizient spielen:
+
+- früh Farmen bauen  
+- AFK-Arena nutzen  
+- Coins sparen für Upgrades  
+- Systeme kombinieren  
+
+---
+
+## 📚 Wiki-Inhalte
+
+Dieses Wiki enthält unter anderem:
+
+- Commands  
+- Systeme  
+- Währungen  
+- Mechaniken  
+- Guides  
+
+*(Seiten werden je nach Entwicklung erweitert und angepasst)*
+
+---
+
+## 🔗 Wichtige Links
+
+- Discord: https://discord.gg/3NB3nQtwtW  
+
+---
+
+## 👥 Community & Support
+
+- Support über Discord  
+- Hilfe bei Fragen und Problemen  
+- Events und Community-Aktionen  
+
+---
+
+## ℹ️ Hinweis
 
 Dieses Wiki richtet sich an Spieler.  
-Technische oder Entwickler-Infos sind hier nicht enthalten.
+Technische oder interne Entwickler-Informationen sind nicht enthalten.
+
+---
+
+## 📈 Zukunft
+
+Das Wiki wird kontinuierlich erweitert.  
+Neue Systeme und Inhalte werden hier ergänzt.
 
 ---
 
