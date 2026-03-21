@@ -1,187 +1,203 @@
 # 🏠 Startseite
 
-Willkommen im offiziellen **Zavion Wiki**.
+Willkommen im offiziellen **Zavion Wiki**!
 
-**Zavion** ist ein Minecraft-Netzwerk mit Fokus auf **Citybuild**, Wirtschaft und langfristige Progression.  
-Dieses Wiki hilft dir, alle Systeme, Commands und Mechaniken schnell zu verstehen.
+Zavion ist ein Minecraft-Netzwerk, das sich auf einen strukturierten und langfristigen **Citybuild-Spielmodus** konzentriert.  
+Im Mittelpunkt stehen Wirtschaft, Fortschritt und verschiedene miteinander verbundene Systeme.
 
----
-
-## 📌 Überblick
-
-Auf Zavion kannst du:
-
-- 🏗️ dein eigenes Grundstück bauen  
-- 💰 Geld verdienen durch Farmen, Quests und Systeme  
-- 🔄 mit anderen Spielern handeln  
-- ⚙️ Upgrades freischalten und Fortschritt machen  
-- 🧍 passiv Belohnungen sammeln (AFK-Systeme)  
-- ⚔️ dich mit anderen Spielern messen  
+Dieses Wiki dient als zentrale Anlaufstelle für alle Spieler – egal ob Anfänger oder fortgeschritten.
 
 ---
 
-## 🚀 Schnellstart
+## 📖 Einführung
+
+Auf Zavion baust du dir Schritt für Schritt deinen eigenen Fortschritt auf.
+
+Du startest mit wenig Ressourcen und arbeitest dich hoch durch:
+- Farmen und Geld verdienen  
+- Ausbau deines Grundstücks  
+- Nutzung verschiedener Systeme  
+- Optimierung deiner Spielweise  
+
+Das Ziel ist es, langfristig stärker, effizienter und unabhängiger zu werden.
+
+---
+
+## 🧭 Was findest du im Wiki?
+
+Dieses Wiki ist in mehrere Bereiche unterteilt:
+
+- **Grundlagen** → Einstieg und erste Schritte  
+- **Commands** → alle wichtigen Befehle  
+- **Systeme** → AFK, PvP, Upgrades usw.  
+- **Währungen** → Coins, Spezialwährungen  
+- **Mechaniken** → wie Dinge im Detail funktionieren  
+
+Jede Seite erklärt ein System vollständig und verständlich.
+
+---
+
+## 🚀 Erste Schritte
 
 ### 1. Server beitreten
 Zavion.de
 
 ---
 
-### 2. Wichtige Commands
+### 2. Orientierung
 
-- `/spawn` → zum Spawn  
-- `/navigator` → Server & Modi wechseln  
-- `/enderchest` → Zugriff auf Items  
+Nach dem Join solltest du zuerst:
 
----
-
-### 3. Geld verdienen
-
-- Farmen  
-- Quests  
-- AFK-Arena  
+- dich am Spawn orientieren  
+- grundlegende Commands nutzen  
+- erste Einnahmequellen aufbauen  
 
 ---
 
-### 4. Systeme nutzen
+### 3. Wichtige Commands
 
-- AFK-Arena  
-- PvP-Arena  
-- Upgrades  
-
----
-
-### 5. Community
-
-👉 https://discord.gg/3NB3nQtwtW  
+- `/spawn` → zurück zum Spawn  
+- `/navigator` → Wechsel zwischen Bereichen  
+- `/enderchest` → Zugriff auf deine Items  
 
 ---
 
-## 🧭 Orientierung
+### 4. Fortschritt starten
 
-Wenn du neu bist, folge dieser Reihenfolge:
+Typischer Ablauf:
 
-1. Grundstück aufbauen  
-2. Farm erstellen  
-3. Coins verdienen  
-4. Systeme freischalten  
-5. Upgrades kaufen  
+1. erste Einnahmequelle aufbauen  
+2. Ressourcen sammeln  
+3. Systeme freischalten  
+4. Upgrades kaufen  
+5. Effizienz steigern  
 
 ---
 
 ## 🏙️ Spielmodus: Citybuild
 
-Der Hauptmodus auf Zavion.
+Der zentrale Spielmodus auf Zavion.
 
-Hier kannst du:
-- dein eigenes Grundstück besitzen  
-- bauen und gestalten  
-- automatische Farmen erstellen  
-- mit anderen Spielern handeln  
+Hier liegt der Fokus auf:
+
+- eigenem Grundstück  
+- Aufbau von Farmen  
+- Handel mit anderen Spielern  
+- langfristigem Fortschritt  
+
+Citybuild bildet die Grundlage für alle weiteren Systeme.
 
 ---
 
 ## ⚙️ Systeme im Überblick
 
-### 🧍 AFK-Arena
-- Verdiene **Galaxy-Chips**, indem du AFK bist  
-- Einnahmen hängen von deinem Rang ab  
-- Bestenliste zeigt aktive Spieler  
+Zavion besteht aus mehreren miteinander verbundenen Systemen.
 
 ---
 
-### ⚔️ PvP-Arena
+### 🧍 AFK-System
+
+Ein passives System, bei dem du im Hintergrund Belohnungen erhältst.  
+Ideal, um auch ohne aktives Spielen Fortschritt zu machen.
+
+---
+
+### ⚔️ Kampfsystem (PvP)
+
+Ein optionales System für Spieler, die sich messen wollen.
+
 - Kämpfe gegen andere Spieler  
-- Sammle **Punkte und Level**  
-- Versicherung schützt deine Items  
+- sammle Punkte und Level  
+- optimiere deine Ausrüstung  
 
 ---
 
-### 📦 Enderchest
-- Zugriff von überall mit `/enderchest`  
-- Erweiterbar durch Upgrades  
+### 📦 Inventar- & Speicher-System
+
+Ermöglicht dir, jederzeit auf deine Items zuzugreifen und diese zu verwalten.  
+Kann im Laufe des Spiels erweitert werden.
 
 ---
 
-### 🔧 Upgrades
-- Mehr Plots freischalten  
-- Trichterlimit erhöhen  
-- Mob-Limit erhöhen  
-- Biom ändern  
+### 🔧 Upgrade-System
+
+Ein zentrales Element für Fortschritt:
+
+- mehr Möglichkeiten freischalten  
+- Limits erhöhen  
+- Effizienz verbessern  
 
 ---
 
-### 🧭 Navigator
-- Wechsel zwischen Servern und Modi  
-- Zugriff per Command oder Item  
+### 🧭 Navigationssystem
+
+Erlaubt dir, schnell zwischen Bereichen und Spielmodi zu wechseln.
 
 ---
 
-## 💰 Währungen
+## 💰 Wirtschaftssystem
 
-### Coins
-- Normale Währung  
-- Verdient durch Farmen, Quests und Gameplay  
+Die Wirtschaft ist ein zentraler Bestandteil des Spiels.
 
----
-
-### Galaxy-Chips
-- Premium-Währung  
-- Verdient durch AFK-Arena oder Kauf  
-
----
-
-## 🧠 Spielstrategie (wichtig)
-
-Effizient spielen:
-
-- früh Farmen bauen  
-- AFK-Arena nutzen  
-- Coins sparen für Upgrades  
-- Systeme kombinieren  
-
----
-
-## 📚 Wiki-Inhalte
-
-Dieses Wiki enthält unter anderem:
-
-- Commands  
+Du kannst Geld verdienen durch:
+- Farmen  
+- Aktivitäten  
 - Systeme  
-- Währungen  
-- Mechaniken  
-- Guides  
+- Handel mit anderen Spielern  
 
-*(Seiten werden je nach Entwicklung erweitert und angepasst)*
-
----
-
-## 🔗 Wichtige Links
-
-- Discord: https://discord.gg/3NB3nQtwtW  
+Mit deinem Geld kannst du:
+- Upgrades kaufen  
+- Items erwerben  
+- Fortschritt beschleunigen  
 
 ---
 
-## 👥 Community & Support
+## 🧠 Spielprinzip
 
-- Support über Discord  
-- Hilfe bei Fragen und Problemen  
-- Events und Community-Aktionen  
+Zavion basiert auf einem einfachen Prinzip:
+
+> Investiere Zeit → baue Systeme → erhöhe Effizienz → mache mehr Gewinn
+
+Je besser du deine Systeme kombinierst, desto schneller kommst du voran.
+
+---
+
+## 📚 Struktur des Wikis
+
+Die Inhalte sind so aufgebaut, dass du alles schnell findest:
+
+- Einstieg → für neue Spieler  
+- Commands → direkte Hilfe  
+- Systeme → detaillierte Erklärungen  
+- Guides → Strategien und Tipps  
+
+---
+
+## 🔗 Community & Support
+
+Wenn du Hilfe brauchst:
+
+👉 Discord: https://discord.gg/3NB3nQtwtW  
+
+Dort findest du:
+- Support-Team  
+- Community  
+- Events  
+
+---
+
+## 📈 Weiterentwicklung
+
+Das Wiki wird regelmäßig erweitert.  
+Neue Systeme und Inhalte werden hier ergänzt.
 
 ---
 
 ## ℹ️ Hinweis
 
 Dieses Wiki richtet sich an Spieler.  
-Technische oder interne Entwickler-Informationen sind nicht enthalten.
+Technische oder interne Informationen sind nicht enthalten.
 
 ---
 
-## 📈 Zukunft
-
-Das Wiki wird kontinuierlich erweitert.  
-Neue Systeme und Inhalte werden hier ergänzt.
-
----
-
-© Zavion.de — Offizielles Citybuild-Netzwerk
+© Zavion.de
