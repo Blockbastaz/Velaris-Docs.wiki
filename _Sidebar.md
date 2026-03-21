@@ -1,4 +1,4 @@
-# 📖 Avenox Wiki
+# 📖 Zavion Wiki
 
 ### 🏠 Allgemein
 - [Home](./Home)
