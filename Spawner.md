@@ -59,7 +59,7 @@ Spawner leveln automatisch durch Kills.
 - Spawn-Rate: **30.0s**  
 - Loot: **1.00x**  
 - Storage: **128 Items**  
-- Job-XP: **+1.5x**
+- Job-XP: **+1.5%**
 
 ---
 
