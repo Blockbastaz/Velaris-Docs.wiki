@@ -7,7 +7,7 @@ Durch das regelmäßige Einsammeln können tägliche Belohnungen, Spezialtage, F
 
 ## 📌 Übersicht
 
-![Tages Bonus NPC](images/tagesbonus/tagesbonus-npc.png)
+![Tages Bonus NPC](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da1.png)
 
 Der Tages Bonus ist ein eigenes System am Spawn und gehört zu den täglichen Belohnungen des Servers.
 
@@ -22,7 +22,7 @@ Er umfasst unter anderem:
 
 ## 🗓️ Tagesübersicht
 
-![Tages Bonus Menü](images/tagesbonus/tagesbonus-kalender.png)
+![Tages Bonus Menü](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da2.png)
 
 Das Tages-Bonus-Menü zeigt eine Kalenderübersicht mit bereits abgeholten und noch offenen Tagen.
 
@@ -35,7 +35,7 @@ Dadurch ist direkt erkennbar:
 
 ## 🎁 Tägliche Belohnung
 
-![Tägliche Belohnung](images/tagesbonus/tagesbonus-daily.png)
+![Tägliche Belohnung](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da3.png)
 
 Die normale tägliche Belohnung besteht laut Anzeige aus:
 
@@ -48,7 +48,7 @@ Diese Belohnung kann täglich eingesammelt werden.
 
 ## 📊 Informationen & Statistiken
 
-![Tages Bonus Informationen](images/tagesbonus/tagesbonus-info.png)
+![Tages Bonus Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da4.png)
 
 Das Informationsmenü zeigt zusätzliche Statistiken und Sonderbelohnungen.
 
@@ -82,7 +82,7 @@ Laut Anzeige gibt es folgende Meilenstein-Belohnungen:
 
 ## ✨ Spezialtage
 
-![Spezialtag](images/tagesbonus/tagesbonus-spezialtag.png)
+![Spezialtag](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da5.png)
 
 Neben den normalen täglichen Belohnungen gibt es auch spezielle Tage.
 
@@ -100,7 +100,7 @@ Im gezeigten Beispiel für einen **Spezialtag** enthält die Belohnung:
 
 ## 🎉 Feiertags-Bonus
 
-![Feiertags Bonus](images/tagesbonus/tagesbonus-feiertag.png)
+![Feiertags Bonus](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da6.png)
 
 An Feiertagen gibt es zusätzliche Sonderbelohnungen.
 
