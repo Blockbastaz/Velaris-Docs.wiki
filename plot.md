@@ -99,12 +99,6 @@ Erlaubt einem Spieler, auf deinem Plot zu bauen und WorldEdit zu benutzen, **auc
 ### `/plot remove <Spieler>`
 Entfernt einen Spieler vom Plot.
 
-Laut Hilfe-Menü gehören dazu auch Varianten wie:
-- `untrust`
-- `undeny`
-- `unban`
-- `pardon`
-
 ---
 
 ### `/plot kick <Spieler>`
