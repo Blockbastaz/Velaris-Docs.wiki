@@ -12,3 +12,4 @@
 - [Arena](./Arena)
 - [Kisten](./kisten)
 - [AFK System](./AFK)
+- [Spawn](./spawn)
