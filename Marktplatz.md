@@ -1,6 +1,6 @@
 # 🛒 Marktplatz
 
-![Marktplatz](images/market/M4.png)
+![Marktplatz](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M4.png)
 
 Der Marktplatz ist das zentrale Handelssystem auf dem Server.  
 Hier kannst du Items direkt mit anderen Spielern handeln oder seltene Items über das Auktionshaus versteigern.
@@ -9,9 +9,9 @@ Hier kannst du Items direkt mit anderen Spielern handeln oder seltene Items übe
 
 ## 📊 Übersicht
 
-![Auswahl](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M10.png)
+![Auswahl](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M1.png)
 
-![Info](images/market/M2.png)
+![Info](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M2.png)
 
 Es gibt zwei Systeme:
 
@@ -41,7 +41,7 @@ wechseln.
 
 ## 🛍️ Marktplatz GUI
 
-![GUI](images/market/M3.png)
+![GUI](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M3.png)
 
 Im Marktplatz siehst du alle aktuell verfügbaren Angebote.
 
@@ -54,11 +54,11 @@ Hier kannst du:
 
 ## 📈 Handelslevel
 
-![Level aktuell](images/market/M5.png)
+![Level aktuell](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M5.png)
 
-![Handelslevel Übersicht](images/market/M7.png)
+![Handelslevel Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M7.png)
 
-![Zukünftige Vorteile](images/market/M6.png)
+![Zukünftige Vorteile](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M6.png)
 
 Das Handelssystem besitzt ein eigenes Level-System.
 
@@ -78,9 +78,9 @@ Das Handelssystem besitzt ein eigenes Level-System.
 
 ## ⚙️ Auftrag erstellen
 
-![Preis Eingabe](images/market/M9.png)
+![Preis Eingabe](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M9.png)
 
-![Neuer Auftrag](images/market/M10.png)
+![Neuer Auftrag](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M10.png)
 
 Du kannst eigene Kauf- oder Verkaufsaufträge erstellen.
 
@@ -95,7 +95,7 @@ Du kannst eigene Kauf- oder Verkaufsaufträge erstellen.
 
 ## 📦 Verkaufsauftrag
 
-![Verkaufsauftrag](images/market/M11.png)
+![Verkaufsauftrag](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M11.png)
 
 Jeder Verkaufsauftrag zeigt dir:
 
@@ -115,7 +115,7 @@ Jeder Verkaufsauftrag zeigt dir:
 
 ## 💰 Einnahmen & Gebühren
 
-![Einnahmen](images/market/M8.png)
+![Einnahmen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M8.png)
 
 Nach einem erfolgreichen Verkauf siehst du im Chat:
 
