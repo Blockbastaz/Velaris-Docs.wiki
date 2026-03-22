@@ -24,7 +24,7 @@ Die AFK-Welt kann auf zwei Arten betreten werden:
 
 ## 🌌 Belohnungen
 
-![AFK-Belohnungen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/afk4.png)
+![AFK-Belohnungen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/afk2.png)
 
 In der AFK-Arena werden **Galaxy-Chips pro Minute** vergeben.
 
@@ -42,7 +42,7 @@ Die Belohnung hängt vom jeweiligen Rang ab:
 
 ## 📊 Fortschrittsanzeige
 
-![AFK-Fortschritt](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/afk2.png)
+![AFK-Fortschritt](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/afk4.png)
 
 Die Fortschrittsanzeige zeigt den aktuellen Stand **innerhalb einer Minute**.
 
@@ -51,7 +51,7 @@ Das bedeutet:
 - nach Ablauf dieser Minute wird die nächste Belohnung erreicht
 - danach beginnt die Anzeige erneut von vorn
 
-Im gezeigten Beispiel liegt der Fortschritt bei **75%**.
+Im gezeigten Beispiel liegt der Fortschritt bei **73%**.
 
 ---
 
