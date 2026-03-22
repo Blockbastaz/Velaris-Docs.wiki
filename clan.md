@@ -107,7 +107,7 @@ Wichtig:
 
 ## 🏪 Clanladen
 
-![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
+![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl3.png)
 
 Der **Clanladen** ist der Shop des Clans.
 
