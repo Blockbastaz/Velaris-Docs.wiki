@@ -8,8 +8,7 @@ Spawner sind ein zentrales System auf Zavion, mit dem du automatisch Items farme
 
 Ein Spawner erzeugt automatisch Mobs, die du farmen kannst.
 
-Dein Fortschritt basiert auf:
-👉 **Kills pro Spawner**
+👉 Dein Fortschritt basiert auf **Kills pro Spawner**
 
 ---
 
@@ -22,7 +21,28 @@ Wenn du auf einen Spawner klickst, öffnet sich das Menü.
 Hier kannst du:
 - Level sehen  
 - Fortschritt verfolgen  
-- Informationen abrufen  
+- Spieler verwalten  
+- Storage leeren  
+
+---
+
+## 👥 Zugriff
+
+Spawner haben ein eigenes Zugriffssystem.
+
+- Der **Besitzer** hat vollen Zugriff  
+- Spieler können hinzugefügt werden  
+- Zugriff betrifft nur das **Menü & Storage**  
+
+---
+
+## ⚔️ Mobs töten
+
+Mobs können von Spielern getötet werden, wenn sie:
+
+- **Plot-Rechte** haben  
+
+❗ Dafür ist kein Spawner-Zugriff notwendig
 
 ---
 
@@ -30,9 +50,7 @@ Hier kannst du:
 
 ![Level Anzeige](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Level.png)
 
-Spawner leveln **automatisch**, sobald du genug Kills gemacht hast.
-
-👉 Du musst nichts manuell upgraden.
+Spawner leveln automatisch durch Kills.
 
 ---
 
@@ -45,16 +63,17 @@ Spawner leveln **automatisch**, sobald du genug Kills gemacht hast.
 
 ---
 
-## ⚔️ Fortschritt durch Kills
+## 📈 Fortschritt
 
 ![Spawner Info](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Info.png)
 
 Jeder Spawner speichert:
 
+- Besitzer  
+- Level  
 - Gesamt-Kills  
-- aktuelles Level  
 
-👉 **Mehr Kills = höheres Level**
+👉 Mehr Kills = höheres Level
 
 ---
 
@@ -73,9 +92,9 @@ Spawner besitzen ein internes Lager.
 
 ---
 
-## 📈 Was verbessert sich mit Level?
+## 📈 Verbesserungen
 
-Mit jedem Level wird dein Spawner stärker:
+Mit höherem Level:
 
 - schnellere Spawn-Rate  
 - mehr Loot  
@@ -84,28 +103,17 @@ Mit jedem Level wird dein Spawner stärker:
 
 ---
 
-## 🧠 Wichtige Info
-
-👉 Du musst die Mobs **selbst töten**, damit:
-
-- Kills zählen  
-- der Spawner levelt  
-- du XP bekommst  
-
----
-
 ## 🧠 Tipps
 
-- Fokus auf **Kills pro Minute**  
-- baue effiziente Farmen  
-- kombiniere mehrere Spawner  
-- regelmäßig Storage leeren  
+- Baue effiziente Farmen  
+- Leere Storage regelmäßig  
+- Nutze mehrere Spawner für besseren Fortschritt  
 
 ---
 
 ## ℹ️ Hinweis
 
-Spawner sind eine der wichtigsten Einnahmequellen im Spiel und skalieren stark mit deinem Fortschritt.
+Spawner sind eine der wichtigsten Einnahmequellen im Spiel.
 
 ---
 
