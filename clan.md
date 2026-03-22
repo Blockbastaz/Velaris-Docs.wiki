@@ -15,13 +15,19 @@ Im Clan-Hauptmenü sind folgende Bereiche sichtbar:
 - **Clanbank**
 - **Verlassen**
 
+Zusätzlich gibt es weitere Unterbereiche wie:
+- **Information**
+- **Meldung**
+- **Clan-Level**
+- **Shop-Übersicht**
+
 ---
 
 ## ℹ️ Informationen
 
 ![Clan Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl6.png)
 
-Das Informationsmenü erklärt die wichtigsten Bereiche des Systems:
+Das Informationsmenü fasst die wichtigsten Bereiche des Systems zusammen:
 
 - **Dein Clan** → Clan-Übersicht
 - **Clan-Shop** → Upgrades & Cosmetics
@@ -29,14 +35,13 @@ Das Informationsmenü erklärt die wichtigsten Bereiche des Systems:
 - **Meldung** → täglicher Ruhm-Bonus
 
 Zusätzlich wird angezeigt:
-
 - **Ruhm pro Meldung:** `11`
 
 ---
 
 ## 👥 Dein Clan
 
-![Dein Clan](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl2.png)
+![Dein Clan](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl10.png)
 
 Im Bereich **Dein Clan** werden die wichtigsten Clan-Daten angezeigt.
 
@@ -45,15 +50,38 @@ Im gezeigten Beispiel:
 - **Tag:** `[GOLD]`
 - **Level:** `6 / 10`
 - **Anführer:** `ArzinoHD`
-- **Dein Rang:** `Mitglied`
+- **Rang:** `Mitglied`
 - **Mitglieder:** `24 / 30`
 
 Außerdem werden dort:
-- Mitglieder des Clans
-- weitere Clan-Mitglieder
-- das Gründungsdatum
+- Clan-Mitglieder
+- weitere Mitglieder im Clan
+- Gründungsdatum
 
 angezeigt.
+
+---
+
+## 📈 Clan-Level
+
+![Clan-Level](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl2.png)
+
+Der Clan besitzt ein eigenes Level-System.
+
+Im gezeigten Beispiel:
+- aktuelles Level: `6 / 10`
+- aktuelle Mitglieder: `24 / 30`
+- aktuelle Bank: `510,000 / 3,500,000`
+
+Für das nächste Level wird angezeigt:
+- **Level 7**
+- **Mitglieder:** `35`
+- **Bank:** `5,000,000`
+- **Kosten:** `2,500,000` aus der Clan-Bank
+
+Wichtig:
+- **Linksklick:** Level-Up
+- **nur für Anführer**
 
 ---
 
@@ -77,41 +105,18 @@ Wichtig:
 
 ---
 
-## 📈 Clan-Level
-
-![Clan-Level](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl10.png)
-
-Der Clan besitzt ein eigenes Level-System.
-
-Im gezeigten Beispiel:
-- aktuelles Level: `6 / 10`
-- aktuelle Mitglieder: `24 / 30`
-- aktuelle Bank: `510,000 / 3,500,000`
-
-Für das nächste Level wird angezeigt:
-- **Level 7**
-- **Mitglieder:** `35`
-- **Bank:** `5,000,000`
-- **Kosten:** `2,500,000` aus der Clan-Bank
-
-Wichtig:
-- **Linksklick:** Level-Up
-- **nur für Anführer**
-
----
-
-## 🏪 Clan-Shop
+## 🏪 Clanladen
 
 ![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
 
-Der Clan-Shop dient für **Upgrades und Cosmetics**.
+Der **Clanladen** ist der Shop des Clans.
 
-Laut Anzeige:
-- Käufe erfolgen mit **Ruhm**
-- im Beispiel sind **80 Ruhm** vorhanden
-- angezeigt werden außerdem aktive Effekte, z. B.:
-  - **Ruhm-Boost:** `Level 10`
-  - **Aktiver Job-Boost:** `Miner XP`
+Dort werden **Upgrades und Cosmetics** mit **Ruhm** gekauft.
+
+Im gezeigten Beispiel:
+- **Ruhm:** `80`
+- **Ruhm-Boost:** `Level 10`
+- **Aktiver Job-Boost:** `Miner XP`
 
 ---
 
@@ -133,19 +138,19 @@ Außerdem gilt:
 
 ---
 
-## 🎨 Clanladen-Vorschau
+## 🎨 Clanladen-Kategorien
 
 ![Clanladen Vorschau](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl3.png)
 
 Die Vorschau zeigt, dass im Clanladen verschiedene Kategorien und Freischaltungen verfügbar sind.
 
-Dort können unterschiedliche Clan-Erweiterungen und Cosmetics gekauft werden.
+Dort können unterschiedliche Clan-Erweiterungen, Boosts und Cosmetics gekauft werden.
 
 ---
 
 ## 🏆 Meldung
 
-![Bereits gemeldet](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl7.png)
+![Bereits gemeldet](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl5.png)
 
 Über die **Meldung** kann täglich Ruhm gesammelt werden.
 
@@ -161,24 +166,12 @@ Damit ist die Meldung ein täglicher Weg, um Ruhm für den Clan zu sammeln.
 
 ## 🚪 Clan verlassen
 
-![Clan verlassen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl5.png)
+![Clan verlassen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl7.png)
 
 Ein Clan kann über den Punkt **Verlassen** verlassen werden.
 
 Wichtig:
 - diese Aktion ist laut Anzeige **nicht rückgängig** zu machen
-
----
-
-## 🧠 Zusammenfassung
-
-Das Clan-System umfasst mehrere Kernbereiche:
-
-- **Clan-Übersicht** für Daten und Mitglieder
-- **Clan-Bank** für Coins und Ruhm
-- **Clan-Level** für den Ausbau des Clans
-- **Clan-Shop** für Upgrades und Cosmetics
-- **Meldung** für täglichen Ruhm
 
 ---
 
