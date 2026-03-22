@@ -55,7 +55,7 @@ Laut Anzeige:
 
 ### Platin Kiste
 
-![Platin Kiste](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/c2.png)
+![Platin Kiste](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/c4.png)
 
 Die **Platin Kiste** ist eine reguläre Key-Kiste.
 
@@ -105,7 +105,7 @@ Laut Menü:
 
 ## 👀 Preview
 
-![Kisten Preview](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/c4.png)
+![Kisten Preview](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/c2.png)
 
 Über die Preview lassen sich mögliche Inhalte einer Kiste vor dem Öffnen ansehen.
 
