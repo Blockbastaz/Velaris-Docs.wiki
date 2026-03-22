@@ -145,7 +145,7 @@ Dort können unterschiedliche Clan-Erweiterungen und Cosmetics gekauft werden.
 
 ## 🏆 Meldung
 
-![Bereits gemeldet](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl5.png)
+![Bereits gemeldet](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl7.png)
 
 Über die **Meldung** kann täglich Ruhm gesammelt werden.
 
@@ -161,7 +161,7 @@ Damit ist die Meldung ein täglicher Weg, um Ruhm für den Clan zu sammeln.
 
 ## 🚪 Clan verlassen
 
-![Clan verlassen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl7.png)
+![Clan verlassen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl5.png)
 
 Ein Clan kann über den Punkt **Verlassen** verlassen werden.
 
