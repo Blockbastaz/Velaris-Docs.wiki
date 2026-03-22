@@ -8,32 +8,53 @@ Spawner sind ein zentrales System auf Zavion, mit dem du automatisch Items farme
 
 Ein Spawner erzeugt automatisch Mobs, die du farmen kannst.
 
+Dein Fortschritt basiert auf:
+👉 **Kills pro Spawner**
+
 ---
 
 ## 🧭 Spawner-Menü
 
 ![Spawner Menü](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner.png)
 
-Wenn du auf einen Spawner klickst, öffnet sich dieses Menü.
+Wenn du auf einen Spawner klickst, öffnet sich das Menü.
 
 Hier kannst du:
 - Level sehen  
-- Upgrades verwalten  
+- Fortschritt verfolgen  
 - Informationen abrufen  
 
 ---
 
-## 📊 Spawner-Level
+## 📊 Level-System
 
 ![Level Anzeige](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Level.png)
 
-Jeder Spawner hat ein Level, das seine Stärke bestimmt.
+Spawner leveln **automatisch**, sobald du genug Kills gemacht hast.
 
-### Beispiel:
+👉 Du musst nichts manuell upgraden.
+
+---
+
+### Beispiel (Level 1)
+
 - Spawn-Rate: **30.0s**  
 - Loot: **1.00x**  
 - Storage: **128 Items**  
 - Job-XP: **+1.5x**
+
+---
+
+## ⚔️ Fortschritt durch Kills
+
+![Spawner Info](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Info.png)
+
+Jeder Spawner speichert:
+
+- Gesamt-Kills  
+- aktuelles Level  
+
+👉 **Mehr Kills = höheres Level**
 
 ---
 
@@ -52,13 +73,10 @@ Spawner besitzen ein internes Lager.
 
 ---
 
-## ⚙️ Upgrades
+## 📈 Was verbessert sich mit Level?
 
-![Upgrade Menü](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Upgrade.png)
+Mit jedem Level wird dein Spawner stärker:
 
-Spawner können verbessert werden.
-
-Mögliche Verbesserungen:
 - schnellere Spawn-Rate  
 - mehr Loot  
 - mehr Storage  
@@ -66,40 +84,28 @@ Mögliche Verbesserungen:
 
 ---
 
-## 📋 Informationen
+## 🧠 Wichtige Info
 
-![Spawner Info](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Info.png)
+👉 Du musst die Mobs **selbst töten**, damit:
 
-Hier siehst du:
-
-- Spawner-Typ  
-- Besitzer  
-- Level  
-- Gesamt-Kills  
-
----
-
-## ⚔️ Wichtig: Kills
-
-Du musst Mobs **selbst töten**, um:
-
-- XP zu bekommen  
-- Fortschritt zu machen  
-- Kills zu zählen  
+- Kills zählen  
+- der Spawner levelt  
+- du XP bekommst  
 
 ---
 
 ## 🧠 Tipps
 
-- Upgrade zuerst die Spawn-Rate  
-- Leere Storage regelmäßig  
-- Kombiniere mehrere Spawner für maximalen Gewinn  
+- Fokus auf **Kills pro Minute**  
+- baue effiziente Farmen  
+- kombiniere mehrere Spawner  
+- regelmäßig Storage leeren  
 
 ---
 
 ## ℹ️ Hinweis
 
-Spawner sind eine der wichtigsten Einnahmequellen im Spiel.
+Spawner sind eine der wichtigsten Einnahmequellen im Spiel und skalieren stark mit deinem Fortschritt.
 
 ---
 
