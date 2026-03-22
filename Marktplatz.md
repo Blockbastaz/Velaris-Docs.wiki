@@ -1,161 +1,145 @@
-# 🛒 Marktplatz & Auktionshaus
+# 🛒 Marktplatz
 
-Der Marktplatz ist das zentrale Handelssystem auf Zavion.  
-Hier kannst du Items direkt handeln oder über Auktionen verkaufen.
+![Marktplatz](images/market/M4.png)
 
----
-
-## 🧭 Übersicht
-
-![Marktplatz Auswahl](https://github.com/Blockbastaz/Avenox-Docs/blob/main/marktplatz-auswahl.png)
-
-Es gibt zwei Hauptsysteme:
-
-- 🛒 **Marktplatz** → direkter Handel  
-- 🏛️ **Auktionshaus** → Gebote & Versteigerungen  
+Der Marktplatz ist das zentrale Handelssystem auf dem Server.  
+Hier kannst du Items direkt mit anderen Spielern handeln oder seltene Items über das Auktionshaus versteigern.
 
 ---
 
-## 🛒 Marktplatz
+## 📊 Übersicht
 
-![Marktplatz GUI](https://github.com/Blockbastaz/Avenox-Docs/blob/main/marktplatz.png)
+![Auswahl](images/market/M1.png)
 
-Der Marktplatz ist für **schnellen und direkten Handel** gedacht.
+![Info](images/market/M2.png)
 
----
+Es gibt zwei Systeme:
 
-### 🔹 Funktionen
+### 🛒 Marktplatz
+- direkter Kauf und Verkauf von Items
+- flexible Mengen und Preise
+- ideal für Ressourcen, Blöcke und Standard-Items
 
-- Items kaufen & verkaufen  
-- flexible Mengen  
-- sofortige Transaktionen  
-- GUI-basiert (kein Command nötig)
-
----
-
-### 📦 Verkauf erstellen
-
-![Verkaufsmenü](https://github.com/Blockbastaz/Avenox-Docs/blob/main/verkauf-erstellen.png)
-
-So erstellst du ein Angebot:
-
-1. Item in der Hand halten  
-2. Auftrag erstellen  
-3. Menge festlegen  
-4. Preis pro Stück setzen  
+### 🔨 Auktionshaus
+- Bieten auf Items
+- für seltene oder wertvolle Gegenstände
+- kein Sofortkauf, sondern Versteigerungen
 
 ---
 
-### 📊 Beispiel
+## 🧭 Zugriff
 
-![Preis Eingabe](https://github.com/Blockbastaz/Avenox-Docs/blob/main/preis-eingabe.png)
+Du erreichst das System über den Marktplatz.
 
-- Menge: z. B. 64  
-- Preis pro Item: z. B. 10 Coins  
+Dort kannst du zwischen:
+- **Marktplatz**
+- **Auktionshaus**
+
+wechseln.
+
+---
+
+## 🛍️ Marktplatz GUI
+
+![GUI](images/market/M3.png)
+
+Im Marktplatz siehst du alle aktuell verfügbaren Angebote.
+
+Hier kannst du:
+- Items durchsuchen
+- direkt kaufen
+- eigene Kauf- oder Verkaufsaufträge erstellen
 
 ---
 
 ## 📈 Handelslevel
 
-![Handelslevel](https://github.com/Blockbastaz/Avenox-Docs/blob/main/handelslevel.png)
+![Level aktuell](images/market/M5.png)
 
-Beim Handeln sammelst du XP und steigst im Level.
+![Handelslevel Übersicht](images/market/M7.png)
 
----
+![Zukünftige Vorteile](images/market/M6.png)
 
-### Vorteile durch Level
+Das Handelssystem besitzt ein eigenes Level-System.
 
-- geringere Gebühren  
-- bessere Sichtbarkeit  
-- mehr Slots / Aufträge  
-- Coin-Belohnungen  
+### So funktioniert es
 
----
+- du erhältst **XP durch Handel**
+- mit genug XP steigst du im Handelslevel
+- mit höheren Levels werden neue Vorteile freigeschaltet
 
-### Fortschritt
+### Mögliche Vorteile
 
-![Fortschritt](https://github.com/Blockbastaz/Avenox-Docs/blob/main/fortschritt.png)
-
-- XP durch Verkäufe  
-- Level steigt automatisch  
-- Boni werden freigeschaltet  
+- weniger Handelsgebühren
+- bessere Anzeigepriorität
+- Coin-Belohnungen
 
 ---
 
-## 🏆 Höhere Ränge
+## ⚙️ Auftrag erstellen
 
-![Rang Vorschau](https://github.com/Blockbastaz/Avenox-Docs/blob/main/rang-vorschau.png)
+![Preis Eingabe](images/market/M9.png)
 
-Mit höheren Handelsleveln bekommst du:
+![Neuer Auftrag](images/market/M10.png)
 
-- bessere Gebühren  
-- höhere Priorität  
-- größere Gewinne  
+Du kannst eigene Kauf- oder Verkaufsaufträge erstellen.
 
----
+### Ablauf
 
-## 🏛️ Auktionshaus
-
-![Auktionshaus](https://github.com/Blockbastaz/Avenox-Docs/blob/main/auktionshaus.png)
-
-Das Auktionshaus ist für **seltene oder wertvolle Items** gedacht.
+1. Halte das gewünschte Item in der Hand
+2. Erstelle einen neuen Auftrag
+3. Lege die Menge fest
+4. Setze den Preis pro Stück
 
 ---
 
-### 🔹 Funktionen
+## 📦 Verkaufsauftrag
 
-- Items versteigern  
-- Gebote von Spielern  
-- hoher Gewinn möglich  
-- Wettbewerb zwischen Spielern  
+![Verkaufsauftrag](images/market/M11.png)
 
----
+Jeder Verkaufsauftrag zeigt dir:
 
-### 📌 Ablauf
+- Verkäufer
+- Item
+- Menge
+- Preis pro Stück
+- Gesamtwert
+- Erstellungszeit
 
-1. Item einstellen  
-2. Startpreis festlegen  
-3. Spieler bieten  
-4. Höchstbietender gewinnt  
+### Kaufoptionen
 
----
-
-## 💰 Einnahmen
-
-![Chat Einnahmen](https://github.com/Blockbastaz/Avenox-Docs/blob/main/einnahmen.png)
-
-Nach einem Verkauf erhältst du:
-
-- Coins  
-- ggf. XP  
-- Übersicht im Chat  
+- **Linksklick** → alles kaufen
+- **Rechtsklick** → 1 Stack kaufen
 
 ---
 
-## 📜 Infos
+## 💰 Einnahmen & Gebühren
 
-![Info Menü](https://github.com/Blockbastaz/Avenox-Docs/blob/main/info.png)
+![Einnahmen](images/market/M8.png)
 
-Hier siehst du:
+Nach einem erfolgreichen Verkauf siehst du im Chat:
 
-- Funktionen  
-- Unterschiede Marktplatz vs Auktion  
-- grundlegende Infos  
+- Verkaufspreis
+- Gebühren
+- tatsächliche Einnahmen
+- erhaltene XP
+
+---
+
+## ℹ️ Hinweise
+
+- Der Marktplatz ist für direkten Handel gedacht
+- Das Auktionshaus ist für seltene oder besondere Items gedacht
+- Preise und Angebote hängen vom Markt ab
 
 ---
 
 ## 🧠 Tipps
 
-- Marktplatz → schnelle Verkäufe  
-- Auktion → maximale Gewinne  
-- Preise anpassen (Markt beobachten)  
-- viel handeln = schneller Level  
-
----
-
-## ⚠️ Hinweis
-
-Der Marktplatz ist eine der wichtigsten Einnahmequellen im Spiel.
+- Vergleiche Preise vor dem Einstellen
+- Nutze passende Mengen für schnellere Verkäufe
+- Handle regelmäßig, um dein Handelslevel zu erhöhen
+- Seltene Items lohnen sich eher im Auktionshaus
 
 ---
 
