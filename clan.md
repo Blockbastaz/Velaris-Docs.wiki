@@ -1,6 +1,6 @@
 # 🛡️ Clan-System
 
-Das Clan-System ermöglicht gemeinsame Organisation, eine Clan-Bank, einen Clan-Shop, tägliche Ruhm-Belohnungen und ein eigenes Clan-Level.
+Das Clan-System ermöglicht gemeinsame Organisation, einen gemeinsamen Fortschritt, eine Clan-Bank, einen Clan-Shop und tägliche Ruhm-Belohnungen.
 
 ---
 
@@ -8,12 +8,29 @@ Das Clan-System ermöglicht gemeinsame Organisation, eine Clan-Bank, einen Clan-
 
 ![Clan Menü](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl1.png)
 
-Im Clan-Menü sind folgende Bereiche sichtbar:
+Im Clan-Hauptmenü sind folgende Bereiche sichtbar:
 
 - **Dein Clan**
 - **Clanladen**
 - **Clanbank**
 - **Verlassen**
+
+---
+
+## ℹ️ Informationen
+
+![Clan Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl6.png)
+
+Das Informationsmenü erklärt die wichtigsten Bereiche des Systems:
+
+- **Dein Clan** → Clan-Übersicht
+- **Clan-Shop** → Upgrades & Cosmetics
+- **Clan-Bank** → Finanzverwaltung
+- **Meldung** → täglicher Ruhm-Bonus
+
+Zusätzlich wird angezeigt:
+
+- **Ruhm pro Meldung:** `11`
 
 ---
 
@@ -23,83 +40,20 @@ Im Clan-Menü sind folgende Bereiche sichtbar:
 
 Im Bereich **Dein Clan** werden die wichtigsten Clan-Daten angezeigt.
 
-Dazu gehören unter anderem:
-- Clan-Name
-- Clan-Tag
-- Clan-Level
-- Anführer
-- eigener Rang
-- Mitgliederzahl
-- Mitgliederliste
-- Gründungsdatum
-
 Im gezeigten Beispiel:
 - **Name:** `GOLD`
 - **Tag:** `[GOLD]`
 - **Level:** `6 / 10`
 - **Anführer:** `ArzinoHD`
-- **Rang:** `Mitglied`
+- **Dein Rang:** `Mitglied`
 - **Mitglieder:** `24 / 30`
 
----
+Außerdem werden dort:
+- Mitglieder des Clans
+- weitere Clan-Mitglieder
+- das Gründungsdatum
 
-## ℹ️ Informationen
-
-![Clan Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl6.png)
-
-Das Informationsmenü erklärt die Hauptbereiche des Systems:
-
-- **Dein Clan** → Clan-Übersicht
-- **Clan-Shop** → Upgrades & Cosmetics
-- **Clan-Bank** → Finanzverwaltung
-- **Meldung** → täglicher Ruhm-Bonus
-
-Zusätzlich wird dort angezeigt:
-
-- **Ruhm pro Meldung:** `11`
-
----
-
-## 🏪 Clanladen / Clan-Shop
-
-![Clanladen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
-
-Der Clanladen dient für **Upgrades und Cosmetics**.
-
-Laut Anzeige:
-- Käufe im Clan-Shop erfolgen mit **Ruhm**
-- im Beispiel sind **80 Ruhm** verfügbar
-- außerdem werden aktive Effekte angezeigt, z. B.:
-  - **Ruhm-Boost:** `Level 10`
-  - **Aktiver Job-Boost:** `Miner XP`
-
----
-
-## 🧾 Shop-Regeln
-
-![Shop-Info](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl4.png)
-
-Das Shop-Info-Menü zeigt wichtige Regeln:
-
-- **Linksklick** → kaufen / leveln
-- **Rechtsklick** → aktivieren / deaktivieren
-
-Außerdem gilt:
-- pro Kategorie kann nur **1 Cosmetic** aktiv sein
-- bei Job-Boostern kann nur **1 gleichzeitig** aktiv sein
-- **Clan-Level** kostet **Coins aus der Clan-Bank**
-- **alle anderen Upgrades** kosten **Ruhm**
-- Aktivierung laut Anzeige: **Ältester+**
-
----
-
-## 🎨 Clanladen-Vorschau
-
-![Clanladen Vorschau](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl3.png)
-
-Im Clanladen gibt es mehrere Kategorien für Upgrades, Cosmetics und weitere Freischaltungen.
-
-Die Vorschau zeigt, dass dort unterschiedliche Clan-Erweiterungen erhältlich sind.
+angezeigt.
 
 ---
 
@@ -107,7 +61,7 @@ Die Vorschau zeigt, dass dort unterschiedliche Clan-Erweiterungen erhältlich si
 
 ![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
 
-Die Clan-Bank verwaltet Coins und Ruhm des Clans.
+Die Clan-Bank verwaltet die gemeinsamen Werte des Clans.
 
 Im gezeigten Beispiel:
 - **Coins:** `510,000 / 3,500,000`
@@ -129,10 +83,6 @@ Wichtig:
 
 Der Clan besitzt ein eigenes Level-System.
 
-Das Clan-Level beeinflusst laut Anzeige unter anderem:
-- maximale Mitgliederzahl
-- maximale Bankgröße
-
 Im gezeigten Beispiel:
 - aktuelles Level: `6 / 10`
 - aktuelle Mitglieder: `24 / 30`
@@ -145,23 +95,67 @@ Für das nächste Level wird angezeigt:
 - **Kosten:** `2,500,000` aus der Clan-Bank
 
 Wichtig:
-- **Level-Up nur für Anführer**
+- **Linksklick:** Level-Up
+- **nur für Anführer**
 
 ---
 
-## 🏆 Meldung / täglicher Ruhm-Bonus
+## 🏪 Clan-Shop
+
+![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
+
+Der Clan-Shop dient für **Upgrades und Cosmetics**.
+
+Laut Anzeige:
+- Käufe erfolgen mit **Ruhm**
+- im Beispiel sind **80 Ruhm** vorhanden
+- angezeigt werden außerdem aktive Effekte, z. B.:
+  - **Ruhm-Boost:** `Level 10`
+  - **Aktiver Job-Boost:** `Miner XP`
+
+---
+
+## 🧾 Shop-Regeln
+
+![Shop-Info](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl4.png)
+
+Das Shop-Info-Menü zeigt wichtige Regeln:
+
+- **Linksklick** → kaufen / leveln
+- **Rechtsklick** → aktivieren / deaktivieren
+
+Außerdem gilt:
+- pro Kategorie kann nur **1 Cosmetic** aktiv sein
+- bei Job-Boostern kann nur **1 gleichzeitig** aktiv sein
+- **Clan-Level** kostet **Coins aus der Bank**
+- alle anderen Upgrades kosten **Ruhm**
+- Aktivierung laut Anzeige: **Ältester+**
+
+---
+
+## 🎨 Clanladen-Vorschau
+
+![Clanladen Vorschau](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl3.png)
+
+Die Vorschau zeigt, dass im Clanladen verschiedene Kategorien und Freischaltungen verfügbar sind.
+
+Dort können unterschiedliche Clan-Erweiterungen und Cosmetics gekauft werden.
+
+---
+
+## 🏆 Meldung
 
 ![Bereits gemeldet](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl5.png)
 
 Über die **Meldung** kann täglich Ruhm gesammelt werden.
 
-Im gezeigten Beispiel steht:
+Im gezeigten Beispiel:
 - für heute bereits gemeldet
 - **Erhalten:** `+11 Ruhm`
 - **Clan-Bank:** `80 Ruhm`
-- danach wieder am nächsten Tag verfügbar
+- am nächsten Tag erneut verfügbar
 
-Damit ist die Meldung ein täglicher Weg, um den Clan mit Ruhm zu versorgen.
+Damit ist die Meldung ein täglicher Weg, um Ruhm für den Clan zu sammeln.
 
 ---
 
@@ -178,20 +172,20 @@ Wichtig:
 
 ## 🧠 Zusammenfassung
 
-Das Clan-System umfasst mehrere Bereiche:
+Das Clan-System umfasst mehrere Kernbereiche:
 
-- **Clan-Übersicht** für Mitglieder und Daten
-- **Clanladen** für Upgrades und Cosmetics
+- **Clan-Übersicht** für Daten und Mitglieder
 - **Clan-Bank** für Coins und Ruhm
+- **Clan-Level** für den Ausbau des Clans
+- **Clan-Shop** für Upgrades und Cosmetics
 - **Meldung** für täglichen Ruhm
-- **Clan-Level** für Ausbau des Clans
 
 ---
 
 ## ℹ️ Hinweise
 
 - Clan-Level werden mit **Coins aus der Clan-Bank** bezahlt
-- andere Upgrades im Clanladen kosten **Ruhm**
+- andere Shop-Upgrades kosten **Ruhm**
 - tägliche Meldungen bringen zusätzlichen Ruhm
 - bestimmte Aktionen sind nur für höhere Clan-Ränge verfügbar
 
