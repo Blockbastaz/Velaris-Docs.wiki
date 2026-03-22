@@ -13,4 +13,5 @@
 - [Kisten](./kisten)
 - [AFK System](./AFK)
 - [Daly Belohnungen](./daly)
+- [Clan system](./clan)
 - [Spawn](./spawn)
