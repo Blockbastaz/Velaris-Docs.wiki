@@ -41,7 +41,7 @@ Zusätzlich wird angezeigt:
 
 ## 👥 Dein Clan
 
-![Dein Clan](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl10.png)
+![Dein Clan](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl2.png)
 
 Im Bereich **Dein Clan** werden die wichtigsten Clan-Daten angezeigt.
 
@@ -64,7 +64,7 @@ angezeigt.
 
 ## 📈 Clan-Level
 
-![Clan-Level](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl2.png)
+![Clan-Level](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl10.png)
 
 Der Clan besitzt ein eigenes Level-System.
 
