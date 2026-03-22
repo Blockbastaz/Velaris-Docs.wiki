@@ -87,7 +87,7 @@ Wichtig:
 
 ## 💰 Clan-Bank
 
-![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl4.png)
+![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
 
 Die Clan-Bank verwaltet die gemeinsamen Werte des Clans.
 
