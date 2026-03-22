@@ -37,7 +37,7 @@ Dazu gehören unter anderem:
 
 Mit dem **Timber Upgrade** erlernst du die Timber-Fähigkeit.
 
-Laut Beschreibung:
+
 - Bäume können mit **1 Klick** gefällt werden
 
 ---
@@ -48,7 +48,7 @@ Laut Beschreibung:
 
 Dieses Upgrade schaltet zusätzliche Homes frei.
 
-Laut Menü:
+
 - Homes können mit `/sethome <name>` gesetzt werden
 
 ---
@@ -59,7 +59,7 @@ Laut Menü:
 
 Mit diesem Upgrade kannst du das Biom auf deinem Plot ändern.
 
-Laut Beschreibung:
+
 - Das Biom kann mit `/plotbiom` geändert werden
 
 ---
@@ -94,7 +94,7 @@ Dieses Upgrade erhöht die maximale Anzahl an Hoppern auf deinem Plot.
 
 Im Upgrade-Menü gibt es außerdem eine Freischaltung für zusätzliche Plots.
 
-Laut Beschreibung:
+
 - zusätzliche Plots freischalten
 - mehrere Projekte gleichzeitig bauen
 
