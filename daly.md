@@ -35,7 +35,7 @@ Dadurch ist direkt erkennbar:
 
 ## 🎁 Tägliche Belohnung
 
-![Tägliche Belohnung](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da3.png)
+![Tägliche Belohnung](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da4.png)
 
 Die normale tägliche Belohnung besteht laut Anzeige aus:
 
@@ -48,7 +48,7 @@ Diese Belohnung kann täglich eingesammelt werden.
 
 ## 📊 Informationen & Statistiken
 
-![Tages Bonus Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da4.png)
+![Tages Bonus Informationen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/da3.png)
 
 Das Informationsmenü zeigt zusätzliche Statistiken und Sonderbelohnungen.
 
@@ -94,7 +94,7 @@ Im gezeigten Beispiel für einen **Spezialtag** enthält die Belohnung:
 
 ### Wöchentlich
 - **2x Daily Kiste**
-- **+5.000 Bonus-Coins**
+- **+5.000 Bonus**
 
 ---
 
