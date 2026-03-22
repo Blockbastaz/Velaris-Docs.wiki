@@ -12,4 +12,5 @@
 - [Arena](./Arena)
 - [Kisten](./kisten)
 - [AFK System](./AFK)
+- [Daly Belohnungen](./daly)
 - [Spawn](./spawn)
