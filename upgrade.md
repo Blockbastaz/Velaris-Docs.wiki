@@ -8,7 +8,7 @@ Das Upgrade-System erweitert verschiedene Account- und Plot-Funktionen auf dem S
 
 ## 📌 Übersicht
 
-![Account Upgrades](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u1.png)
+![Account Upgrades](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u9.png)
 
 Die Upgrades werden über den Bereich **Account Upgrades** verwaltet.
 
