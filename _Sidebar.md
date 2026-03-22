@@ -4,3 +4,4 @@
 - [Home](./Home)
 - [Commands](./Commands)
 - [Ränge](./Ränge)
+- [Spawner](./Spawner)
