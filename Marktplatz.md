@@ -1,29 +1,27 @@
 # 🛒 Marktplatz
 
-![Marktplatz](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M11.png)
-
-Der Marktplatz ist das zentrale Handelssystem auf Zavion.  
-Hier kannst du direkt mit anderen Spielern handeln oder seltene Gegenstände über das Auktionshaus verkaufen.
+Der Marktplatz ist das Handelssystem auf Zavion.  
+Dort kannst du Items kaufen, verkaufen und Aufträge erstellen. Zusätzlich gibt es ein Auktionshaus.
 
 ---
 
 ## 📌 Übersicht
 
-![Auswahl](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M10.png)
+![Auswahl Marktplatz und Auktionshaus](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M10.png)
 
 ![Information](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M9.png)
 
-Das Handelssystem besteht aus zwei Bereichen:
+Laut Menü gibt es zwei Bereiche:
 
 ### 🛒 Marktplatz
-- direkter Kauf und Verkauf von Items
-- flexible Mengen und Preise
-- ideal für Ressourcen, Blöcke und normale Handelswaren
+- Handel mit Ressourcen
+- Blöcke & Items kaufen/verkaufen
+- Flexible Mengen
 
 ### 🔨 Auktionshaus
-- Versteigerung besonderer oder seltener Items
-- Spieler können auf laufende Auktionen bieten
-- eher für wertvolle oder exklusive Gegenstände gedacht
+- Seltene Items versteigern
+- Auf Waffen bieten
+- Exklusive Gegenstände
 
 ---
 
@@ -31,46 +29,42 @@ Das Handelssystem besteht aus zwei Bereichen:
 
 ![Marktplatz GUI](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M8.png)
 
-Im Marktplatz siehst du alle aktuell verfügbaren Angebote.
-
-Hier kannst du:
-- Angebote durchsuchen
-- Items kaufen
-- eigene Kauf- oder Verkaufsaufträge erstellen
+Im Marktplatz werden die aktuell verfügbaren Angebote angezeigt.  
+Dort kannst du Angebote durchsuchen und handeln.
 
 ---
 
-## ⚙️ Auftrag erstellen
+## ⚙️ Aufträge erstellen
 
 ![Neuer Auftrag](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M6.png)
 
-Um einen Auftrag zu erstellen, öffnest du zuerst den Punkt **Neuer Auftrag**.
+Über **Neuer Auftrag** kannst du neue Aufträge erstellen.
 
-Dabei gilt:
+Aus dem Menü:
 - **Linksklick** → Kaufauftrag erstellen
 - **Rechtsklick** → Verkaufsauftrag erstellen
 
+Zusätzlich wird angezeigt:
+- **Aufträge:** `0 / 12`
+- **Verbleibend:** `12`
+
 Wichtig:
-- halte das gewünschte Item in der Hand
-- beachte, wie viele Aufträge du bereits nutzt
-- freie Aufträge werden dir direkt angezeigt
+- **Halte das Item in der Hand**
 
 ---
 
 ## 📝 Menge und Preis festlegen
 
-![Preis Eingabe](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M5.png)
+![Preis pro Stück](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M5.png)
 
-Danach legst du fest:
+Beim Erstellen eines Auftrags legst du fest:
 
 - **Anzahl**
 - **Preis pro Stück**
 
-Beispiel:
-- Menge: `64`
-- Preis pro Stück: `10.50`
-
-So bestimmst du genau, wie dein Angebot auf dem Marktplatz erscheint.
+Beispiel aus dem Menü:
+- Anzahl: `z. B. 64`
+- Preis pro Stück: `z. B. 10.50`
 
 ---
 
@@ -78,7 +72,7 @@ So bestimmst du genau, wie dein Angebot auf dem Marktplatz erscheint.
 
 ![Verkaufsauftrag](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M7.png)
 
-Ein Verkaufsauftrag zeigt dir alle wichtigen Daten:
+Ein Verkaufsauftrag zeigt unter anderem:
 
 - Ersteller
 - Item
@@ -87,187 +81,124 @@ Ein Verkaufsauftrag zeigt dir alle wichtigen Daten:
 - Gesamtpreis
 - Erstellungszeit
 
-### Kaufoptionen
-- **Linksklick** → alles kaufen
+Beispiel aus dem Screenshot:
+- Item: `Sandstone`
+- Menge: `1856 / 1856`
+- Preis/Stück: `10.00`
+- Gesamt: `18560.00`
+
+Kaufoptionen:
+- **Linksklick** → Alles kaufen
 - **Rechtsklick** → 1 Stack kaufen
 
 ---
 
-## 💰 Einnahmen, Gebühren und XP
+## 💰 Einnahmen und XP
 
-![Einnahmen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M4.png)
+![Einnahmen im Chat](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M4.png)
 
-Nach einer erfolgreichen Transaktion bekommst du im Chat eine Übersicht.
+Nach einer Transaktion zeigt der Chat unter anderem:
 
-Dort siehst du:
 - Verkaufspreis
-- Verkäufersteuer / Gebühren
-- tatsächliche Einnahmen
-- erhaltene XP
+- Verkäufersteuer
+- Einnahmen
+- XP
+
+Beispiel aus dem Screenshot:
+- Verkaufspreis: `2000.00`
+- Verkäufersteuer: `(3.0%) -60.00`
+- Einnahmen: `1940.00`
+- `+5 XP`
 
 ---
 
 ## 📈 Handelslevel
 
-![Handelslevel Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M3.png)
+![Handelslevel](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M3.png)
 
-Der Marktplatz besitzt ein eigenes Handelslevel-System.
+Der Marktplatz hat ein eigenes Handelslevel-System.
 
-Durch Handel sammelst du XP und schaltest mit höheren Levels neue Vorteile frei.
-
----
-
-## 🌟 Aktuelles Level
-
-![Neuling Aktuell](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M1.png)
-
-Hier siehst du dein aktuelles Handelslevel mit:
-
-- freigeschalteten Vorteilen
-- aktuellem Fortschritt
-- XP bis zum nächsten Level
+Im Screenshot sieht man:
+- **Level:** `1 | Neuling`
+- **Fortschritt:** `10 / 100 XP`
+- **Aktive Vorteile:**
+  - Gebühren: `-0%`
+  - Priorität: `+0`
 
 ---
 
-## 🔒 Höhere Handelslevel
+## 🔒 Spätere Level
 
-![Handelslegende Gesperrt](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M2.png)
+![Handelslegende](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M2.png)
 
-Spätere Handelslevel sind zunächst gesperrt.
+Höhere Handelslevel können gesperrt sein.
 
-Dort siehst du:
-- welches Level benötigt wird
-- welche Vorteile du später freischaltest
+Im gezeigten Beispiel:
+- **Level:** `10`
+- Status: **GESPERRT**
+- Benötigt: **Level 10**
 
-Beispiele:
-- niedrigere Handelsgebühren
-- höhere Anzeigepriorität
-- Coin-Belohnungen
+Zukünftige Vorteile laut Screenshot:
+- `-50.0% Handelsgebühr`
+- `+30 Anzeigepriorität`
+- `100000 Coins Belohnung`
 
 ---
 
 # 🔨 Auktionshaus
 
-## 📌 Übersicht
+## Auktion oder Direktverkauf
 
-![Auktionshaus Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a1.png)
+![Auktionshaus erstellen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a6.png)
 
-Das Auktionshaus ist für Items gedacht, die nicht einfach direkt verkauft werden sollen.
-
-Es eignet sich besonders für:
-- seltene Gegenstände
-- wertvolle Items
-- besondere Einzelstücke
-- Angebote, bei denen Spieler gegenseitig bieten sollen
-
-Im Gegensatz zum normalen Marktplatz läuft hier nicht alles über einen festen Standardverkauf, sondern über eine Auktion oder einen Direktverkauf mit festem Preis.
-
----
-
-## ⚙️ Auktion erstellen
-
-![Auktion erstellen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a6.png)
-
-Wenn du ein Item im Auktionshaus einstellen willst, kannst du zwischen zwei Varianten wählen:
+Beim Erstellen im Auktionshaus gibt es zwei Möglichkeiten:
 
 - **Linksklick** → Auktion erstellen  
-  *(mit Startgebot und Bietern)*
+  *(mit Startgebot & Bietern)*
 
 - **Rechtsklick** → Direktverkauf  
-  *(fester Preis, kein Bieten)*
+  *(Festpreis, kein Bieten)*
 
-Zusätzlich wird dir angezeigt:
-- ob das Item richtig platziert wurde
-- welche Dauer aktuell ausgewählt ist
+Im Screenshot steht außerdem:
+- **Gewählte Dauer:** `10 Minuten`
 
 ---
 
-## 💵 Startgebot festlegen
+## 💵 Startgebot
 
 ![Startgebot](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a7.png)
 
-Bei einer normalen Auktion musst du zuerst ein **Startgebot** festlegen.
-
-Dieses Startgebot ist der Mindestbetrag, mit dem andere Spieler auf dein Item bieten können.
-
-Je interessanter oder seltener das Item ist, desto wichtiger ist ein sinnvoll gewählter Startpreis.
+Für eine Auktion wird ein **Startgebot** eingetragen.
 
 ---
 
-## ⏱️ Laufzeit auswählen
+## ⏱️ Laufzeiten und Gebühren
 
-Für Auktionen kannst du verschiedene Laufzeiten auswählen.  
-Je nach Dauer verändern sich auch die Gebühren.
+Aus den Screenshots ergeben sich diese Laufzeiten:
 
 ### 10 Minuten
-![10 Minuten](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a2.png)
-
-- Grundgebühr: **500 Coins**
-- Prozentuale Gebühr: **2.5%**
-
----
+- Grundgebühr: `500`
+- Prozentuale Gebühr: `2.5%`
 
 ### 1 Stunde
-![1 Stunde](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a3.png)
-
-- Grundgebühr: **700 Coins**
-- Prozentuale Gebühr: **3.5%**
-
----
+- Grundgebühr: `700`
+- Prozentuale Gebühr: `3.5%`
 
 ### 24 Stunden
-![24 Stunden](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a4.png)
-
-- Grundgebühr: **1500 Coins**
-- Prozentuale Gebühr: **4.5%**
-
----
+- Grundgebühr: `1500`
+- Prozentuale Gebühr: `4.5%`
 
 ### 48 Stunden
-![48 Stunden](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a5.png)
-
-- Grundgebühr: **1700 Coins**
-- Prozentuale Gebühr: **5.0%**
-
----
-
-## 📊 Welche Dauer lohnt sich?
-
-Welche Laufzeit sinnvoll ist, hängt vom Item ab:
-
-- **10 Minuten**  
-  gut für schnelle Verkäufe oder günstige Items
-
-- **1 Stunde**  
-  sinnvoll für normale Auktionen mit etwas mehr Reichweite
-
-- **24 Stunden**  
-  geeignet für wertvollere Items, die mehr Spieler sehen sollen
-
-- **48 Stunden**  
-  ideal für besonders seltene oder teure Gegenstände
-
-Je länger die Auktion läuft, desto mehr Spieler können sie sehen — allerdings steigen auch die Gebühren.
-
----
-
-## 🧠 Tipps
-
-- Vergleiche Preise, bevor du einen Auftrag einstellst
-- Normale Ressourcen verkaufen sich gut über den Marktplatz
-- Seltene Items lohnen sich eher im Auktionshaus
-- Regelmäßiger Handel erhöht dein Handelslevel
-- kurze Auktionen eignen sich für schnelle Verkäufe
-- lange Auktionen sind besser für seltene oder teure Items
+- Grundgebühr: `1700`
+- Prozentuale Gebühr: `5.0%`
 
 ---
 
 ## ℹ️ Hinweise
 
-- Der Marktplatz ist für direkten Handel gedacht
-- Das Auktionshaus ist für besondere oder seltene Gegenstände gedacht
-- Preise hängen immer vom aktuellen Markt ab
-- Gebühren unterscheiden sich je nach Handelsart und Laufzeit
+- Der Marktplatz ist für normalen Handel gedacht
+- Das Auktionshaus hat Auktionen und Direktverkäufe
+- Gebühren und Vorteile hängen vom System und teils vom Handelslevel ab
 
 ---
 
