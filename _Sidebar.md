@@ -1,17 +1,27 @@
 # 📖 Zavion Wiki
 
-### 🏠 Allgemein
+## 🏠 Allgemein
 - [Home](./Home)
-- [Commands](./Commands)
-- [Ränge](./Ränge)
-- [Spawner](./Spawner)
-- [Marktplatz](./Marktplatz)
-- [Plot System](./plot)
-- [Job System](./job)
-- [Account Upgrades](./upgrade)
-- [Arena](./Arena)
-- [Kisten](./kisten)
-- [AFK System](./AFK)
-- [Daly Belohnungen](./daly)
-- [Clan system](./clan)
 - [Spawn](./spawn)
+- [Commands](./Commands)
+
+## 👤 Spieler & Fortschritt
+- [Ränge](./Ränge)
+- [Account Upgrades](./upgrade)
+- [Daily Belohnungen](./daly)
+- [AFK System](./AFK)
+
+## 💰 Wirtschaft & Handel
+- [Marktplatz](./Marktplatz)
+- [Job System](./job)
+
+## 🌍 Gameplay Systeme
+- [Plot System](./plot)
+- [Spawner](./Spawner)
+- [Kisten](./kisten)
+
+## ⚔️ PvP & Events
+- [Arena](./Arena)
+
+## 👥 Community & Gruppen
+- [Clan System](./clan)
