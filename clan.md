@@ -59,7 +59,7 @@ angezeigt.
 
 ## 💰 Clan-Bank
 
-![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
+![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
 
 Die Clan-Bank verwaltet die gemeinsamen Werte des Clans.
 
@@ -102,7 +102,7 @@ Wichtig:
 
 ## 🏪 Clan-Shop
 
-![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
+![Clan-Shop](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
 
 Der Clan-Shop dient für **Upgrades und Cosmetics**.
 
