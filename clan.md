@@ -87,7 +87,7 @@ Wichtig:
 
 ## 💰 Clan-Bank
 
-![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
+![Clan-Bank](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl4.png)
 
 Die Clan-Bank verwaltet die gemeinsamen Werte des Clans.
 
@@ -122,7 +122,7 @@ Im gezeigten Beispiel:
 
 ## 🧾 Shop-Regeln
 
-![Shop-Info](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl4.png)
+![Shop-Info](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl8.png)
 
 Das Shop-Info-Menü zeigt wichtige Regeln:
 
