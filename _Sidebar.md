@@ -9,3 +9,4 @@
 - [Plot System](./plot)
 - [Job System](./job)
 - [Account Upgrades](./upgrade)
+- [Arena](./Arena)
