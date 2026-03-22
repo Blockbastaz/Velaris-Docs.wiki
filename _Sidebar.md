@@ -6,3 +6,4 @@
 - [Ränge](./Ränge)
 - [Spawner](./Spawner)
 - [Marktplatz](./Marktplatz)
+- [Plot System](./plot)
