@@ -11,3 +11,4 @@
 - [Account Upgrades](./upgrade)
 - [Arena](./Arena)
 - [Kisten](./kisten)
+- [AFK System](./AFK)
