@@ -2,7 +2,7 @@
 
 Das Upgrade-System erweitert verschiedene Account- und Plot-Funktionen auf dem Server.
 
-Über die Upgrades kannst du zusätzliche Freischaltungen für dein Grundstück und deinen Account erhalten.
+Über die Upgrades kannst du zusätzliche Freischaltungen für Bauprojekte, Lagerung, Plot-Verwaltung und Komfort erhalten.
 
 ---
 
@@ -12,99 +12,157 @@ Das Upgrade-System erweitert verschiedene Account- und Plot-Funktionen auf dem S
 
 Die Upgrades werden über den Bereich **Account Upgrades** verwaltet.
 
+Im Upgrade-Menü sind verschiedene Freischaltungen verfügbar, die deinen Account und dein Plot erweitern.
+
 ---
 
 ## 🧭 Upgrade-Menü
 
-![Upgrade Menü](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u9.png)
+Das Upgrade-Menü enthält unter anderem diese Bereiche:
 
-Im Upgrade-Menü sind verschiedene Freischaltungen verfügbar.
-
-Dazu gehören unter anderem:
 - weitere Plots
-- höheres Hopperlimit
-- Enderchest-Erweiterung
-- höheres Moblimit
+- Hopperlimit erhöhen
+- Enderchest erweitern
+- Moblimit erhöhen
 - Plot-Biom ändern
-- weitere Homes
+- weitere Homes freischalten
 - Timber-Fähigkeit
-
----
-
-## 🌲 Timber Upgrade
-
-![Timber Upgrade](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u3.png)
-
-Mit dem **Timber Upgrade** erlernst du die Timber-Fähigkeit.
-
-
-- Bäume können mit **1 Klick** gefällt werden
-
----
-
-## 🏠 Weitere Homes freischalten
-
-![Weitere Homes](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u4.png)
-
-Dieses Upgrade schaltet zusätzliche Homes frei.
-
-
-- Homes können mit `/sethome <name>` gesetzt werden
-
----
-
-## 🌿 Plot-Biom ändern
-
-![Plot-Biom ändern](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u5.png)
-
-Mit diesem Upgrade kannst du das Biom auf deinem Plot ändern.
-
-
-- Das Biom kann mit `/plotbiom` geändert werden
-
----
-
-## 🧟 Moblimit erhöhen
-
-![Moblimit erhöhen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u6.png)
-
-Dieses Upgrade erhöht das Moblimit auf deinem Plot.
-
----
-
-## 📦 Enderchest erweitern
-
-![Enderchest erweitern](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u7.png)
-
-Mit diesem Upgrade werden zusätzliche Enderchest-Slots freigeschaltet.
-
----
-
-## 🔻 Hopperlimit erhöhen
-
-![Hopperlimit erhöhen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u8.png)
-
-Dieses Upgrade erhöht die maximale Anzahl an Hoppern auf deinem Plot.
 
 ---
 
 ## 🏡 Weitere Plots freischalten
 
-![Weitere Plots](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u2.png)
+![Weitere Plots freischalten](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u2.png)
 
-Im Upgrade-Menü gibt es außerdem eine Freischaltung für zusätzliche Plots.
+Mit diesem Upgrade schaltest du zusätzliche Plots frei.
 
+### Effekt
+- pro Upgrade **+1 Plot**
 
-- zusätzliche Plots freischalten
-- mehrere Projekte gleichzeitig bauen
+### Ausbau
+- **10-mal** upgradebar
+
+### Gesamt
+- bis zu **+10 zusätzliche Plots**
 
 ---
 
-## 💡 Hinweise
+## 🔻 Hopperlimit erhöhen
 
-- Die Upgrades betreffen sowohl Plot-Funktionen als auch Account-Funktionen
-- Einige Upgrades verbessern direkt dein Grundstück
-- Andere erweitern Komfort- oder Bau-Funktionen
+![Hopperlimit erhöhen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u3.png)
+
+Mit diesem Upgrade erhöhst du die maximale Anzahl an Hoppern auf deinem Plot.
+
+### Effekt
+- pro Upgrade **+3 Hopper**
+
+### Ausbau
+- **20-mal** upgradebar
+
+### Gesamt
+- bis zu **+60 zusätzliche Hopper**
+
+---
+
+## 📦 Enderchest erweitern
+
+![Enderchest erweitern](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u4.png)
+
+Mit diesem Upgrade schaltest du zusätzliche Enderchest-Seiten frei.
+
+### Effekt
+- pro Upgrade **+1 Seite**
+
+### Ausbau
+- **6-mal** upgradebar
+
+### Gesamt
+- bis zu **+6 zusätzliche Enderchest-Seiten**
+
+---
+
+## 🧟 Moblimit erhöhen
+
+![Moblimit erhöhen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u5.png)
+
+Mit diesem Upgrade erhöhst du das Moblimit auf deinem Plot.
+
+### Effekt
+- pro Upgrade **+3 Moblimit**
+
+### Ausbau
+- **15-mal** upgradebar
+
+### Gesamt
+- bis zu **+45 Moblimit**
+
+---
+
+## 🌿 Plot-Biom ändern
+
+![Plot-Biom ändern](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u6.png)
+
+Mit diesem Upgrade kannst du das Biom auf deinem Plot ändern.
+
+Im Menü steht außerdem, dass das Biom mit `/plotbiom` geändert werden kann.
+
+### Ausbau
+- **maximales Level: 61**
+
+---
+
+## 🏠 Weitere Homes freischalten
+
+![Weitere Homes freischalten](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u7.png)
+
+Mit diesem Upgrade schaltest du zusätzliche Homes frei.
+
+Im Menü steht außerdem, dass Homes mit `/sethome <name>` gesetzt werden können.
+
+### Effekt
+- pro Upgrade **+1 Home**
+
+### Ausbau
+- **20-mal** upgradebar
+
+### Gesamt
+- bis zu **+20 zusätzliche Homes**
+
+---
+
+## 🌲 Timber Upgrade
+
+![Timber Upgrade](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/u8.png)
+
+Mit dem **Timber Upgrade** erlernst du die Timber-Fähigkeit.
+
+### Effekt
+- Bäume können mit **1 Klick** gefällt werden
+
+### Ausbau
+- **2-mal** upgradebar
+
+---
+
+## 💡 Zusammenfassung
+
+Die Upgrades erweitern vor allem diese Bereiche:
+
+- **Plot-Größe und Baufläche** durch mehr Plots
+- **Farm- und Technikmöglichkeiten** durch mehr Hopper und höheres Moblimit
+- **Lagerplatz** durch zusätzliche Enderchest-Seiten
+- **Komfort** durch mehr Homes
+- **Optik** durch Plot-Biome
+- **Spezialfähigkeiten** wie Timber
+
+---
+
+## ℹ️ Hinweise
+
+- Einige Upgrades betreffen direkt dein Plot
+- andere Upgrades verbessern Komfort oder Lagerung
+- mehrere Upgrades lassen sich über viele Stufen ausbauen
+- nicht alle Upgrades haben die gleiche maximale Ausbau-Stufe
 
 ---
 
