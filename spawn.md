@@ -3,7 +3,7 @@
 Der Spawn ist der zentrale Ausgangspunkt des Servers.  
 Von hier aus sind die wichtigsten Systeme, NPCs und Bereiche direkt erreichbar.
 
-![Spawn Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/spawn2.png)
+![Spawn Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/Spawn.png)
 
 ---
 
