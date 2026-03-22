@@ -2,7 +2,7 @@
 
 ![Marktplatz](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/M11.png)
 
-Der Marktplatz ist das zentrale Handelssystem auf dem Server.  
+Der Marktplatz ist das zentrale Handelssystem auf Zavion.  
 Hier kannst du direkt mit anderen Spielern handeln oder seltene Gegenstände über das Auktionshaus verkaufen.
 
 ---
@@ -146,12 +146,119 @@ Beispiele:
 
 ---
 
+# 🔨 Auktionshaus
+
+## 📌 Übersicht
+
+![Auktionshaus Übersicht](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a1.png)
+
+Das Auktionshaus ist für Items gedacht, die nicht einfach direkt verkauft werden sollen.
+
+Es eignet sich besonders für:
+- seltene Gegenstände
+- wertvolle Items
+- besondere Einzelstücke
+- Angebote, bei denen Spieler gegenseitig bieten sollen
+
+Im Gegensatz zum normalen Marktplatz läuft hier nicht alles über einen festen Standardverkauf, sondern über eine Auktion oder einen Direktverkauf mit festem Preis.
+
+---
+
+## ⚙️ Auktion erstellen
+
+![Auktion erstellen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a6.png)
+
+Wenn du ein Item im Auktionshaus einstellen willst, kannst du zwischen zwei Varianten wählen:
+
+- **Linksklick** → Auktion erstellen  
+  *(mit Startgebot und Bietern)*
+
+- **Rechtsklick** → Direktverkauf  
+  *(fester Preis, kein Bieten)*
+
+Zusätzlich wird dir angezeigt:
+- ob das Item richtig platziert wurde
+- welche Dauer aktuell ausgewählt ist
+
+---
+
+## 💵 Startgebot festlegen
+
+![Startgebot](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a7.png)
+
+Bei einer normalen Auktion musst du zuerst ein **Startgebot** festlegen.
+
+Dieses Startgebot ist der Mindestbetrag, mit dem andere Spieler auf dein Item bieten können.
+
+Je interessanter oder seltener das Item ist, desto wichtiger ist ein sinnvoll gewählter Startpreis.
+
+---
+
+## ⏱️ Laufzeit auswählen
+
+Für Auktionen kannst du verschiedene Laufzeiten auswählen.  
+Je nach Dauer verändern sich auch die Gebühren.
+
+### 10 Minuten
+![10 Minuten](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a2.png)
+
+- Grundgebühr: **500 Coins**
+- Prozentuale Gebühr: **2.5%**
+
+---
+
+### 1 Stunde
+![1 Stunde](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a3.png)
+
+- Grundgebühr: **700 Coins**
+- Prozentuale Gebühr: **3.5%**
+
+---
+
+### 24 Stunden
+![24 Stunden](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a4.png)
+
+- Grundgebühr: **1500 Coins**
+- Prozentuale Gebühr: **4.5%**
+
+---
+
+### 48 Stunden
+![48 Stunden](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/a5.png)
+
+- Grundgebühr: **1700 Coins**
+- Prozentuale Gebühr: **5.0%**
+
+---
+
+## 📊 Welche Dauer lohnt sich?
+
+Welche Laufzeit sinnvoll ist, hängt vom Item ab:
+
+- **10 Minuten**  
+  gut für schnelle Verkäufe oder günstige Items
+
+- **1 Stunde**  
+  sinnvoll für normale Auktionen mit etwas mehr Reichweite
+
+- **24 Stunden**  
+  geeignet für wertvollere Items, die mehr Spieler sehen sollen
+
+- **48 Stunden**  
+  ideal für besonders seltene oder teure Gegenstände
+
+Je länger die Auktion läuft, desto mehr Spieler können sie sehen — allerdings steigen auch die Gebühren.
+
+---
+
 ## 🧠 Tipps
 
 - Vergleiche Preise, bevor du einen Auftrag einstellst
 - Normale Ressourcen verkaufen sich gut über den Marktplatz
 - Seltene Items lohnen sich eher im Auktionshaus
 - Regelmäßiger Handel erhöht dein Handelslevel
+- kurze Auktionen eignen sich für schnelle Verkäufe
+- lange Auktionen sind besser für seltene oder teure Items
 
 ---
 
@@ -160,6 +267,7 @@ Beispiele:
 - Der Marktplatz ist für direkten Handel gedacht
 - Das Auktionshaus ist für besondere oder seltene Gegenstände gedacht
 - Preise hängen immer vom aktuellen Markt ab
+- Gebühren unterscheiden sich je nach Handelsart und Laufzeit
 
 ---
 
