@@ -9,7 +9,7 @@ Hier kannst du Items direkt mit anderen Spielern handeln oder seltene Items übe
 
 ## 📊 Übersicht
 
-![Auswahl](https://github.com/Blockbastaz/Avenox-Docs/blob/main/M1.png)
+![Auswahl](https://github.com/Blockbastaz/Avenox-Docs/main/M1.png)
 
 ![Info](images/market/M2.png)
 
