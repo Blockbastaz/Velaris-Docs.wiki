@@ -140,7 +140,7 @@ Außerdem gilt:
 
 ## 🎨 Clanladen-Kategorien
 
-![Clanladen Vorschau](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl3.png)
+![Clanladen Vorschau](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/cl9.png)
 
 Die Vorschau zeigt, dass im Clanladen verschiedene Kategorien und Freischaltungen verfügbar sind.
 
