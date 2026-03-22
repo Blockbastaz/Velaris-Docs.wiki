@@ -10,9 +10,12 @@ Das System ist auf passives Sammeln ausgelegt und belohnt je nach Rang unterschi
 
 ![AFK-Arena Portal](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/afk1.png)
 
-Die AFK-Arena wird über ein Portal betreten.
+Die AFK-Welt kann auf zwei Arten betreten werden:
 
-Laut Anzeige:
+- über das **Portal**
+- mit dem Command **`/afk`**
+
+
 - das Portal startet die AFK-Session
 - in der AFK-Arena werden **Galaxy-Chips** verdient
 - zusätzlich wird angezeigt, wie viele Spieler sich aktuell in der AFK-Arena befinden
@@ -61,13 +64,15 @@ Zusätzlich gibt es eine **AFK-Topliste**.
 Dort werden Spieler mit ihrer gesamten AFK-Zeit angezeigt.  
 Die Liste zeigt eine Rangordnung der aktivsten AFK-Spieler.
 
+
+
 ---
 
 ## 🧭 Ablauf
 
 Das System funktioniert grundsätzlich so:
 
-1. Portal zur AFK-Arena betreten  
+1. AFK-Welt per **Portal** oder **`/afk`** betreten  
 2. AFK-Session starten  
 3. während der AFK-Zeit Galaxy-Chips sammeln  
 4. je nach Rang eine höhere Belohnung pro Minute erhalten  
