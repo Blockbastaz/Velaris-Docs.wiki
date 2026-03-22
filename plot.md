@@ -129,10 +129,6 @@ Hebt einen Ausschluss von deinem Plot wieder auf.
 
 ---
 
-### `/plot pardon <Spieler>`
-Entfernt bestehende Einschränkungen oder Ausschlüsse für einen Spieler wieder.
-
----
 
 ### `/plot kick <Spieler>`
 Wirft einen Spieler sofort von deinem Plot.
@@ -147,7 +143,7 @@ Das ändert keine Rechte dauerhaft, sondern entfernt den Spieler nur aktuell vom
 - **trust** → bauen erlaubt, auch wenn du offline bist  
 - **deny** → Spieler darf das Plot nicht mehr betreten  
 - **kick** → Spieler wird nur aktuell vom Plot geworfen  
-- **remove / untrust / undeny / unban / pardon** → gesetzte Rechte oder Einschränkungen werden wieder aufgehoben  
+- **remove / untrust / undeny / unban ** → gesetzte Rechte oder Einschränkungen werden wieder aufgehoben  
 
 ---
 
