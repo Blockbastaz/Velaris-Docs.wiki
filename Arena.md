@@ -1,107 +1,58 @@
 # ⚔️ Arena
 
-![Arena](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/ar1.png)
+Die **Arena** ist der PvP-Bereich des Citybuild. Kämpfe gegen andere Spieler, erhöhe dein Arena-Level und sichere deine Items mit einer Versicherung ab.
 
-Die Arena ist der PvP-Bereich des Servers.  
-Dort kannst du gegen andere Spieler kämpfen, dein Arena-Level erhöhen und mit einer Versicherung deine Verluste absichern.
-
----
-
-## 📌 Übersicht
-
-![Arena Menü](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/ar2.png)
-
-Im Arena-Menü gibt es zwei Hauptbereiche:
-
-- **Beitreten**
-- **Versicherung**
-
-Zusätzlich gibt es ein eigenes **Arena-Level-System**.
-
----
-
-## 🗡️ Arena betreten
-
-![Arena betreten](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/ar4.png)
-
-Über **Beitreten** kannst du die Arena betreten.
-
-Im Menü wird unter anderem angezeigt:
-- die **aktuelle Karte**
-- die **Anzahl der Spieler**
-
-Im gezeigten Beispiel:
-- Karte: **Schatzkammer**
-- Spieler: **0**
-
-### Wichtiger Hinweis
-Wenn du **keine Versicherung** hast, verlierst du beim Tod **alle deine Items**.
+![Arena-Menü – BILD EINFÜGEN](images/arena-menue.png)
 
 ---
 
 ## 🛡️ Versicherung
 
-![Versicherung kaufen](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/ar3.png)
+Eine Versicherung schützt deine Items, falls du im Kampf stirbst.
 
-In der Arena kannst du eine Versicherung kaufen.
+- **Kosten:** 20.000 Coins
+- **Effekt:** Du behältst dein Inventar beim Tod
+- **Bonus:** Der Gegner erhält die Hälfte (10.000 Coins)
 
-### Effekt
-Die Versicherung schützt dich, wenn du im Kampf stirbst.
-
-### Kosten
-- **20.000 Coins**
-
-### Besonderheit
-Laut Menü bekommt der Gegner bei deinem Tod:
-- **die Hälfte deiner Versicherung**
+> ⚠️ **Ohne Versicherung** verlierst du beim Tod alle deine Items.
 
 ---
 
 ## 📈 Arena-Level
 
-![Arena Level](https://raw.githubusercontent.com/Blockbastaz/Avenox-Docs/main/ar5.png)
+Die Arena hat ein eigenes Level-System (max. **Level 100**).
 
-Die Arena besitzt ein eigenes Level-System.
+Du steigerst dein Level durch:
 
-Laut Menü erhöhst du dein Arena-Level durch:
-- **Kills**
-- **Tode**
-- **Versicherungen**
+- **Kills** (+0,2 XP)
+- **Tode** (+0,2 XP)
+- **Versicherungen** (+5 XP)
 
-Zusätzlich bekommst du durch dein Arena-Level auch **Vorteile außerhalb der Arena**.
+### Belohnungen
 
----
-
-## 🏆 Level-System
-
-Das Arena-System besitzt insgesamt **100 Level**.
-
-Nach deiner Angabe läuft das Belohnungssystem in diesem Muster:
-
-- **Level 1** → **+5% XP**
-- **Level 2** → **+5% XP** und **+50 Galaxy Chips**
-
-Dieses Muster wiederholt sich bis **Level 100**.
+| Level | Belohnung |
+|---|---|
+| Jedes Level | +5 % Minecraft-XP |
+| Gerade Level | +50 Galaxy-Chips |
+| 5 | Titel „Kämpfer" |
+| 10 | Ender-Schwert |
+| 15 | 50.000 Coins |
+| 20 | Custom-Fähigkeit |
 
 ---
 
-## 🧠 So funktioniert die Arena
+## 🧠 Ablauf
 
-1. Arena-Menü öffnen  
-2. optional eine Versicherung kaufen  
-3. Arena betreten  
-4. gegen andere Spieler kämpfen  
-5. durch Kills, Tode und Versicherungen dein Arena-Level erhöhen  
-
----
-
-## ⚠️ Hinweise
-
-- Ohne Versicherung verlierst du beim Tod deine Items
-- Die Arena hat ein eigenes Level-System
-- Arena-Level bringen auch Vorteile außerhalb der Arena
-- Das System geht bis **Level 100**
+1. Arena-Menü öffnen (`/arena`)
+2. Optional eine Versicherung kaufen
+3. Arena betreten
+4. Gegen andere Spieler kämpfen
+5. Arena-Level durch Kills & Tode erhöhen
 
 ---
 
-© Zavion.de
+<div align="center">
+
+**[Zurück zur Startseite](./Home)**
+
+</div>

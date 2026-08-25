@@ -1,215 +1,130 @@
 # 💎 Ränge & Vorteile
 
-Auf Zavion kannst du verschiedene Ränge erwerben, die dir zusätzliche Features, Commands und Vorteile bieten.
+Auf Velaris kannst du Ränge erwerben, die dir zusätzliche Features, Befehle und Vorteile bieten. Jeder Rang enthält automatisch alle Vorteile der vorherigen.
 
-👉 Jeder Rang enthält automatisch alle Vorteile der vorherigen Ränge.
+> 🛒 Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
 
----
-
-## ⭐ VIP
-
-**Preis:** 10,00€
-
-Der VIP-Rang bietet dir mehr Komfort, bessere Kontrolle und zusätzliche Freiheiten im Alltag.
+![Rang-Übersicht – BILD EINFÜGEN](images/raenge-uebersicht.png)
 
 ---
 
-### 🛡️ Vorteile
+## ⭐ VIP — 4,99 €
 
-- Kein AFK-Kick  
-- Zugang zur Farmwelt, auch wenn sie voll ist  
-- Zugang zum Citybuild, auch wenn er voll ist  
-- Discord Rang: **VIP**  
+Der perfekte Einstieg in mehr Komfort.
 
----
-
-### 🛠️ Commands
-
-- `/anvil` – Amboss überall öffnen  
-- `/hat` – Item als Hut tragen  
-- `/exp` – XP-Level anzeigen  
-- `/playtime` – Spielzeit einsehen  
+- Farbiger Chat-Prefix
+- +2 zusätzliche Homes
+- Cosmetics (`/hat`)
+- 5 % Rabatt im Shop
+- Tägliche Bonus-Kiste
+- Bevorzugter Join
+- Zugang zur VIP-Lounge
 
 ---
 
-### 🎨 Chat & Darstellung
+## ⭐ VIP+ — 6,99 €
 
-- Farben im Chat  
-- Farben in `/msg`  
+Mehr Style, mehr Extras für echte Stammgäste.
 
----
-
-## 💎 VIP+
-
-**Preis:** 20,00€  
-*(beinhaltet alle VIP Vorteile)*
-
----
-
-### 🧭 Erweiterte Tools
-
-- `/cartographytable`  
-- `/grindstone`  
-- `/loom`  
-- `/itemname` & `/itemrename`  
+- Alle VIP-Vorteile
+- +4 zusätzliche Homes
+- 10 % Rabatt im Shop
+- `/nick` (eingeschränkt)
+- Erweiterte Cosmetics
+- 2× Tägliche Kisten
+- Eigene Particle-Effekte
+- `/feed` (1× pro Stunde)
+- Exklusiver Chat-Tag
 
 ---
 
-### ⚔️ Gameplay-Vorteile
+## 👑 MVIP — 14,99 €
 
-- XP bleibt beim Tod erhalten  
-- `/ptime` – eigene Tageszeit  
-- `/pweather` – eigenes Wetter  
+Der Klassiker für ambitionierte Spieler.
 
----
-
-### 📦 Erweiterungen
-
-- +5 Plots → insgesamt **9**  
-- +2 Enderchest-Seiten  
-- +3 Homes → insgesamt **7**  
-- +2 öffentliche Homes  
-
----
-
-### 🌍 Zugang
-
-- Discord Rang: **VIP+**  
+- Alle VIP+-Vorteile
+- +6 zusätzliche Homes
+- 15 % Rabatt im Shop
+- `/fly` in der Lobby
+- Animierter Prefix
+- 3× Tägliche Kisten
+- `/heal` (1× pro Stunde)
+- Haustier-Cosmetics
+- Früher Zugang zu Events
 
 ---
 
-## 👑 MVIP
+## 👑 MVIP+ — 19,99 €
 
-**Preis:** 40,00€  
-*(beinhaltet alle vorherigen Vorteile)*
+Premium-Komfort mit vollem Funktionsumfang.
 
----
-
-### 🧭 Erweiterte Commands
-
-- `/invsee` *(Inventar anderer Spieler ansehen)*  
-- `/smithingtable`  
-- `/stonecutter`  
-- Farbcodes auf Schildern  
-
----
-
-### 🍏 Komfort & Utility
-
-- `/feed` – alle 10 Minuten  
-- `/heal` – alle 20 Minuten  
-- `/repair` – alle 60 Minuten  
-- `/nick` & `/realname`  
+- Alle MVIP-Vorteile
+- +8 zusätzliche Homes
+- 20 % Rabatt im Shop
+- `/nick` (voll)
+- Eigene Join-Nachricht
+- 4× Tägliche Kisten
+- `/workbench` & `/enderchest`
+- Exklusive Particles
+- Doppelte Voting-Belohnung
+- Beta-Tester-Zugang
+- Eigene Chat-Farbe
 
 ---
 
-### 📦 Erweiterungen
+## 👑 MVIP++ — 29,99 €
 
-- +7 Plots → insgesamt **16**  
-- +1 Enderchest-Seite  
-- +2 Homes → insgesamt **9**  
-- +1 öffentliches Home  
+Das Maximum an Style und Belohnungen.
 
----
-
-### 🌍 Zugang
-
-- Discord Rang: **MVP**  
-
----
-
-## 🔥 MVIP+
-
-**Preis:** 60,00€  
-*(beinhaltet alle vorherigen Vorteile)*
+- Alle MVIP+-Vorteile
+- +12 zusätzliche Homes
+- 25 % Rabatt im Shop
+- Exklusiver Rang-Glow
+- Eigene Leave-Nachricht
+- 5× Tägliche Kisten
+- `/skull` & erweiterte Hüte
+- Legendäre Particles
+- Dreifache Voting-Belohnung
+- Prioritäts-Support
+- Monatliche Bonus-Coins
 
 ---
 
-### 🎨 Personalisierung
+## 🚀 MASTER — 49,99 €
 
-- Farbcodes im `/nick`  
+Der höchste käufliche Rang — alles inklusive.
 
----
-
-### 🕊️ Movement & Schutz
-
-- `/fly` in der Plotwelt  
-- Kein Inventarverlust in der Farmwelt  
-
----
-
-### 🍏 Verbesserte Commands
-
-- `/feed` – alle 5 Minuten  
-- `/heal` – alle 10 Minuten  
-- `/repair` – alle 30 Minuten  
+- Alle MVIP++-Vorteile
+- Unbegrenzte Homes
+- 30 % Rabatt im Shop
+- Exklusiver MASTER-Glow
+- Volle `/nick`-Freiheit
+- 7× Tägliche Kisten
+- Alle Cosmetics freigeschaltet
+- Mythische Particles
+- Vierfache Voting-Belohnung
+- Direkter Draht zum Team
+- Eigenes Mini-Event pro Monat
+- Platz in der Hall of Fame
 
 ---
 
-### 📦 Erweiterungen
+## 🛡️ TEAM — Per Bewerbung
 
-- +9 Plots → insgesamt **25**  
-- +1 Enderchest-Seite  
-- +2 Homes → insgesamt **11**  
-- +1 öffentliches Home  
+Werde Teil des Teams und gestalte mit.
 
----
+- Exklusiver Team-Prefix
+- Moderations-Werkzeuge
+- Zugang zum Team-Channel
+- Alle Cosmetics & unbegrenzte Homes
+- Exklusiver Team-Glow
 
-### 🌍 Zugang
-
-- Discord Rang: **MVP+**  
-
----
-
-## 🚀 MVIP++ Weekly
-
-**Preis:** 10,00€ / Woche  
-*(zeitlich begrenzte Erweiterung auf Basis von MVIP+)*
+> 📝 Bewirb dich auf [velaris.space](https://velaris.space).
 
 ---
 
-### ✨ Enthält
+<div align="center">
 
-- Alle Vorteile von **MVIP+**  
-- Erweiterte Slots, Homes, Enderchest & Plots  
-- `/fly` in der Plotwelt  
-- Kein Inventarverlust in der Farmwelt  
-- Discord Rang: **MVIP++**  
+**[Zurück zur Startseite](./Home)**
 
----
-
-### ⚡ Premium-Cooldowns
-
-- `/feed` – alle 2 Minuten  
-- `/heal` – alle 5 Minuten  
-- `/repair` – alle 15 Minuten  
-
----
-
-### 📢 Exklusive Features
-
-#### `/werbung`
-Sende eine Nachricht an **alle Spieler gleichzeitig**.
-
----
-
-#### `/pay *`
-Überweise Geld an **alle online Spieler gleichzeitig**.
-
----
-
-#### 🎁 VIP verschenken
-
-- Verschenke den VIP Rang für **1 Woche**  
-- Maximal **2x pro Monat**  
-
----
-
-## ℹ️ Hinweis
-
-- Alle höheren Ränge beinhalten automatisch die Vorteile der niedrigeren  
-- Änderungen sind jederzeit möglich  
-
----
-
-© Zavion.de
+</div>

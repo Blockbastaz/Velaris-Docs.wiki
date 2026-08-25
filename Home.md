@@ -1,203 +1,78 @@
-# 🏠 Startseite
+# 🌌 Velaris Network
 
-Willkommen im offiziellen **Zavion Wiki**!
+Willkommen im offiziellen Wiki des **Velaris Network** — dein Minecraft-Netzwerk für langfristigen Spielspaß.
 
-Zavion ist ein Minecraft-Netzwerk, das sich auf einen strukturierten und langfristigen **Citybuild-Spielmodus** konzentriert.  
-Im Mittelpunkt stehen Wirtschaft, Fortschritt und verschiedene miteinander verbundene Systeme.
-
-Dieses Wiki dient als zentrale Anlaufstelle für alle Spieler – egal ob Anfänger oder fortgeschritten.
+Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben willst oder in der **Farmwelt** Ressourcen farmst: Hier findest du alles, was du für einen guten Start brauchst.
 
 ---
 
-## 📖 Einführung
+## 🚀 Schnellstart
 
-Auf Zavion baust du dir Schritt für Schritt deinen eigenen Fortschritt auf.
+| | |
+|---|---|
+| **Server-IP (Java)** | `velaris.space` |
+| **Bedrock (Geyser)** | `velaris.space` · Port `19132` |
+| **Version** | Minecraft **1.21.x** |
+| **Website** | [velaris.space](https://velaris.space) |
+| **Discord** | [discord.gg/velaris](https://discord.gg/velaris) |
 
-Du startest mit wenig Ressourcen und arbeitest dich hoch durch:
-- Farmen und Geld verdienen  
-- Ausbau deines Grundstücks  
-- Nutzung verschiedener Systeme  
-- Optimierung deiner Spielweise  
-
-Das Ziel ist es, langfristig stärker, effizienter und unabhängiger zu werden.
-
----
-
-## 🧭 Was findest du im Wiki?
-
-Dieses Wiki ist in mehrere Bereiche unterteilt:
-
-- **Grundlagen** → Einstieg und erste Schritte  
-- **Commands** → alle wichtigen Befehle  
-- **Systeme** → AFK, PvP, Upgrades usw.  
-- **Währungen** → Coins, Spezialwährungen  
-- **Mechaniken** → wie Dinge im Detail funktionieren  
-
-Jede Seite erklärt ein System vollständig und verständlich.
+![Spawn-Übersicht – BILD EINFÜGEN](images/spawn-uebersicht.png)
 
 ---
 
-## 🚀 Erste Schritte
+## 🗺️ Unsere Spielmodi
 
-### 1. Server beitreten
-Zavion.de
+- **🏙️ Citybuild** — Dein eigenes Grundstück, Wirtschaft, Jobs, Spawner & mehr.
+- **⚔️ SMP** — Klassisches Survival mit Duels, Kisten und Events.
+- **🌾 Farmwelt** — Ressourcen-Welt mit regelmäßigem Reset.
+- **💠 Lobby** — Zentraler Hub, der alle Bereiche verbindet.
 
----
-
-### 2. Orientierung
-
-Nach dem Join solltest du zuerst:
-
-- dich am Spawn orientieren  
-- grundlegende Commands nutzen  
-- erste Einnahmequellen aufbauen  
+➡️ Details: [Spielmodi](./Spielmodi)
 
 ---
 
-### 3. Wichtige Commands
+## 🧭 Erste Schritte
 
-- `/spawn` → zurück zum Spawn  
-- `/navigator` → Wechsel zwischen Bereichen  
-- `/enderchest` → Zugriff auf deine Items  
-
----
-
-### 4. Fortschritt starten
-
-Typischer Ablauf:
-
-1. erste Einnahmequelle aufbauen  
-2. Ressourcen sammeln  
-3. Systeme freischalten  
-4. Upgrades kaufen  
-5. Effizienz steigern  
+1. **Beitreten** — Verbinde dich mit `velaris.space`.
+2. **Orientieren** — Nutze den [Navigator](./Navigator), um Spielmodi zu wechseln.
+3. **Citybuild starten** — Beanspruche dein erstes [Plot](./Plots).
+4. **Geld verdienen** — Sammle [Jobs](./Jobs), farme [Spawner](./Spawner) oder handle am [Marktplatz](./Marktplatz).
+5. **Belohnungen sichern** — Hole dir täglich deinen [Tages-Bonus](./Tages-Belohnungen).
 
 ---
 
-## 🏙️ Spielmodus: Citybuild
+## 💎 Wichtigste Systeme
 
-Der zentrale Spielmodus auf Zavion.
-
-Hier liegt der Fokus auf:
-
-- eigenem Grundstück  
-- Aufbau von Farmen  
-- Handel mit anderen Spielern  
-- langfristigem Fortschritt  
-
-Citybuild bildet die Grundlage für alle weiteren Systeme.
+| System | Beschreibung |
+|---|---|
+| [Ränge](./Ränge) | VIP bis MASTER — Vorteile & Befehle |
+| [Währungen](./Waehrungen) | Coins, Credits, Galaxy-Chips & Azure |
+| [Kisten](./Kisten) | Keys, Previews & Seltenheiten |
+| [Clan-System](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
+| [Commands](./Commands) | Alle wichtigen Befehle |
 
 ---
 
-## ⚙️ Systeme im Überblick
+## 🧭 Aufbau des Wikis
 
-Zavion besteht aus mehreren miteinander verbundenen Systemen.
+Das Wiki ist in Bereiche gegliedert, damit du schnell findest, was du suchst:
 
----
-
-### 🧍 AFK-System
-
-Ein passives System, bei dem du im Hintergrund Belohnungen erhältst.  
-Ideal, um auch ohne aktives Spielen Fortschritt zu machen.
+- **Allgemein** — Start, Spielmodi, Währungen
+- **Spieler & Fortschritt** — Ränge, Upgrades, Jobs, Tages-Belohnungen
+- **Citybuild** — Plots, Spawner, Kisten, Marktplatz, Arena & mehr
 
 ---
 
-### ⚔️ Kampfsystem (PvP)
+## 💬 Community
 
-Ein optionales System für Spieler, die sich messen wollen.
+Bei Fragen oder Problemen hilft dir unser Team auf dem **Discord**:
 
-- Kämpfe gegen andere Spieler  
-- sammle Punkte und Level  
-- optimiere deine Ausrüstung  
+👉 [discord.gg/velaris](https://discord.gg/velaris)
 
 ---
 
-### 📦 Inventar- & Speicher-System
+<div align="center">
 
-Ermöglicht dir, jederzeit auf deine Items zuzugreifen und diese zu verwalten.  
-Kann im Laufe des Spiels erweitert werden.
+**[Velaris Network](https://velaris.space)** · **Version 1.21.x**
 
----
-
-### 🔧 Upgrade-System
-
-Ein zentrales Element für Fortschritt:
-
-- mehr Möglichkeiten freischalten  
-- Limits erhöhen  
-- Effizienz verbessern  
-
----
-
-### 🧭 Navigationssystem
-
-Erlaubt dir, schnell zwischen Bereichen und Spielmodi zu wechseln.
-
----
-
-## 💰 Wirtschaftssystem
-
-Die Wirtschaft ist ein zentraler Bestandteil des Spiels.
-
-Du kannst Geld verdienen durch:
-- Farmen  
-- Aktivitäten  
-- Systeme  
-- Handel mit anderen Spielern  
-
-Mit deinem Geld kannst du:
-- Upgrades kaufen  
-- Items erwerben  
-- Fortschritt beschleunigen  
-
----
-
-## 🧠 Spielprinzip
-
-Zavion basiert auf einem einfachen Prinzip:
-
-> Investiere Zeit → baue Systeme → erhöhe Effizienz → mache mehr Gewinn
-
-Je besser du deine Systeme kombinierst, desto schneller kommst du voran.
-
----
-
-## 📚 Struktur des Wikis
-
-Die Inhalte sind so aufgebaut, dass du alles schnell findest:
-
-- Einstieg → für neue Spieler  
-- Commands → direkte Hilfe  
-- Systeme → detaillierte Erklärungen  
-- Guides → Strategien und Tipps  
-
----
-
-## 🔗 Community & Support
-
-Wenn du Hilfe brauchst:
-
-👉 Discord: https://discord.gg/3NB3nQtwtW  
-
-Dort findest du:
-- Support-Team  
-- Community  
-- Events  
-
----
-
-## 📈 Weiterentwicklung
-
-Das Wiki wird regelmäßig erweitert.  
-Neue Systeme und Inhalte werden hier ergänzt.
-
----
-
-## ℹ️ Hinweis
-
-Dieses Wiki richtet sich an Spieler.  
-Technische oder interne Informationen sind nicht enthalten.
-
----
-
-© Zavion.de
+</div>

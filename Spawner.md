@@ -1,120 +1,75 @@
 # 🕷️ Spawner
 
-Spawner sind ein zentrales System auf Zavion, mit dem du automatisch Items farmen und deinen Fortschritt steigern kannst.
+Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die du farmen kannst — und leveln dabei auf.
 
 ---
 
 ## 📌 Grundlagen
 
-Ein Spawner erzeugt automatisch Mobs, die du farmen kannst.
+- Ein Spawner erzeugt automatisch Mobs
+- Dein Fortschritt basiert auf **Kills pro Spawner**
+- Maximales Level: **100**
 
-👉 Dein Fortschritt basiert auf **Kills pro Spawner**
-
----
-
-## 🧭 Spawner-Menü
-
-![Spawner Menü](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner.png)
-
-Wenn du auf einen Spawner klickst, öffnet sich das Menü.
-
-Hier kannst du:
-- Level sehen  
-- Fortschritt verfolgen  
-- Spieler verwalten  
-- Storage leeren  
-
----
-
-## 👥 Zugriff
-
-Spawner haben ein eigenes Zugriffssystem.
-
-- Der **Besitzer** hat vollen Zugriff  
-- Spieler können hinzugefügt werden  
-- Zugriff betrifft nur das **Menü & Storage**  
-
----
-
-## ⚔️ Mobs töten
-
-Mobs können von Spielern getötet werden, wenn sie:
-
-- **Plot-Rechte** haben  
-
-❗ Dafür ist kein Spawner-Zugriff notwendig
+![Spawner-Menü – BILD EINFÜGEN](images/spawner-menue.png)
 
 ---
 
 ## 📊 Level-System
 
-![Level Anzeige](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Level.png)
+| Level | Spawn-Rate | Loot | Storage |
+|---|---|---|---|
+| 1 | 30 s | 1,0× | 128 Items |
+| 50 | ~15 s | ~1,8× | ~1.600 Items |
+| 100 | 6 s | 2,5× | 3.200 Items |
 
-Spawner leveln automatisch durch Kills.
+Zusätzlich: **+1,5 % Job-XP pro Level**.
 
----
-
-### Beispiel (Level 1)
-
-- Spawn-Rate: **30.0s**  
-- Loot: **1.00x**  
-- Storage: **128 Items**  
-- Job-XP: **+1.5%**
+> 💡 Spawner leveln automatisch durch Kills — je mehr du farmst, desto besser werden sie.
 
 ---
 
-## 📈 Fortschritt
+## 📦 Storage
 
-![Spawner Info](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Info.png)
+Spawner besitzen ein internes Lager:
 
-Jeder Spawner speichert:
-
-- Besitzer  
-- Level  
-- Gesamt-Kills  
-
-👉 Mehr Kills = höheres Level
+- **Linksklick** → 1 Stack einsammeln
+- **Rechtsklick** → alles einsammeln
 
 ---
 
-## 📦 Storage-System
+## 🛒 Spawner-Shop
 
-![Storage Anzeige](https://github.com/Blockbastaz/Avenox-Docs/blob/main/Spawner-Storage.png)
+Passive Tiere (Coins):
 
-Spawner besitzen ein internes Lager.
+| Spawner | Preis |
+|---|---|
+| Kuh | 1.500.000 |
+| Huhn | 1.750.000 |
+| Schwein | 2.000.000 |
+| Hase | 2.200.000 |
+| Schaf | 2.500.000 |
+| Wolf | 4.500.000 |
 
----
+Monster (Credits):
 
-### Nutzung
-
-- **Linksklick** → 1 Stack einsammeln  
-- **Rechtsklick** → alles einsammeln  
-
----
-
-## 📈 Verbesserungen
-
-Mit höherem Level:
-
-- schnellere Spawn-Rate  
-- mehr Loot  
-- mehr Storage  
-- mehr XP  
+| Spawner | Preis |
+|---|---|
+| Kabeljau / Lachs / Phantom | 1.000 Credits |
+| Blaze / Zombie / Skelett / Spinne | 1.500 Credits |
+| Enderman | 2.000 Credits |
 
 ---
 
 ## 🧠 Tipps
 
-- Baue effiziente Farmen  
-- Leere Storage regelmäßig  
-- Nutze mehrere Spawner für besseren Fortschritt  
+- Baue effiziente Farmen
+- Leere das Storage regelmäßig
+- Nutze mehrere Spawner für besseren Fortschritt
 
 ---
 
-## ℹ️ Hinweis
+<div align="center">
 
-Spawner sind eine der wichtigsten Einnahmequellen im Spiel.
+**[Zurück zur Startseite](./Home)**
 
----
-
-© Zavion.de
+</div>

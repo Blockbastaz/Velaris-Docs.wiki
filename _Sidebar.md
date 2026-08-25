@@ -1,27 +1,33 @@
-# 📖 Zavion Wiki
+# 🌌 Velaris Network
 
 ## 🏠 Allgemein
-- [Home](./Home)
-- [Spawn](./spawn)
+- [Startseite](./Home)
+- [Spielmodi](./Spielmodi)
+- [Navigator](./Navigator)
+- [Währungen](./Waehrungen)
 - [Commands](./Commands)
+
+## 🗺️ Spielmodi
+- [Lobby](./Spielmodi#lobby)
+- [Citybuild](./Spielmodi#citybuild)
+- [SMP](./SMP)
+- [Farmwelt](./Farmwelt)
 
 ## 👤 Spieler & Fortschritt
 - [Ränge](./Ränge)
-- [Account Upgrades](./upgrade)
-- [Daily Belohnungen](./daly)
-- [AFK System](./AFK)
+- [Upgrades](./Upgrades)
+- [Jobs](./Jobs)
+- [Tages-Belohnungen](./Tages-Belohnungen)
 
-## 💰 Wirtschaft & Handel
-- [Marktplatz](./Marktplatz)
-- [Job System](./job)
-
-## 🌍 Gameplay Systeme
-- [Plot System](./plot)
+## 🏙️ Citybuild
+- [Spawn](./Spawn)
+- [Plots](./Plots)
 - [Spawner](./Spawner)
-- [Kisten](./kisten)
-
-## ⚔️ PvP & Events
+- [Kisten](./Kisten)
+- [Marktplatz](./Marktplatz)
 - [Arena](./Arena)
+- [AFK-Arena](./AFK-Arena)
+- [Clan-System](./Clan-System)
 
-## 👥 Community & Gruppen
-- [Clan System](./clan)
+## ⚙️ Überblick
+- [Spielsysteme](./Spielsysteme)
