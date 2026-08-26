@@ -10,9 +10,11 @@
 | Spielmodus | Funktion |
 |:--|:--|
 | 💠 **Lobby** | Wechsel zwischen den Spielmodi (SMP, Citybuild) |
-| 🏙️ **Citybuild** | Teleport zur Farmwelt |
-| ⚔️ **SMP** | Teleport zwischen Overworld, Nether & End |
-| 🌾 **Farmwelt** | Teleport zwischen Overworld, Nether & End + Reset-Countdown |
+| 🏙️ **Citybuild** | Teleport zur **Farmwelt** (Ressourcenwelt, eigener Server) |
+| ⚔️ **SMP** | Teleport zwischen Overworld, Nether & End (selber Server) |
+
+> [!NOTE]
+> **Unterschied:** Die Farmwelt läuft als **eigener Server** und ist über den Navigator erreichbar. Im SMP laufen Overworld, Nether und End dagegen auf **demselben** Server.
 
 ---
 

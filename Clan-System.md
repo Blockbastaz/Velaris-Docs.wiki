@@ -7,11 +7,11 @@
 
 ## 📍 Wo verfügbar?
 
-| Spielmodus | Clan-Bank | Ruhm-Shop | Clan-Krieg |
+| Bereich | Clan-Bank | Ruhm-Shop | Clan-Krieg |
 |:--|:--|:--|:--|
 | 🏙️ Citybuild | ✅ | ✅ | ➖ |
+| 🌾 Farmwelt *(Ressourcenwelt des Citybuild)* | ✅ | ✅ | ➖ |
 | ⚔️ SMP | ✅ | ✅ | ✅ |
-| 🌾 Farmwelt | ✅ | ✅ | ➖ |
 
 ---
 

@@ -67,6 +67,11 @@ Tägliche Belohnungen & Streaks.
 
 ➡️ [Tages-Belohnungen](./Tages-Belohnungen)
 
+### 🌾 Farmwelt (Ressourcenwelt)
+Die Ressourcenwelt des Citybuild — eigener Server, über den [Navigator](./Navigator) erreichbar, mit 2-Wochen-Reset.
+
+➡️ [Farmwelt](./Farmwelt)
+
 ### 🧭 Weitere Systeme
 - **Booster & Wochenend-Events** — globale XP-/Spawner-/Chips-Boosts
 - **ChatGames** — Chat-Minispiele mit Coins & Ruhm

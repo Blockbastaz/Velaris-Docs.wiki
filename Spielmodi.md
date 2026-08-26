@@ -1,21 +1,7 @@
 # 🗺️ Spielmodi
 
 > [!NOTE]
-> **Übersicht** — Das Velaris Network besteht aus mehreren Spielmodi, die über den [Navigator](./Navigator) und die Lobby miteinander verbunden sind.
-
----
-
-## 💠 Lobby
-
-Die Lobby ist der zentrale Einstiegspunkt ins Netzwerk.
-
-- **Navigator** zum Wechseln der Spielmodi
-- **NPCs & Hologramme** für Ränge, Shop, Discord & News
-- **Jump & Run** als kleines Mini-Game
-- **Spieler-Einstellungen** (Sichtbarkeit, Doppelsprung, Nachrichten, Musik)
-- **Willkommens-Bildschirm** beim ersten Beitritt
-
-➡️ Details: [Lobby](./Lobby)
+> **Übersicht** — Das Velaris Network hat **zwei Spielmodi**: das **Citybuild** und das **SMP**. Beide erreichst du über die [Lobby](./Lobby) und den [Navigator](./Navigator). Die **Farmwelt** ist kein eigener Spielmodus, sondern die Ressourcenwelt des Citybuild.
 
 ---
 
@@ -32,13 +18,23 @@ Der Haupt-Spielmodus: Auf deinem eigenen Grundstück baust du, farmst und handel
 
 ➡️ Details: [Citybuild](./Citybuild)
 
+### 🌾 Farmwelt — die Ressourcenwelt des Citybuild
+
+Die **Farmwelt** ist kein eigener Spielmodus, sondern die Ressourcenwelt des Citybuild: ein **eigener Server**, den du über den [Navigator](./Navigator) erreichst.
+
+- **Alle 2 Wochen ein Reset** (sonntags, 4 Uhr)
+- **Jobs, Marktplatz & Auktionshaus** zum Farmen & Handeln
+- **Clans & Booster**
+
+➡️ Details: [Farmwelt](./Farmwelt)
+
 ---
 
 ## ⚔️ SMP
 
 Klassisches Survival mit eigenen Features:
 
-- **Overworld, Nether & End**
+- **Overworld, Nether & End** — laufen auf **demselben Server** (Wechsel über den [Navigator](./Navigator))
 - **Duels** mit eigenen Karten (1v1)
 - **Kisten** mit eigener Währung (Azure)
 - **Kopfgeld-System** (Bounties)
@@ -49,16 +45,11 @@ Klassisches Survival mit eigenen Features:
 
 ---
 
-## 🌾 Farmwelt
+## 💠 Lobby
 
-Die Ressourcen-Welt des Netzwerks — ideal zum Farmen und Sammeln.
+Die Lobby ist **kein Spielmodus**, sondern der zentrale Einstiegspunkt ins Netzwerk — von hier wechselst du in die Spielmodi.
 
-- **Alle 2 Wochen ein Reset** (sonntags, 4 Uhr)
-- **Jobs** zum Verdienen von XP & Coins
-- **Marktplatz & Auktionshaus** zum Verkaufen
-- **Clans, Booster & ChatGames**
-
-➡️ Details: [Farmwelt](./Farmwelt)
+➡️ Details: [Lobby](./Lobby)
 
 ---
 

@@ -12,8 +12,14 @@
 
 - [Citybuild](./Citybuild)
 - [SMP](./SMP)
-- [Farmwelt](./Farmwelt)
 - [Lobby](./Lobby)
+
+</details>
+
+<details>
+<summary>🌾 <b>Ressourcenwelten</b></summary>
+
+- [Farmwelt](./Farmwelt)
 
 </details>
 

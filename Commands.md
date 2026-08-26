@@ -59,7 +59,7 @@
 
 ---
 
-## 🌾 Farmwelt
+## 🌾 Farmwelt *(Ressourcenwelt des Citybuild)*
 
 | Befehl | Funktion |
 |:--|:--|

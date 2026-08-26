@@ -1,17 +1,20 @@
 # 💼 Jobs
 
 > [!NOTE]
-> **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen. Die Anzahl der Berufe unterscheidet sich je Spielmodus.
+> **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen. Die Anzahl der Berufe unterscheidet sich je Bereich.
 
 ---
 
 ## 📍 Wo verfügbar?
 
-| Spielmodus | Anzahl Berufe | Belohnung |
+| Bereich | Anzahl Berufe | Belohnung |
 |:--|:--|:--|
 | 🏙️ **Citybuild** | 13 | Coins + Job-XP |
+| 🌾 **Farmwelt** *(Ressourcenwelt des Citybuild)* | 13 | Coins + Job-XP |
 | ⚔️ **SMP** | 5 | Coins + Job-XP |
-| 🌾 **Farmwelt** | 13 | Coins + Job-XP |
+
+> [!NOTE]
+> Die **Farmwelt** ist kein eigener Spielmodus, sondern die Ressourcenwelt des **Citybuild** — sie bietet dieselben 13 Berufe.
 
 ---
 

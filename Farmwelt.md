@@ -1,7 +1,7 @@
 # 🌾 Farmwelt
 
 > [!NOTE]
-> **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln. Sie wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für alle da sind.
+> **Was ist das?** Die **Farmwelt** ist die Ressourcenwelt des **Citybuild** — kein eigener Spielmodus, sondern ein eigener Server, den du über den [Navigator](./Navigator) erreichst. Hier farmst und sammelst du Ressourcen; sie wird regelmäßig zurückgesetzt, damit immer genug für alle da ist.
 
 ---
 
@@ -9,6 +9,7 @@
 
 | | |
 |:--|:--|
+| 🏙️ **Zugehörigkeit** | Ressourcenwelt des Citybuild (eigener Server) |
 | 🌍 **Welten** | Overworld · Nether · End |
 | 💰 **Währung** | Coins (+ Credits & Galaxy-Chips netzwerkweit) |
 | ⚔️ **PvP** | deaktiviert |
@@ -83,6 +84,6 @@ Bist du AFK, wirst du automatisch in die **AFK-Arena** verschoben.
 
 <div align="center">
 
-[⬅️ Zurück zu Spielmodi](./Spielmodi) · [🌌 Start](./Home)
+[⬅️ Zurück zu Citybuild](./Citybuild) · [🌌 Start](./Home)
 
 </div>

@@ -2,16 +2,18 @@
 
 # 🌌 Velaris Network
 
-*Dein Minecraft-Zuhause — Citybuild, SMP & Farmwelt.*
+*Dein Minecraft-Zuhause — Citybuild & SMP.*
 
-![Version](https://img.shields.io/badge/Version-1.21.x-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.21.x-62B47A?style=for-the-badge)
+![Java + Bedrock](https://img.shields.io/badge/Java%20%2B%20Bedrock-1.21.x-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Online-brightgreen?style=for-the-badge)
-![Discord](https://img.shields.io/badge/Discord-Join_Us-5865F2?style=for-the-badge)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
 
 > [!NOTE]
-> **Willkommen im offiziellen Wiki!** Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben oder in der **Farmwelt** Ressourcen farmst — hier findest du alles für einen guten Start.
+> **Willkommen im offiziellen Wiki!** Ob du im **Citybuild** dein eigenes Grundstück aufbaust oder im **SMP** frei überleben willst — hier findest du alles für einen guten Start.
 
 ---
 
@@ -35,9 +37,9 @@
 
 ## 🗺️ Unsere Spielmodi
 
-| 🏙️ **Citybuild** | ⚔️ **SMP** | 🌾 **Farmwelt** | 💠 **Lobby** |
-|:--:|:--:|:--:|:--:|
-| Eigenes Grundstück<br>Wirtschaft, Jobs<br>Spawner & mehr | Klassisches Survival<br>Duels, Kisten & Events | Ressourcen-Welt<br>2-Wochen-Reset | Zentraler Hub<br>verbindet alle Bereiche |
+| 🏙️ **Citybuild** | ⚔️ **SMP** |
+|:--:|:--:|
+| Eigenes Grundstück<br>Wirtschaft, Jobs<br>Spawner & mehr<br><br>🌾 inkl. **Farmwelt** | Klassisches Survival<br>Duels, Kisten & Events<br><br>🌍 Overworld, Nether & End |
 
 ➡️ Details: [Spielmodi](./Spielmodi)
 
@@ -74,9 +76,8 @@ Das Wiki ist in Bereiche gegliedert, damit du schnell findest, was du suchst:
 
 - **Allgemein** — Start, Spielmodi, Währungen
 - **Spieler & Fortschritt** — Ränge, Upgrades, Jobs, Tages-Belohnungen
-- **Citybuild** — Plots, Spawner, Kisten, Marktplatz, Arena & mehr
+- **Citybuild** — Plots, Spawner, Kisten, Marktplatz, Arena, Farmwelt & mehr
 - **SMP** — Duels, Bounties, Bee-Dungeon, Mythic Pond & mehr
-- **Farmwelt** — Ressourcen, Handel, Booster & Reset
 
 ---
 

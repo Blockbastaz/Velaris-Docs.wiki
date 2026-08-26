@@ -1,7 +1,7 @@
 # ⚙️ Spielsysteme
 
 > [!NOTE]
-> **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick, sortiert nach Spielmodus.
+> **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick, sortiert nach Spielmodus. Die Farmwelt zählt zu den Citybuild-Systemen (Ressourcenwelt des Citybuild).
 
 ---
 
@@ -20,6 +20,16 @@
 | [Upgrades](./Upgrades) | Plot-, Enderchest- & Home-Erweiterungen |
 | [Tages-Belohnungen](./Tages-Belohnungen) | Tägliche Belohnungen & Streaks |
 
+### 🌾 Farmwelt (Ressourcenwelt des Citybuild)
+
+| System | Beschreibung |
+|:--|:--|
+| [Farmwelt](./Farmwelt) | Ressourcenwelt mit 2-Wochen-Reset |
+| [Jobs (Farmwelt)](./Jobs) | 13 Berufe für XP & Coins |
+| [Marktplatz (Farmwelt)](./Marktplatz) | Kauf-/Verkaufsaufträge & Trade-Level |
+| [Clan-System (Farmwelt)](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
+| Booster & Wochenend-Events | XP-/Spawner-/Chips-Boosts |
+
 ---
 
 ## ⚔️ SMP-Systeme
@@ -36,18 +46,6 @@
 | Bee-Dungeon | Saisonales Gruppen-Event |
 | Mythic Pond | Glücksspiel-Teich mit Wochen-Rotation |
 | Wochen-Kits | Rotierende Kauf-Kits (Credits/Azure) |
-
----
-
-## 🌾 Farmwelt-Systeme
-
-| System | Beschreibung |
-|:--|:--|
-| [Farmwelt](./Farmwelt) | Ressourcen-Welt mit 2-Wochen-Reset |
-| [Jobs (Farmwelt)](./Jobs) | 13 Berufe für XP & Coins |
-| [Marktplatz (Farmwelt)](./Marktplatz) | Kauf-/Verkaufsaufträge & Trade-Level |
-| [Clan-System (Farmwelt)](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
-| Booster & Wochenend-Events | XP-/Spawner-/Chips-Boosts |
 
 ---
 
