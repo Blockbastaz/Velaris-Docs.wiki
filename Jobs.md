@@ -1,6 +1,6 @@
 # 💼 Jobs
 
-Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen.
+> :information_source: **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen.
 
 ---
 
@@ -8,21 +8,15 @@ Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP*
 
 Es gibt **13 Berufe**:
 
-- 🌲 Holzfäller
-- ⛏️ Miner
-- 🔥 Schmelzer
-- ⚗️ Alchemist
-- 🗡️ Assassine
-- ⚒️ Schmied
-- 🏗️ Baumeister
-- 🧰 Crafter
-- 🪦 Gräber
-- ✨ Enchanter
-- 🌾 Farmer
-- 🎣 Fischer
-- 🏹 Jäger
+| | | |
+|:--|:--|:--|
+| 🌲 Holzfäller | ⛏️ Miner | 🔥 Schmelzer |
+| ⚗️ Alchemist | 🗡️ Assassine | ⚒️ Schmied |
+| 🏗️ Baumeister | 🧰 Crafter | 🪦 Gräber |
+| ✨ Enchanter | 🌾 Farmer | 🎣 Fischer |
+| 🏹 Jäger | | |
 
-![Jobs-Menü – BILD EINFÜGEN](images/jobs-menue.png)
+<!-- Bild: images/jobs-menue.png -->
 
 ---
 
@@ -34,7 +28,7 @@ Es gibt **13 Berufe**:
 4. Steige im Job-Level auf
 5. Schalte Meilenstein-Belohnungen frei
 
-> 💡 **Die Belohnungen steigen mit deinem Level.**
+> :bulb: **Tipp** — Die Belohnungen steigen mit deinem Level.
 
 ---
 
@@ -43,7 +37,7 @@ Es gibt **13 Berufe**:
 Meilensteine werden bei folgenden Leveln freigeschaltet: **5, 10, 20, 25, 50, 75, 100**.
 
 | Level | Coins-Belohnung |
-|---|---|
+|--:|--:|
 | 5 | 10.000 |
 | 10 | 30.000 |
 | 20 | 70.500 |
@@ -58,6 +52,6 @@ Meilensteine werden bei folgenden Leveln freigeschaltet: **5, 10, 20, 25, 50, 75
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

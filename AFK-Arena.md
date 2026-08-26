@@ -1,6 +1,6 @@
 # 💤 AFK-Arena
 
-In der **AFK-Arena** verdienst du automatisch **Galaxy-Chips** — passiv, während du AFK bist.
+> :information_source: **Was ist das?** In der **AFK-Arena** verdienst du automatisch **Galaxy-Chips** — passiv, während du AFK bist.
 
 ---
 
@@ -9,14 +9,14 @@ In der **AFK-Arena** verdienst du automatisch **Galaxy-Chips** — passiv, währ
 - Über das **Portal** am Spawn
 - Oder mit dem Befehl **`/afk`**
 
-![AFK-Arena – BILD EINFÜGEN](images/afk-arena.png)
+<!-- Bild: images/afk-arena.png -->
 
 ---
 
 ## 🌌 Belohnungen (pro Minute)
 
 | Rang | Galaxy-Chips / Minute |
-|---|---|
+|:--|--:|
 | Spieler | 5 |
 | VIP | 7 |
 | VIP+ | 9 |
@@ -45,6 +45,6 @@ Eine Topliste zeigt die aktivsten AFK-Spieler nach gesamter AFK-Zeit.
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

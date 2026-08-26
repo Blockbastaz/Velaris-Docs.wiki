@@ -1,6 +1,6 @@
 # 🏡 Plot-System
 
-Ein **Plot** ist dein persönliches Grundstück im Citybuild — hier baust du, verwaltest und arbeitest mit anderen Spielern zusammen.
+> :information_source: **Was ist das?** Ein **Plot** ist dein persönliches Grundstück im Citybuild — hier baust du, verwaltest und arbeitest mit anderen Spielern zusammen.
 
 ---
 
@@ -18,7 +18,7 @@ Auf deinem Plot kannst du:
 ## 🧭 Wichtige Commands
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/plot claim` | Beansprucht das aktuelle Plot |
 | `/plot auto` | Beansprucht das nächste freie Plot |
 | `/plot home` | Teleportiert zu deinem Plot |
@@ -34,7 +34,7 @@ Auf deinem Plot kannst du:
 ## 👥 Spielerrechte
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/plot add <Spieler>` | Darf bauen, solange du online bist |
 | `/plot trust <Spieler>` | Darf bauen, auch wenn du offline bist |
 | `/plot remove <Spieler>` | Entfernt einen Spieler |
@@ -52,6 +52,6 @@ Mehrere Plots lassen sich mit `/plot merge` zu großen Flächen verbinden — id
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

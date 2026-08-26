@@ -1,6 +1,6 @@
 # 🗺️ Spielmodi
 
-Das Velaris Network besteht aus mehreren Spielmodi, die über den [Navigator](./Navigator) und die Lobby miteinander verbunden sind.
+> :information_source: **Übersicht** — Das Velaris Network besteht aus mehreren Spielmodi, die über den [Navigator](./Navigator) und die Lobby miteinander verbunden sind.
 
 ---
 
@@ -14,7 +14,7 @@ Die Lobby ist der zentrale Einstiegspunkt ins Netzwerk.
 - **Spieler-Einstellungen** (Sichtbarkeit, Doppelsprung, Nachrichten, Musik)
 - **Willkommens-Bildschirm** beim ersten Beitritt
 
-![Lobby-Übersicht – BILD EINFÜGEN](images/lobby-uebersicht.png)
+<!-- Bild: images/lobby-uebersicht.png -->
 
 ---
 
@@ -31,7 +31,7 @@ Der Haupt-Spielmodus: Auf deinem eigenen Grundstück baust du, farmst und handel
 
 ➡️ Die komplette Übersicht: [Systeme](./Spielsysteme)
 
-![Citybuild-Spawn – BILD EINFÜGEN](images/citybuild-spawn.png)
+<!-- Bild: images/citybuild-spawn.png -->
 
 ---
 
@@ -65,6 +65,6 @@ Die Ressourcen-Welt des Netzwerks — ideal zum Farmen und Sammeln.
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

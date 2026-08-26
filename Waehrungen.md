@@ -1,6 +1,6 @@
 # 💰 Währungen
 
-Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck — hier ist der Überblick.
+> :information_source: **Was ist das?** Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck — hier ist der Überblick.
 
 ---
 
@@ -11,7 +11,7 @@ Die Standard-Währung des Netzwerks.
 - **Verdienen:** Jobs, Spawner, Handel, Arena, Tages-Belohnungen
 - **Ausgeben:** Upgrades, Spawner-Shop, Clan-Bank, Grundstücke
 
-> 💡 Coins sind deine wichtigste Währung im Alltag.
+> :bulb: **Tipp** — Coins sind deine wichtigste Währung im Alltag.
 
 ---
 
@@ -33,7 +33,7 @@ Die Spezialwährung des **Citybuild**.
 - **Ausgeben:** Galaxy-Kiste, spezielle Upgrades
 
 | Quelle | Galaxy-Chips |
-|---|---|
+|:--|--:|
 | AFK-Arena (Spieler) | 5 / Minute |
 | AFK-Arena (MASTER) | 50 / Minute |
 
@@ -51,7 +51,7 @@ Die Spezialwährung des **SMP** — das Gegenstück zu den Galaxy-Chips.
 ## 📊 Überblick
 
 | Währung | Spielmodus | Darstellung | Zweck |
-|---|---|---|---|
+|:--|:--|:--|:--|
 | Coins | Überall | Münze | Alltag, Upgrades, Handel |
 | Credits | Überall | 💎 Diamant | Kisten, Premium-Inhalte |
 | Galaxy-Chips | Citybuild | 🌌 | Spezial-Kisten, AFK-Belohnungen |
@@ -61,6 +61,6 @@ Die Spezialwährung des **SMP** — das Gegenstück zu den Galaxy-Chips.
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

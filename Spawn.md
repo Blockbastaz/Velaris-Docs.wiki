@@ -1,15 +1,15 @@
 # 🧭 Spawn
 
-Der Spawn ist der zentrale Ausgangspunkt im **Citybuild**. Von hier erreichst du alle wichtigen Systeme.
+> :information_source: **Was ist das?** Der Spawn ist der zentrale Ausgangspunkt im **Citybuild**. Von hier erreichst du alle wichtigen Systeme.
 
-![Spawn-Übersicht – BILD EINFÜGEN](images/spawn-uebersicht.png)
+<!-- Bild: images/spawn-uebersicht.png -->
 
 ---
 
 ## 📌 Bereiche am Spawn
 
 | Bereich | Beschreibung |
-|---|---|
+|:--|:--|
 | [Navigator](./Navigator) | Wechsel zwischen Spielmodi & Bereichen |
 | [Marktplatz](./Marktplatz) | Handel, Aufträge & Auktionshaus |
 | [Jobs](./Jobs) | Berufe, XP & Coins |
@@ -25,6 +25,6 @@ Der Spawn ist der zentrale Ausgangspunkt im **Citybuild**. Von hier erreichst du
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

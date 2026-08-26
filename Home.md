@@ -1,37 +1,47 @@
+<div align="center">
+
 # 🌌 Velaris Network
 
-Willkommen im offiziellen Wiki des **Velaris Network** — dein Minecraft-Netzwerk für langfristigen Spielspaß.
+*Dein Minecraft-Zuhause — Citybuild, SMP & Farmwelt.*
 
-Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben willst oder in der **Farmwelt** Ressourcen farmst: Hier findest du alles, was du für einen guten Start brauchst.
+![Version](https://img.shields.io/badge/Version-1.21.x-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Online-brightgreen?style=for-the-badge)
+![Discord](https://img.shields.io/badge/Discord-Join_Us-5865F2?style=for-the-badge)
+
+</div>
+
+> :rocket: **Willkommen im offiziellen Wiki!** Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben oder in der **Farmwelt** Ressourcen farmst — hier findest du alles für einen guten Start.
 
 ---
 
-## 🚀 Schnellstart
+## 📋 Verbinden
+
+| | Java Edition | Bedrock (Geyser) |
+|:--|:--|:--|
+| **Server-IP** | `velaris.space` | `velaris.space` |
+| **Port** | — | `19132` |
+| **Version** | Minecraft 1.21.x | Minecraft 1.21.x |
 
 | | |
-|---|---|
-| **Server-IP (Java)** | `velaris.space` |
-| **Bedrock (Geyser)** | `velaris.space` · Port `19132` |
-| **Version** | Minecraft **1.21.x** |
-| **Website** | [velaris.space](https://velaris.space) |
-| **Discord** | [discord.gg/velaris](https://discord.gg/velaris) |
+|:--|:--|
+| 🌐 **Website** | [velaris.space](https://velaris.space) |
+| 💬 **Discord** | [discord.gg/velaris](https://discord.gg/velaris) |
 
-![Spawn-Übersicht – BILD EINFÜGEN](images/spawn-uebersicht.png)
+> :pushpin: **Wichtig** — Java & Bedrock nutzen dieselbe IP; Bedrock verbindet sich über Port `19132`.
 
 ---
 
 ## 🗺️ Unsere Spielmodi
 
-- **🏙️ Citybuild** — Dein eigenes Grundstück, Wirtschaft, Jobs, Spawner & mehr.
-- **⚔️ SMP** — Klassisches Survival mit Duels, Kisten und Events.
-- **🌾 Farmwelt** — Ressourcen-Welt mit regelmäßigem Reset.
-- **💠 Lobby** — Zentraler Hub, der alle Bereiche verbindet.
+| 🏙️ **Citybuild** | ⚔️ **SMP** | 🌾 **Farmwelt** | 💠 **Lobby** |
+|:--:|:--:|:--:|:--:|
+| Eigenes Grundstück<br>Wirtschaft, Jobs<br>Spawner & mehr | Klassisches Survival<br>Duels, Kisten & Events | Ressourcen-Welt<br>2-Wochen-Reset | Zentraler Hub<br>verbindet alle Bereiche |
 
 ➡️ Details: [Spielmodi](./Spielmodi)
 
 ---
 
-## 🧭 Erste Schritte
+## 🚀 Erste Schritte
 
 1. **Beitreten** — Verbinde dich mit `velaris.space`.
 2. **Orientieren** — Nutze den [Navigator](./Navigator), um Spielmodi zu wechseln.
@@ -39,17 +49,19 @@ Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überl
 4. **Geld verdienen** — Sammle [Jobs](./Jobs), farme [Spawner](./Spawner) oder handle am [Marktplatz](./Marktplatz).
 5. **Belohnungen sichern** — Hole dir täglich deinen [Tages-Bonus](./Tages-Belohnungen).
 
+> :bulb: **Tipp** — Starte im **Citybuild**: dort lernst du Plots, Jobs und die Wirtschaft Schritt für Schritt kennen.
+
 ---
 
 ## 💎 Wichtigste Systeme
 
 | System | Beschreibung |
-|---|---|
-| [Ränge](./Ränge) | VIP bis MASTER — Vorteile & Befehle |
-| [Währungen](./Waehrungen) | Coins, Credits, Galaxy-Chips & Azure |
-| [Kisten](./Kisten) | Keys, Previews & Seltenheiten |
-| [Clan-System](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
-| [Commands](./Commands) | Alle wichtigen Befehle |
+|:--|:--|
+| 🎖️ [Ränge](./Ränge) | VIP bis MASTER — Vorteile & Befehle |
+| 💰 [Währungen](./Waehrungen) | Coins, Credits, Galaxy-Chips & Azure |
+| 📦 [Kisten](./Kisten) | Keys, Previews & Seltenheiten |
+| 🛡️ [Clan-System](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
+| ⌨️ [Commands](./Commands) | Alle wichtigen Befehle |
 
 ---
 
@@ -73,6 +85,6 @@ Bei Fragen oder Problemen hilft dir unser Team auf dem **Discord**:
 
 <div align="center">
 
-**[Velaris Network](https://velaris.space)** · **Version 1.21.x**
+**[Velaris Network](https://velaris.space)** · Version 1.21.x
 
 </div>

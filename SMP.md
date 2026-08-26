@@ -1,6 +1,6 @@
 # ⚔️ SMP
 
-Das **SMP** ist der Survival-Modus des Velaris Network. Hier überlebst du frei in Overworld, Nether und End — mit eigenen Features wie Duels, Kisten und Events.
+> :information_source: **Was ist das?** Das **SMP** ist der Survival-Modus des Velaris Network — hier überlebst du frei in Overworld, Nether und End, mit eigenen Features wie Duels, Kisten und Events.
 
 ---
 
@@ -26,7 +26,7 @@ Verfügbare Karten:
 - PilzMine
 - CandyShock
 
-![Duels-Karte – BILD EINFÜGEN](images/smp-duels.png)
+<!-- Bild: images/smp-duels.png -->
 
 ---
 
@@ -35,7 +35,7 @@ Verfügbare Karten:
 Auch im SMP gibt es [Kisten](./Kisten) mit eigener Währung (**Azure** statt Galaxy-Chips).
 
 | Kiste | Preis |
-|---|---|
+|:--|--:|
 | SMP Galaxy-Kiste | 750 Azure |
 | SMP Velaris-Kiste | 750 Credits |
 | SMP Platin-Kiste | 1000 Credits |
@@ -66,6 +66,6 @@ Setze ein **Kopfgeld** auf andere Spieler aus — wer sie besiegt, erhält die B
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zu Spielmodi](./Spielmodi) · [🌌 Start](./Home)
 
 </div>

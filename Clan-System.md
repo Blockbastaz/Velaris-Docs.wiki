@@ -1,6 +1,6 @@
 # 🛡️ Clan-System
 
-Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen.
+> :information_source: **Was ist das?** Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen.
 
 ---
 
@@ -9,14 +9,14 @@ Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschrit
 - **Kosten:** 125.000 Coins
 - Öffnen mit `/clan`
 
-![Clan-Menü – BILD EINFÜGEN](images/clan-menue.png)
+<!-- Bild: images/clan-menue.png -->
 
 ---
 
 ## 🏅 Clan-Rollen
 
 | Rolle | Rechte |
-|---|---|
+|:--|:--|
 | Mitglied | Basis-Rechte |
 | Ältester | Shop-Aktivierung |
 | Co-Anführer | Bank-Auszahlung |
@@ -29,7 +29,7 @@ Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschrit
 Clans leveln auf (max. **Level 10**), indem der Anführer Coins aus der Clan-Bank zahlt.
 
 | Level | Mitglieder | Level-Up-Kosten |
-|---|---|---|
+|--:|--:|--:|
 | 1 | 5 | — |
 | 3 | 15 | 150.000 |
 | 5 | 25 | 750.000 |
@@ -63,6 +63,6 @@ Im Clan-Shop kaufst du Upgrades & Cosmetics mit **Ruhm**:
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

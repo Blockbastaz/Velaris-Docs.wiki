@@ -1,6 +1,6 @@
 # ⬆️ Upgrades
 
-Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten.
+> :information_source: **Was ist das?** Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten.
 
 ---
 
@@ -8,7 +8,7 @@ Das Upgrade-System erweitert deinen Account — von mehr Plots über größere E
 
 Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 
-![Upgrade-Menü – BILD EINFÜGEN](images/upgrades-menue.png)
+<!-- Bild: images/upgrades-menue.png -->
 
 ---
 
@@ -70,7 +70,7 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 ## 💡 Zusammenfassung
 
 | Upgrade | Effekt/Stufe | Max |
-|---|---|---|
+|:--|:--|--:|
 | Plots | +1 Plot | 10 |
 | Hopper | +3 Hopper | 20 |
 | Enderchest | +1 Seite | 6 |
@@ -83,6 +83,6 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

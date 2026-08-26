@@ -1,6 +1,6 @@
 # 🌾 Farmwelt
 
-Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln.
+> :information_source: **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln.
 
 ---
 
@@ -12,7 +12,7 @@ Die Farmwelt wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für
 - **Tag:** Sonntag
 - **Uhrzeit:** 4:00 Uhr
 
-> ⚠️ **Wichtig:** Nimm deine wertvollen Items vor dem Reset mit — die Welt wird geleert.
+> :warning: **Wichtig** — Nimm deine wertvollen Items vor dem Reset mit: Die Welt wird geleert.
 
 ---
 
@@ -39,6 +39,6 @@ Gründe oder tritt einem [Clan](./Clan-System) bei, um gemeinsam zu farmen und B
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zu Spielmodi](./Spielmodi) · [🌌 Start](./Home)
 
 </div>

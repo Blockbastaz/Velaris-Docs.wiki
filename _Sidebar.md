@@ -1,33 +1,64 @@
 # 🌌 Velaris Network
 
-## 🏠 Allgemein
-- [Startseite](./Home)
+## 🏠 Start
+
+- [Home](./Home)
 - [Spielmodi](./Spielmodi)
 - [Navigator](./Navigator)
-- [Währungen](./Waehrungen)
-- [Commands](./Commands)
+- [Spawn](./Spawn)
 
-## 🗺️ Spielmodi
-- [Lobby](./Spielmodi#lobby)
-- [Citybuild](./Spielmodi#citybuild)
+<details open>
+<summary>🗺️ <b>Spielmodi</b></summary>
+
 - [SMP](./SMP)
 - [Farmwelt](./Farmwelt)
 
-## 👤 Spieler & Fortschritt
-- [Ränge](./Ränge)
-- [Upgrades](./Upgrades)
-- [Jobs](./Jobs)
-- [Tages-Belohnungen](./Tages-Belohnungen)
+</details>
 
-## 🏙️ Citybuild
-- [Spawn](./Spawn)
-- [Plots](./Plots)
+<details>
+<summary>💰 <b>Wirtschaft</b></summary>
+
+- [Währungen](./Waehrungen)
+- [Marktplatz](./Marktplatz)
+- [Jobs](./Jobs)
+- [Upgrades](./Upgrades)
+
+</details>
+
+<details>
+<summary>⚙️ <b>Features</b></summary>
+
 - [Spawner](./Spawner)
 - [Kisten](./Kisten)
-- [Marktplatz](./Marktplatz)
-- [Arena](./Arena)
-- [AFK-Arena](./AFK-Arena)
+- [Plots](./Plots)
 - [Clan-System](./Clan-System)
 
-## ⚙️ Überblick
+</details>
+
+<details>
+<summary>⚔️ <b>Kampf</b></summary>
+
+- [Arena](./Arena)
+- [AFK-Arena](./AFK-Arena)
+
+</details>
+
+<details>
+<summary>🎁 <b>Fortschritt & Rewards</b></summary>
+
+- [Ränge](./Ränge)
+- [Tages-Belohnungen](./Tages-Belohnungen)
+
+</details>
+
+<details>
+<summary>📖 <b>Referenz</b></summary>
+
+- [Commands](./Commands)
 - [Spielsysteme](./Spielsysteme)
+
+</details>
+
+---
+
+[![Discord](https://img.shields.io/badge/Discord-Join_Us-5865F2)](https://discord.gg/velaris)

@@ -1,6 +1,6 @@
 # 🎁 Kisten
 
-Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen.
+> :information_source: **Was ist das?** Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen.
 
 ---
 
@@ -14,7 +14,7 @@ Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. 
 ## 💰 Währungen
 
 | Währung | Nutzung |
-|---|---|
+|:--|:--|
 | 💎 Credits | Kistenpreise & Key-Käufe |
 | 🌌 Galaxy-Chips | Citybuild-Spezialkisten |
 | 🔷 Azure | SMP-Spezialkisten |
@@ -24,7 +24,7 @@ Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. 
 ## 🎁 Kisten im Citybuild
 
 | Kiste | Preis |
-|---|---|
+|:--|--:|
 | Galaxy-Kiste | 750 Galaxy-Chips |
 | Velaris-Kiste | 750 Credits |
 | Platin-Kiste | 1000 Credits |
@@ -36,14 +36,14 @@ Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. 
 ## ⚔️ Kisten im SMP
 
 | Kiste | Preis |
-|---|---|
+|:--|--:|
 | SMP Galaxy-Kiste | 750 Azure |
 | SMP Velaris-Kiste | 750 Credits |
 | SMP Platin-Kiste | 1000 Credits |
 | SMP Daily-Kiste | 1000 Credits |
 | SMP Winter-Kiste | 1000 Credits |
 
-![Kisten-Preview – BILD EINFÜGEN](images/kisten-preview.png)
+<!-- Bild: images/kisten-preview.png -->
 
 ---
 
@@ -59,7 +59,7 @@ Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. 
 Jede Kiste hat verschiedene Seltenheitsstufen:
 
 | Seltenheit | Chance |
-|---|---|
+|:--|--:|
 | Selten | 35 % |
 | Episch | 25 % |
 | Unbezahlbar | 20 % |
@@ -71,6 +71,6 @@ Jede Kiste hat verschiedene Seltenheitsstufen:
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

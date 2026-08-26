@@ -1,6 +1,6 @@
 # 🕷️ Spawner
 
-Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die du farmen kannst — und leveln dabei auf.
+> :information_source: **Was ist das?** Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die du farmen kannst — und leveln dabei auf.
 
 ---
 
@@ -10,21 +10,21 @@ Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die d
 - Dein Fortschritt basiert auf **Kills pro Spawner**
 - Maximales Level: **100**
 
-![Spawner-Menü – BILD EINFÜGEN](images/spawner-menue.png)
+<!-- Bild: images/spawner-menue.png -->
 
 ---
 
 ## 📊 Level-System
 
 | Level | Spawn-Rate | Loot | Storage |
-|---|---|---|---|
+|--:|--:|--:|--:|
 | 1 | 30 s | 1,0× | 128 Items |
 | 50 | ~15 s | ~1,8× | ~1.600 Items |
 | 100 | 6 s | 2,5× | 3.200 Items |
 
 Zusätzlich: **+1,5 % Job-XP pro Level**.
 
-> 💡 Spawner leveln automatisch durch Kills — je mehr du farmst, desto besser werden sie.
+> :bulb: **Tipp** — Spawner leveln automatisch durch Kills: Je mehr du farmst, desto besser werden sie.
 
 ---
 
@@ -42,7 +42,7 @@ Spawner besitzen ein internes Lager:
 Passive Tiere (Coins):
 
 | Spawner | Preis |
-|---|---|
+|:--|--:|
 | Kuh | 1.500.000 |
 | Huhn | 1.750.000 |
 | Schwein | 2.000.000 |
@@ -53,7 +53,7 @@ Passive Tiere (Coins):
 Monster (Credits):
 
 | Spawner | Preis |
-|---|---|
+|:--|--:|
 | Kabeljau / Lachs / Phantom | 1.000 Credits |
 | Blaze / Zombie / Skelett / Spinne | 1.500 Credits |
 | Enderman | 2.000 Credits |
@@ -70,6 +70,6 @@ Monster (Credits):
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

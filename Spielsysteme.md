@@ -1,13 +1,13 @@
 # ⚙️ Spielsysteme
 
-Alle wichtigen Systeme des Velaris Network auf einen Blick.
+> :information_source: **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick.
 
 ---
 
 ## 🏙️ Citybuild-Systeme
 
 | System | Beschreibung |
-|---|---|
+|:--|:--|
 | [Plots](./Plots) | Dein eigenes Grundstück — bauen & verwalten |
 | [Spawner](./Spawner) | Passive Einnahmequelle mit Level-System |
 | [Jobs](./Jobs) | Berufe für XP & Coins |
@@ -24,7 +24,7 @@ Alle wichtigen Systeme des Velaris Network auf einen Blick.
 ## ⚔️ SMP-Systeme
 
 | System | Beschreibung |
-|---|---|
+|:--|:--|
 | [SMP](./SMP) | Survival mit Duels, Kisten & Events |
 | [Duels](./SMP#duels) | 1v1-Kämpfe auf eigenen Karten |
 | [Kisten (SMP)](./Kisten) | Keys & Azure-Währung |
@@ -34,7 +34,7 @@ Alle wichtigen Systeme des Velaris Network auf einen Blick.
 ## 🌾 Farmwelt-Systeme
 
 | System | Beschreibung |
-|---|---|
+|:--|:--|
 | [Farmwelt](./Farmwelt) | Ressourcen-Welt mit 2-Wochen-Reset |
 | [Jobs (Farmwelt)](./Farmwelt#jobs) | Berufe für XP & Coins |
 | [Marktplatz (Farmwelt)](./Farmwelt#handel) | Handel & Auktionshaus |
@@ -44,7 +44,7 @@ Alle wichtigen Systeme des Velaris Network auf einen Blick.
 ## 🧍 Spieler & Fortschritt
 
 | System | Beschreibung |
-|---|---|
+|:--|:--|
 | [Ränge](./Ränge) | VIP bis MASTER |
 | [Währungen](./Waehrungen) | Coins, Credits, Galaxy-Chips & Azure |
 
@@ -52,6 +52,6 @@ Alle wichtigen Systeme des Velaris Network auf einen Blick.
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

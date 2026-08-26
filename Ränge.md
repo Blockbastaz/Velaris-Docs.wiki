@@ -1,10 +1,10 @@
 # 💎 Ränge & Vorteile
 
-Auf Velaris kannst du Ränge erwerben, die dir zusätzliche Features, Befehle und Vorteile bieten. Jeder Rang enthält automatisch alle Vorteile der vorherigen.
+> :information_source: **Was ist das?** Auf Velaris kannst du Ränge erwerben, die dir zusätzliche Features, Befehle und Vorteile bieten. Jeder Rang enthält automatisch alle Vorteile der vorherigen.
 
-> 🛒 Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
+> :shopping_cart: **Shop** — Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
 
-![Rang-Übersicht – BILD EINFÜGEN](images/raenge-uebersicht.png)
+<!-- Bild: images/raenge-uebersicht.png -->
 
 ---
 
@@ -119,12 +119,12 @@ Werde Teil des Teams und gestalte mit.
 - Alle Cosmetics & unbegrenzte Homes
 - Exklusiver Team-Glow
 
-> 📝 Bewirb dich auf [velaris.space](https://velaris.space).
+> :memo: **Bewerbung** — Bewirb dich auf [velaris.space](https://velaris.space).
 
 ---
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

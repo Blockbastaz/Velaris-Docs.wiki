@@ -1,8 +1,8 @@
 # ⚔️ Arena
 
-Die **Arena** ist der PvP-Bereich des Citybuild. Kämpfe gegen andere Spieler, erhöhe dein Arena-Level und sichere deine Items mit einer Versicherung ab.
+> :information_source: **Was ist das?** Die **Arena** ist der PvP-Bereich des Citybuild. Kämpfe gegen andere Spieler, erhöhe dein Arena-Level und sichere deine Items mit einer Versicherung ab.
 
-![Arena-Menü – BILD EINFÜGEN](images/arena-menue.png)
+<!-- Bild: images/arena-menue.png -->
 
 ---
 
@@ -14,7 +14,7 @@ Eine Versicherung schützt deine Items, falls du im Kampf stirbst.
 - **Effekt:** Du behältst dein Inventar beim Tod
 - **Bonus:** Der Gegner erhält die Hälfte (10.000 Coins)
 
-> ⚠️ **Ohne Versicherung** verlierst du beim Tod alle deine Items.
+> :warning: **Achtung** — Ohne Versicherung verlierst du beim Tod alle deine Items.
 
 ---
 
@@ -31,7 +31,7 @@ Du steigerst dein Level durch:
 ### Belohnungen
 
 | Level | Belohnung |
-|---|---|
+|:--|:--|
 | Jedes Level | +5 % Minecraft-XP |
 | Gerade Level | +50 Galaxy-Chips |
 | 5 | Titel „Kämpfer" |
@@ -53,6 +53,6 @@ Du steigerst dein Level durch:
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

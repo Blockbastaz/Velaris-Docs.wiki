@@ -1,13 +1,13 @@
 # 📜 Commands
 
-Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, Inventar, Handel und mehr.
+> :information_source: **Was ist das?** Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, Inventar, Handel und mehr.
 
 ---
 
 ## 🧭 Navigation
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/spawn` | Teleportiert zum Spawn |
 | `/lobby` | Teleportiert zur Lobby |
 | `/navigator` | Öffnet das Navigator-Menü |
@@ -17,7 +17,7 @@ Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, 
 ## 📦 Inventar & Zugriff
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/enderchest` | Öffnet deine Enderchest überall |
 | `/workbench` | Öffnet eine Werkbank überall |
 | `/trash` | Öffnet den Mülleimer |
@@ -27,7 +27,7 @@ Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, 
 ## 🛒 Wirtschaft & Handel
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/marktplatz` | Öffnet den Marktplatz (Alias: `/mp`) |
 | `/auktionshaus` | Öffnet das Auktionshaus (Alias: `/ah`) |
 | `/shop` | Öffnet den Shop-Link |
@@ -38,7 +38,7 @@ Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, 
 ## ⚔️ Systeme
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/arena` | Öffnet das Arena-Menü (Alias: `/pvp`) |
 | `/afk` | Teleportiert zur AFK-Arena |
 | `/clan` | Öffnet das Clan-System (Alias: `/clans`) |
@@ -48,7 +48,7 @@ Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, 
 ## 👥 Kommunikation
 
 | Befehl | Funktion |
-|---|---|
+|:--|:--|
 | `/msg <Spieler>` | Private Nachricht (Alias: `/w`, `/tell`) |
 | `/r` | Auf letzte Nachricht antworten |
 | `/nick <Name>` | Setzt deinen Spitznamen |
@@ -85,6 +85,6 @@ Diese Befehle sind je nach [Rang](./Ränge) verfügbar:
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>

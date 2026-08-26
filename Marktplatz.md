@@ -1,6 +1,6 @@
 # 🛒 Marktplatz & Auktionshaus
 
-Der **Marktplatz** ist dein Handelsplatz im Citybuild — für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items.
+> :information_source: **Was ist das?** Der **Marktplatz** ist dein Handelsplatz im Citybuild — für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items.
 
 ---
 
@@ -12,7 +12,7 @@ Im Marktplatz erstellst du **Kauf- und Verkaufsaufträge**:
 - **Rechtsklick** → Verkaufsauftrag erstellen
 - Halte dabei das Item in der Hand
 
-![Marktplatz-GUI – BILD EINFÜGEN](images/marktplatz-gui.png)
+<!-- Bild: images/marktplatz-gui.png -->
 
 ### Limits
 
@@ -31,14 +31,14 @@ Im Auktionshaus gibt es zwei Möglichkeiten:
 ### Laufzeiten & Gebühren
 
 | Dauer | Grundgebühr | Prozent |
-|---|---|---|
+|:--|--:|--:|
 | 10 Minuten | 500 | 2,5 % |
 | 1 Stunde | 700 | 3,5 % |
 | 12 Stunden | 1.000 | 4,0 % |
 | 24 Stunden | 1.500 | 4,5 % |
 | 48 Stunden | 1.700 | 5,0 % |
 
-> 🕐 Ein Gebot in den letzten 5 Minuten verlängert die Auktion.
+> :hourglass: **Hinweis** — Ein Gebot in den letzten 5 Minuten verlängert die Auktion.
 
 ---
 
@@ -47,19 +47,19 @@ Im Auktionshaus gibt es zwei Möglichkeiten:
 Dein Handelslevel verbessert deine Konditionen:
 
 | Level | Name | Gebühren-Rabatt |
-|---|---|---|
+|--:|:--|--:|
 | 1 | Neuling | 0 % |
 | 3 | Kaufmann | 10 % |
 | 5 | Unternehmer | 20 % |
 | 7 | Marktexperte | 30 % |
 | 10 | Handelslegende | 50 % |
 
-> 💡 Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote.
+> :bulb: **Tipp** — Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote.
 
 ---
 
 <div align="center">
 
-**[Zurück zur Startseite](./Home)**
+[⬅️ Zurück zur Startseite](./Home)
 
 </div>
