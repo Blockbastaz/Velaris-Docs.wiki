@@ -1,6 +1,7 @@
 # ⚙️ Spielsysteme
 
-> :information_source: **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick, sortiert nach Spielmodus.
+> [!NOTE]
+> **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick, sortiert nach Spielmodus.
 
 ---
 

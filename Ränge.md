@@ -1,10 +1,13 @@
 # 💎 Ränge & Vorteile
 
-> :information_source: **Was ist das?** Auf Velaris kannst du Ränge erwerben, die dir zusätzliche Features, Befehle und Vorteile bieten. Jeder Rang enthält automatisch alle Vorteile der vorherigen.
+> [!NOTE]
+> **Was ist das?** Auf Velaris kannst du Ränge erwerben, die dir zusätzliche Features, Befehle und Vorteile bieten. Jeder Rang enthält automatisch alle Vorteile der vorherigen.
 
-> :shopping_cart: **Shop** — Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
+> [!NOTE]
+> **Shop** — Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
 
-> :warning: **Temporäre Ränge** — **VIP** (1 Woche) und **MVIP++** (1 Woche oder 1 Monat) sind Abo-Ränge, die regelmäßig verlängert werden. Daher erhalten sie **keine** Plot-, Enderchest- oder Home-Erweiterungen: Diese lassen sich beim Rangablauf nicht zurücknehmen, ohne dass Spieler Items oder Bauten verlieren. Home-/Plot-Vorteile gibt es erst ab den **permanenten** Rängen (VIP+, MVIP, MVIP+, MASTER).
+> [!WARNING]
+> **Temporäre Ränge** — **VIP** (1 Woche) und **MVIP++** (1 Woche oder 1 Monat) sind Abo-Ränge, die regelmäßig verlängert werden. Daher erhalten sie **keine** Plot-, Enderchest- oder Home-Erweiterungen: Diese lassen sich beim Rangablauf nicht zurücknehmen, ohne dass Spieler Items oder Bauten verlieren. Home-/Plot-Vorteile gibt es erst ab den **permanenten** Rängen (VIP+, MVIP, MVIP+, MASTER).
 
 <!-- Bild: images/raenge-uebersicht.png -->
 
@@ -119,7 +122,8 @@ Werde Teil des Teams und gestalte mit.
 - Alle Cosmetics & unbegrenzte Homes
 - Exklusiver Team-Glow
 
-> :memo: **Bewerbung** — Bewirb dich auf [velaris.space](https://velaris.space).
+> [!NOTE]
+> **Bewerbung** — Bewirb dich auf [velaris.space](https://velaris.space).
 
 ---
 

@@ -1,6 +1,7 @@
 # 🌾 Farmwelt
 
-> :information_source: **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln. Sie wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für alle da sind.
+> [!NOTE]
+> **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln. Sie wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für alle da sind.
 
 ---
 
@@ -24,7 +25,8 @@ Die Farmwelt wird regelmäßig zurückgesetzt:
 - **Uhrzeit:** 4:00 Uhr
 - Warnungen starten **30 Minuten** vorher
 
-> :warning: **Wichtig** — Nimm deine wertvollen Items vor dem Reset mit: Die Welt wird geleert.
+> [!WARNING]
+> Nimm deine wertvollen Items vor dem Reset mit: Die Welt wird geleert.
 
 ---
 

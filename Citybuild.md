@@ -1,6 +1,7 @@
 # 🏙️ Citybuild
 
-> :information_source: **Was ist das?** Das **Citybuild** ist der Haupt-Spielmodus des Velaris Network. Auf deinem eigenen Grundstück baust du, farmst und handelst du — mit Plots, Jobs, Spawnern, Clans, Arena und Kisten.
+> [!NOTE]
+> **Was ist das?** Das **Citybuild** ist der Haupt-Spielmodus des Velaris Network. Auf deinem eigenen Grundstück baust du, farmst und handelst du — mit Plots, Jobs, Spawnern, Clans, Arena und Kisten.
 
 ---
 

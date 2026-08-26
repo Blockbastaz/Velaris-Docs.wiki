@@ -1,6 +1,7 @@
 # 📜 Commands
 
-> :information_source: **Was ist das?** Hier findest du alle wichtigen Befehle des Velaris Network — sortiert nach Netzwerk-Befehlen und spielmodus-spezifischen Befehlen.
+> [!NOTE]
+> **Was ist das?** Hier findest du alle wichtigen Befehle des Velaris Network — sortiert nach Netzwerk-Befehlen und spielmodus-spezifischen Befehlen.
 
 ---
 

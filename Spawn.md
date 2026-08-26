@@ -1,6 +1,7 @@
 # 🧭 Spawn
 
-> :information_source: **Was ist das?** Der Spawn ist der zentrale Ausgangspunkt im **Citybuild**. Von hier erreichst du alle wichtigen Systeme.
+> [!NOTE]
+> **Was ist das?** Der Spawn ist der zentrale Ausgangspunkt im **Citybuild**. Von hier erreichst du alle wichtigen Systeme.
 
 <!-- Bild: images/spawn-uebersicht.png -->
 

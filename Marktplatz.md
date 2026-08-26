@@ -1,6 +1,7 @@
 # 🛒 Marktplatz & Auktionshaus
 
-> :information_source: **Was ist das?** Der **Marktplatz** ist dein Handelsplatz für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items. Beide Systeme sind nicht überall verfügbar.
+> [!NOTE]
+> **Was ist das?** Der **Marktplatz** ist dein Handelsplatz für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items. Beide Systeme sind nicht überall verfügbar.
 
 ---
 
@@ -11,7 +12,8 @@
 | 🛍️ **Marktplatz** | ✅ | ➖ | ✅ |
 | 🔨 **Auktionshaus** | ✅ | ✅ | ✅ |
 
-> :bulb: **Tipp** — Im SMP gibt es statt des Marktplatzes den **Admin-Shop** (festes Kauf-/Verkaufsmenü, `/shop`).
+> [!TIP]
+> Im SMP gibt es statt des Marktplatzes den **Admin-Shop** (festes Kauf-/Verkaufsmenü, `/shop`).
 
 ---
 
@@ -51,9 +53,9 @@ Im Auktionshaus gibt es zwei Möglichkeiten:
 | 24 Stunden | 1.500 | 4,5 % |
 | 48 Stunden | 1.700 | 5,0 % |
 
-> :hourglass: **Hinweis** — Ein Gebot in den letzten 5 Minuten verlängert die Auktion um 5 Minuten.
->
-> :moneybag: **Steuern** — Verkäufer zahlen 3 %, Käufer 2 %. Max. 5 aktive Auktionen pro Spieler.
+> [!NOTE]
+> Ein Gebot in den letzten 5 Minuten verlängert die Auktion um 5 Minuten.
+> Verkäufer zahlen 3 % Steuer, Käufer 2 %. Max. 5 aktive Auktionen pro Spieler.
 
 ---
 
@@ -69,7 +71,8 @@ Dein Handelslevel verbessert deine Konditionen:
 | 7 | Marktexperte | 30 % |
 | 10 | Handelslegende | 50 % |
 
-> :bulb: **Tipp** — Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote und Coin-Belohnungen beim Aufstieg.
+> [!TIP]
+> Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote und Coin-Belohnungen beim Aufstieg.
 
 ---
 

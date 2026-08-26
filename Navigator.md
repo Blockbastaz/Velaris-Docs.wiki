@@ -1,6 +1,7 @@
 # 🧭 Navigator
 
-> :information_source: **Was ist das?** Der **Navigator** ist dein zentrales Werkzeug, um dich im Netzwerk zurechtzufinden. Je nachdem wo du bist, erfüllt er eine andere Aufgabe.
+> [!NOTE]
+> **Was ist das?** Der **Navigator** ist dein zentrales Werkzeug, um dich im Netzwerk zurechtzufinden. Je nachdem wo du bist, erfüllt er eine andere Aufgabe.
 
 ---
 

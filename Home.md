@@ -10,7 +10,8 @@
 
 </div>
 
-> :rocket: **Willkommen im offiziellen Wiki!** Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben oder in der **Farmwelt** Ressourcen farmst — hier findest du alles für einen guten Start.
+> [!NOTE]
+> **Willkommen im offiziellen Wiki!** Ob du im **Citybuild** dein eigenes Grundstück aufbaust, im **SMP** frei überleben oder in der **Farmwelt** Ressourcen farmst — hier findest du alles für einen guten Start.
 
 ---
 
@@ -27,7 +28,8 @@
 | 🌐 **Website** | [velaris.space](https://velaris.space) |
 | 💬 **Discord** | [discord.gg/velaris](https://discord.gg/velaris) |
 
-> :pushpin: **Wichtig** — Java & Bedrock nutzen dieselbe IP; Bedrock verbindet sich über Port `19132`.
+> [!IMPORTANT]
+> Java & Bedrock nutzen dieselbe IP; Bedrock verbindet sich über Port `19132`.
 
 ---
 
@@ -49,7 +51,8 @@
 4. **Geld verdienen** — Sammle [Jobs](./Jobs), farme [Spawner](./Spawner) oder handle am [Marktplatz](./Marktplatz).
 5. **Belohnungen sichern** — Hole dir täglich deinen [Tages-Bonus](./Tages-Belohnungen).
 
-> :bulb: **Tipp** — Starte im **Citybuild**: dort lernst du Plots, Jobs und die Wirtschaft Schritt für Schritt kennen.
+> [!TIP]
+> Starte im **Citybuild**: dort lernst du Plots, Jobs und die Wirtschaft Schritt für Schritt kennen.
 
 ---
 

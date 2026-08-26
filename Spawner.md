@@ -1,6 +1,7 @@
 # 🕷️ Spawner
 
-> :information_source: **Was ist das?** Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die du farmen kannst — und leveln dabei auf.
+> [!NOTE]
+> **Was ist das?** Spawner sind eine zentrale Einnahmequelle im Citybuild. Sie erzeugen Mobs, die du farmen kannst — und leveln dabei auf.
 
 ---
 
@@ -24,7 +25,8 @@
 
 Zusätzlich: **+1,5 % Job-XP pro Level**.
 
-> :bulb: **Tipp** — Spawner leveln automatisch durch Kills: Je mehr du farmst, desto besser werden sie.
+> [!TIP]
+> Spawner leveln automatisch durch Kills: Je mehr du farmst, desto besser werden sie.
 
 ---
 

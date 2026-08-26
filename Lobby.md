@@ -1,6 +1,7 @@
 # 💠 Lobby
 
-> :information_source: **Was ist das?** Die **Lobby** ist der zentrale Einstiegspunkt ins Netzwerk. Von hier wechselst du die Spielmodi, verwaltest deine Einstellungen und findest alle Infos zu Rängen und Shop.
+> [!NOTE]
+> **Was ist das?** Die **Lobby** ist der zentrale Einstiegspunkt ins Netzwerk. Von hier wechselst du die Spielmodi, verwaltest deine Einstellungen und findest alle Infos zu Rängen und Shop.
 
 ---
 
@@ -57,7 +58,8 @@ Alle kaufbaren Ränge mit Preisen und Vorteilen findest du im Ränge-Menü (NPC 
 
 ➡️ [Ränge](./Ränge)
 
-> :shopping_cart: **Hinweis** — Ränge werden im externen Shop (velaris.space) gekauft, nicht ingame.
+> [!NOTE]
+> Ränge werden im externen Shop (velaris.space) gekauft, nicht ingame.
 
 ---
 

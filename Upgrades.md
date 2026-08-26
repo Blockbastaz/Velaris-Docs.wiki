@@ -1,6 +1,7 @@
 # ⬆️ Upgrades
 
-> :information_source: **Was ist das?** Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten. Erreichbar über den **Account-Upgrades**-NPC am Spawn.
+> [!NOTE]
+> **Was ist das?** Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten. Erreichbar über den **Account-Upgrades**-NPC am Spawn.
 
 <!-- Bild: images/upgrades-menue.png -->
 

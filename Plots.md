@@ -1,6 +1,7 @@
 # 🏡 Plot-System
 
-> :information_source: **Was ist das?** Ein **Plot** ist dein persönliches Grundstück im Citybuild — hier baust du, verwaltest und arbeitest mit anderen Spielern zusammen.
+> [!NOTE]
+> **Was ist das?** Ein **Plot** ist dein persönliches Grundstück im Citybuild — hier baust du, verwaltest und arbeitest mit anderen Spielern zusammen.
 
 ---
 

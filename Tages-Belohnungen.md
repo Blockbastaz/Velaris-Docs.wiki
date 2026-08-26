@@ -1,6 +1,7 @@
 # 📅 Tages-Belohnungen
 
-> :information_source: **Was ist das?** Der **Tages-Bonus** ist ein tägliches Belohnungssystem am Spawn. Regelmäßiges Einsammeln bringt dir Streaks, Spezialtage und Meilenstein-Belohnungen.
+> [!NOTE]
+> **Was ist das?** Der **Tages-Bonus** ist ein tägliches Belohnungssystem am Spawn. Regelmäßiges Einsammeln bringt dir Streaks, Spezialtage und Meilenstein-Belohnungen.
 
 ---
 
@@ -9,7 +10,8 @@
 - **20.000 Coins**
 - **1× Daily-Kiste**
 
-> :bulb: **Tipp** — Ab einem Streak von **30 Tagen** gibt es täglich **+100.000 Coins** obendrauf.
+> [!TIP]
+> Ab einem Streak von **30 Tagen** gibt es täglich **+100.000 Coins** obendrauf.
 
 ---
 
@@ -47,7 +49,8 @@ An Feiertagen gibt es zusätzliche Sonderbelohnungen — zum Beispiel:
 | Muttertag | 16 rosa Tulpen + Shulker-Box + 40.000 Coins |
 | Pfingstsonntag | 16 rote Kerzen + Beacon + 50.000 Coins |
 
-> :calendar: **Hinweis** — Die Feiertags-Boni wechseln im Jahresverlauf automatisch.
+> [!NOTE]
+> Die Feiertags-Boni wechseln im Jahresverlauf automatisch.
 
 ---
 

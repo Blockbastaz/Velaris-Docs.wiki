@@ -1,6 +1,7 @@
 # 💤 AFK-Arena
 
-> :information_source: **Was ist das?** In der **AFK-Arena** verdienst du automatisch passiv — während du AFK bist. Die Arena gibt es im **Citybuild** und im **SMP**; nur die Währung unterscheidet sich.
+> [!NOTE]
+> **Was ist das?** In der **AFK-Arena** verdienst du automatisch passiv — während du AFK bist. Die Arena gibt es im **Citybuild** und im **SMP**; nur die Währung unterscheidet sich.
 
 ---
 
@@ -11,7 +12,8 @@
 | 🏙️ **Citybuild** | 🌌 Galaxy-Chips | Portal am Spawn oder `/afk` |
 | ⚔️ **SMP** | 🔷 Azure | Portal am Spawn oder `/afk` |
 
-> :bulb: **Tipp** — Die Belohnung pro Minute ist in beiden Modi identisch, nur die ausgezahlte Währung ist eine andere.
+> [!TIP]
+> Die Belohnung pro Minute ist in beiden Modi identisch, nur die ausgezahlte Währung ist eine andere.
 
 ---
 

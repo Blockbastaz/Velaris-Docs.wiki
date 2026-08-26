@@ -1,6 +1,7 @@
 # 🛡️ Clan-System
 
-> :information_source: **Was ist das?** Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen. Clans sind **netzwerkweit** — sie funktionieren im Citybuild, SMP und in der Farmwelt.
+> [!NOTE]
+> **Was ist das?** Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen. Clans sind **netzwerkweit** — sie funktionieren im Citybuild, SMP und in der Farmwelt.
 
 ---
 

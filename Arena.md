@@ -1,6 +1,7 @@
 # ⚔️ Arena
 
-> :information_source: **Was ist das?** Die **Arena** ist der PvP-Bereich des Citybuild. Kämpfe gegen andere Spieler, erhöhe dein Arena-Level und sichere deine Items mit einer Versicherung ab.
+> [!NOTE]
+> **Was ist das?** Die **Arena** ist der PvP-Bereich des Citybuild. Kämpfe gegen andere Spieler, erhöhe dein Arena-Level und sichere deine Items mit einer Versicherung ab.
 
 <!-- Bild: images/arena-menue.png -->
 
@@ -14,7 +15,8 @@ Eine Versicherung schützt deine Items, falls du im Kampf stirbst.
 - **Effekt:** Du behältst dein Inventar beim Tod
 - **Bonus:** Der Gegner erhält die Hälfte (10.000 Coins)
 
-> :warning: **Achtung** — Ohne Versicherung verlierst du beim Tod alle deine Items.
+> [!WARNING]
+> Ohne Versicherung verlierst du beim Tod alle deine Items.
 
 ---
 

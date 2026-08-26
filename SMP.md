@@ -1,6 +1,7 @@
 # ⚔️ SMP
 
-> :information_source: **Was ist das?** Das **SMP** ist der Survival-Modus des Velaris Network — hier überlebst du frei in Overworld, Nether und End, mit eigenen Features wie Duels, Kisten, Bounties und Events.
+> [!NOTE]
+> **Was ist das?** Das **SMP** ist der Survival-Modus des Velaris Network — hier überlebst du frei in Overworld, Nether und End, mit eigenen Features wie Duels, Kisten, Bounties und Events.
 
 ---
 
@@ -21,7 +22,8 @@
 - **Nether** — Ressourcen & Fortschritt
 - **End** — für die späte Spielphase
 
-> :bulb: **Tipp** — Der Navigator führt dich direkt in jede Welt. Beim ersten Betreten wirst du zufällig teleportiert (RTP).
+> [!TIP]
+> Der Navigator führt dich direkt in jede Welt. Beim ersten Betreten wirst du zufällig teleportiert (RTP).
 
 ---
 

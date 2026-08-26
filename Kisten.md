@@ -1,6 +1,7 @@
 # 🎁 Kisten
 
-> :information_source: **Was ist das?** Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen. Kisten gibt es im **Citybuild** und im **SMP**.
+> [!NOTE]
+> **Was ist das?** Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen. Kisten gibt es im **Citybuild** und im **SMP**.
 
 ---
 

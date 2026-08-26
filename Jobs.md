@@ -1,6 +1,7 @@
 # 💼 Jobs
 
-> :information_source: **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen. Die Anzahl der Berufe unterscheidet sich je Spielmodus.
+> [!NOTE]
+> **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen. Die Anzahl der Berufe unterscheidet sich je Spielmodus.
 
 ---
 
@@ -46,7 +47,8 @@
 4. Steige im Job-Level auf
 5. Schalte Meilenstein-Belohnungen frei
 
-> :bulb: **Tipp** — Die Belohnungen steigen mit deinem Level.
+> [!TIP]
+> Die Belohnungen steigen mit deinem Level.
 
 ---
 
@@ -64,7 +66,8 @@ Meilensteine werden bei folgenden Leveln freigeschaltet: **5, 10, 20, 25, 50, 75
 | 75 | 800.000 |
 | 100 | 2.000.000 |
 
-> 🏅 Auf **Level 25** gibt es ein besonderes Job-Tool, auf **Level 100** eine Trophäe.
+> [!TIP]
+> Auf **Level 25** gibt es ein besonderes Job-Tool, auf **Level 100** eine Trophäe.
 
 ---
 

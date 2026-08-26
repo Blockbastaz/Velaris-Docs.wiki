@@ -1,6 +1,7 @@
 # 🗺️ Spielmodi
 
-> :information_source: **Übersicht** — Das Velaris Network besteht aus mehreren Spielmodi, die über den [Navigator](./Navigator) und die Lobby miteinander verbunden sind.
+> [!NOTE]
+> **Übersicht** — Das Velaris Network besteht aus mehreren Spielmodi, die über den [Navigator](./Navigator) und die Lobby miteinander verbunden sind.
 
 ---
 

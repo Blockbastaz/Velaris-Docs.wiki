@@ -1,6 +1,7 @@
 # 💰 Währungen
 
-> :information_source: **Was ist das?** Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck und Geltungsbereich — hier ist der Überblick.
+> [!NOTE]
+> **Was ist das?** Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck und Geltungsbereich — hier ist der Überblick.
 
 ---
 
@@ -12,7 +13,8 @@ Die Standard-Währung des Netzwerks.
 - **Verdienen:** Jobs, Handel, Arena, Tages-Belohnungen, ChatGames
 - **Ausgeben:** Upgrades, Spawner, Clan-Bank, Grundstücke
 
-> :bulb: **Tipp** — Coins sind deine wichtigste Währung im Alltag.
+> [!TIP]
+> Coins sind deine wichtigste Währung im Alltag.
 
 ---
 
