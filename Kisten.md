@@ -1,6 +1,15 @@
 # 🎁 Kisten
 
-> :information_source: **Was ist das?** Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen.
+> :information_source: **Was ist das?** Das Kisten-System bietet mehrere Kistentypen mit unterschiedlichen Belohnungen. Zum Öffnen brauchst du einen passenden **Key** — vorher kannst du eine **Preview** ansehen. Kisten gibt es im **Citybuild** und im **SMP**.
+
+---
+
+## 📍 Wo verfügbar?
+
+| Spielmodus | Premium-Währung | Kisten |
+|:--|:--|:--|
+| 🏙️ Citybuild | 🌌 Galaxy-Chips + 💎 Credits | Galaxy-, Velaris-, Platin-, Daily-, Winter-Kiste |
+| ⚔️ SMP | 🔷 Azure + 💎 Credits | SMP Galaxy-, SMP Velaris-, SMP Platin-, SMP Daily-, SMP Winter-Kiste |
 
 ---
 

@@ -1,12 +1,6 @@
 # ⬆️ Upgrades
 
-> :information_source: **Was ist das?** Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten.
-
----
-
-## 📌 Übersicht
-
-Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
+> :information_source: **Was ist das?** Das Upgrade-System erweitert deinen Account — von mehr Plots über größere Enderchests bis zu Spezialfähigkeiten. Erreichbar über den **Account-Upgrades**-NPC am Spawn.
 
 <!-- Bild: images/upgrades-menue.png -->
 
@@ -16,31 +10,39 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 
 - **Effekt:** +1 Plot pro Stufe
 - **Max. Stufe:** 10
-- **Gesamt:** bis zu +10 zusätzliche Plots
+
+| Stufe | Kosten |
+|:--|:--|
+| 1–5 | 50.000 + 100.000/Stufe Coins |
+| 6–10 | 300 Credits/Stufe |
 
 ---
 
 ## 🔻 Hopperlimit
 
 - **Effekt:** +3 Hopper pro Stufe
-- **Max. Stufe:** 20
-- **Gesamt:** bis zu +60 Hopper (Basis 15)
+- **Max. Stufe:** 20 (Basis 15)
+
+| Stufe | Kosten |
+|:--|:--|
+| 1–5 | 100.000 + 50.000/Stufe Coins |
+| 6–20 | 200 Credits/Stufe |
 
 ---
 
 ## 📦 Enderchest-Seiten
 
-- **Effekt:** +1 Seite pro Stufe
+- **Effekt:** +1 Seite (45 Slots) pro Stufe
 - **Max. Stufe:** 6
-- **Gesamt:** bis zu +6 zusätzliche Seiten
+- **Kosten:** 300 Credits/Seite
 
 ---
 
 ## 🧟 Moblimit
 
 - **Effekt:** +3 Mobs pro Stufe
-- **Max. Stufe:** 15
-- **Gesamt:** bis zu +45 Mobs (Basis 15)
+- **Max. Stufe:** 15 (Basis 15)
+- **Kosten:** 200 Credits/Stufe
 
 ---
 
@@ -48,6 +50,12 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 
 - **Effekt:** schaltet neue Biome für dein Plot frei
 - **Max. Stufe:** 61
+
+| Stufe | Kosten |
+|:--|:--|
+| 1–15 | 100.000–250.000 Coins |
+| 16+ | 100 Credits/Stufe |
+
 - Biom änderst du mit `/plotbiom`
 
 ---
@@ -56,7 +64,12 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 
 - **Effekt:** +1 Home pro Stufe
 - **Max. Stufe:** 20
-- Homes setzt du mit `/sethome <name>`
+
+| Stufe | Kosten |
+|:--|:--|
+| 1–2 | 150.000 Coins |
+| 3–4 | 5.000 Galaxy-Chips |
+| 5+ | 200 Credits |
 
 ---
 
@@ -65,19 +78,24 @@ Upgrades erreichst du über den Bereich **Account-Upgrades** am Spawn.
 - **Effekt:** Bäume mit **einem Klick** fällen
 - **Max. Stufe:** 2 (Stufe 2 gilt auch in der Farmwelt)
 
+| Stufe | Kosten |
+|:--|:--|
+| 1 | 1.250 Credits |
+| 2 | 2.000 Credits |
+
 ---
 
 ## 💡 Zusammenfassung
 
-| Upgrade | Effekt/Stufe | Max |
-|:--|:--|--:|
-| Plots | +1 Plot | 10 |
-| Hopper | +3 Hopper | 20 |
-| Enderchest | +1 Seite | 6 |
-| Mobs | +3 Mobs | 15 |
-| Biom | neues Biom | 61 |
-| Homes | +1 Home | 20 |
-| Timber | 1-Klick-Fällen | 2 |
+| Upgrade | Effekt/Stufe | Max | Währung |
+|:--|:--|--:|:--|
+| Plots | +1 Plot | 10 | Coins → Credits |
+| Hopper | +3 Hopper | 20 | Coins → Credits |
+| Enderchest | +1 Seite | 6 | Credits |
+| Mobs | +3 Mobs | 15 | Credits |
+| Biom | neues Biom | 61 | Coins → Credits |
+| Homes | +1 Home | 20 | Coins → Chips → Credits |
+| Timber | 1-Klick-Fällen | 2 | Credits |
 
 ---
 

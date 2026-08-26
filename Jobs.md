@@ -1,12 +1,22 @@
 # 💼 Jobs
 
-> :information_source: **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen.
+> :information_source: **Was ist das?** Im Jobs-System wählst du einen Beruf, um beim normalen Spielen **Coins**, **XP** und **Meilenstein-Belohnungen** zu verdienen. Die Anzahl der Berufe unterscheidet sich je Spielmodus.
+
+---
+
+## 📍 Wo verfügbar?
+
+| Spielmodus | Anzahl Berufe | Belohnung |
+|:--|:--|:--|
+| 🏙️ **Citybuild** | 13 | Coins + Job-XP |
+| ⚔️ **SMP** | 5 | Coins + Job-XP |
+| 🌾 **Farmwelt** | 13 | Coins + Job-XP |
 
 ---
 
 ## 📌 Verfügbare Jobs
 
-Es gibt **13 Berufe**:
+**Citybuild & Farmwelt (13 Berufe):**
 
 | | | |
 |:--|:--|:--|
@@ -15,6 +25,14 @@ Es gibt **13 Berufe**:
 | 🏗️ Baumeister | 🧰 Crafter | 🪦 Gräber |
 | ✨ Enchanter | 🌾 Farmer | 🎣 Fischer |
 | 🏹 Jäger | | |
+
+**SMP (5 Berufe):**
+
+| | |
+|:--|:--|
+| ⛏️ Miner | 🌲 Holzfäller |
+| 🌾 Farmer | 🎣 Fischer |
+| 🏹 Jäger | |
 
 <!-- Bild: images/jobs-menue.png -->
 

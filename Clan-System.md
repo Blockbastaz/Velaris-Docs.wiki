@@ -1,6 +1,16 @@
 # 🛡️ Clan-System
 
-> :information_source: **Was ist das?** Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen.
+> :information_source: **Was ist das?** Im Clan-System organisierst du dich mit anderen Spielern: gemeinsamer Fortschritt, eine Clan-Bank, ein Clan-Shop und tägliche Ruhm-Belohnungen. Clans sind **netzwerkweit** — sie funktionieren im Citybuild, SMP und in der Farmwelt.
+
+---
+
+## 📍 Wo verfügbar?
+
+| Spielmodus | Clan-Bank | Ruhm-Shop | Clan-Krieg |
+|:--|:--|:--|:--|
+| 🏙️ Citybuild | ✅ | ✅ | ➖ |
+| ⚔️ SMP | ✅ | ✅ | ✅ |
+| 🌾 Farmwelt | ✅ | ✅ | ➖ |
 
 ---
 
@@ -8,6 +18,7 @@
 
 - **Kosten:** 125.000 Coins
 - Öffnen mit `/clan`
+- Clan-Name: 3–20 Zeichen · Clan-Tag: genau 3 Buchstaben
 
 <!-- Bild: images/clan-menue.png -->
 
@@ -58,6 +69,18 @@ Im Clan-Shop kaufst du Upgrades & Cosmetics mit **Ruhm**:
 ## 📅 Tägliche Meldung
 
 Über die **Meldung** sammelst du täglich Ruhm für deinen Clan (Basis **+1 Ruhm/Tag**, steigerbar durch den Ruhm-Boost).
+
+---
+
+## ⚔️ Clan-Krieg (nur SMP)
+
+Im SMP können Clans gegeneinander in den Krieg ziehen:
+
+- **Start:** `/clan krieg <Clan>` · **Annahme:** `/clan krieg annehmen <Tag>`
+- **Einsatz:** 20 Ruhm pro Clan
+- **Dauer:** 24 Stunden
+- **Ziel:** möglichst viele Kills gegen den Gegner-Clan
+- **Belohnung:** Sieger erhält 100 Ruhm + 100.000 Coins in die Clan-Bank
 
 ---
 

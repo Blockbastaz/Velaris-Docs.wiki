@@ -1,58 +1,82 @@
 # 📜 Commands
 
-> :information_source: **Was ist das?** Hier findest du alle wichtigen Befehle des Velaris Network — für Navigation, Inventar, Handel und mehr.
+> :information_source: **Was ist das?** Hier findest du alle wichtigen Befehle des Velaris Network — sortiert nach Netzwerk-Befehlen und spielmodus-spezifischen Befehlen.
 
 ---
 
-## 🧭 Navigation
+## 🌐 Netzwerkweit (überall verfügbar)
 
 | Befehl | Funktion |
 |:--|:--|
 | `/spawn` | Teleportiert zum Spawn |
 | `/lobby` | Teleportiert zur Lobby |
-| `/navigator` | Öffnet das Navigator-Menü |
-
----
-
-## 📦 Inventar & Zugriff
-
-| Befehl | Funktion |
-|:--|:--|
-| `/enderchest` | Öffnet deine Enderchest überall |
-| `/workbench` | Öffnet eine Werkbank überall |
-| `/trash` | Öffnet den Mülleimer |
-
----
-
-## 🛒 Wirtschaft & Handel
-
-| Befehl | Funktion |
-|:--|:--|
-| `/marktplatz` | Öffnet den Marktplatz (Alias: `/mp`) |
-| `/auktionshaus` | Öffnet das Auktionshaus (Alias: `/ah`) |
-| `/shop` | Öffnet den Shop-Link |
-| `/belohnungen` | Öffnet die Belohnungen (Alias: `/be`) |
-
----
-
-## ⚔️ Systeme
-
-| Befehl | Funktion |
-|:--|:--|
-| `/arena` | Öffnet das Arena-Menü (Alias: `/pvp`) |
-| `/afk` | Teleportiert zur AFK-Arena |
-| `/clan` | Öffnet das Clan-System (Alias: `/clans`) |
-
----
-
-## 👥 Kommunikation
-
-| Befehl | Funktion |
-|:--|:--|
-| `/msg <Spieler>` | Private Nachricht (Alias: `/w`, `/tell`) |
+| `/navigator` | Öffnet das Navigator-Menü (Alias: `/nav`) |
+| `/msg <Spieler>` | Private Nachricht (Aliase: `/w`, `/tell`, `/pm`) |
 | `/r` | Auf letzte Nachricht antworten |
 | `/nick <Name>` | Setzt deinen Spitznamen |
 | `/realname <Spieler>` | Zeigt den echten Namen |
+| `/playtime [Spieler]` | Spielzeit anzeigen (Alias: `/spielzeit`) |
+| `/enderchest` | Öffnet deine Enderchest (Aliase: `/ec`, `/echest`) |
+| `/trash` | Öffnet den Mülleimer (Alias: `/muell`) |
+| `/belohnungen` | Öffnet deine Belohnungen (Alias: `/be`) |
+| `/discord` | Zeigt den Discord-Link (Alias: `/dc`) |
+| `/verify` | Verknüpft deinen Account mit Discord |
+| `/unlink` | Hebt die Discord-Verknüpfung auf |
+| `/shop` | Öffnet den Shop-Link |
+
+---
+
+## 🏙️ Citybuild
+
+| Befehl | Funktion |
+|:--|:--|
+| `/plot claim` | Beansprucht dein erstes Plot |
+| `/plotbiom` | Ändert das Biom deines Plots |
+| `/jobs` | Öffnet das Jobs-Menü |
+| `/spawner` | Öffnet das Spawner-Menü |
+| `/marktplatz` | Öffnet den Marktplatz (Alias: `/mp`) |
+| `/auktionshaus` | Öffnet das Auktionshaus (Alias: `/ah`) |
+| `/arena` | Öffnet das Arena-Menü (Alias: `/pvp`) |
+| `/afk` | Teleportiert zur AFK-Arena |
+| `/clan` | Öffnet das Clan-System (Alias: `/clans`) |
+| `/crate` | Öffnet das Kisten-System (Alias: `/crates`) |
+
+---
+
+## ⚔️ SMP
+
+| Befehl | Funktion |
+|:--|:--|
+| `/duels` | Öffnet die Duell-Warteschlange (ab VIP+) |
+| `/beedungeon <stufe>` | Startet den Bee-Dungeon |
+| `/shop` | Öffnet den Admin-Shop |
+| `/sell` | Verkaufsmenü für Items |
+| `/auktionshaus` | Öffnet das Auktionshaus (Alias: `/ah`) |
+| `/afk` | Teleportiert zur AFK-Arena |
+| `/clan` | Öffnet das Clan-System (Alias: `/clans`) |
+| `/crates` | Öffnet das Kisten-System |
+
+---
+
+## 🌾 Farmwelt
+
+| Befehl | Funktion |
+|:--|:--|
+| `/navigator` | Wechselt zwischen den Welten (Alias: `/farmwelt`) |
+| `/jobs` | Öffnet das Jobs-Menü |
+| `/marktplatz` | Öffnet den Marktplatz (Alias: `/mp`) |
+| `/auktionshaus` | Öffnet das Auktionshaus (Alias: `/ah`) |
+| `/clan` | Öffnet das Clan-System (Alias: `/clans`) |
+| `/spawn` | Zurück zum Citybuild-Spawn |
+
+---
+
+## 💠 Lobby
+
+| Befehl | Funktion |
+|:--|:--|
+| `/navigator` | Öffnet das Modus-Wechsel-Menü |
+| `/spawn` | Zurück zum Lobby-Spawn |
 
 ---
 
@@ -63,16 +87,14 @@ Diese Befehle sind je nach [Rang](./Ränge) verfügbar:
 - `/feed` — Hunger auffüllen
 - `/heal` — Leben regenerieren
 - `/repair` — Item reparieren
-- `/anvil` — Amboss überall öffnen
 - `/hat` — Item als Hut tragen
-- `/exp` — XP anzeigen
-- `/playtime` — Spielzeit anzeigen
-- `/fly` — Fliegen (in der Lobby / Plotwelt)
+- `/kopf` — Spielerkopf erhalten (MVIP+)
+- `/sign` / `/unsign` — Item signieren (MVIP+)
 - `/itemname` — Item umbenennen
+- `/fly` — Fliegen (in der Lobby / Plotwelt)
+- `/geschenk` — Rang VIP verschenken (MVIP+)
 - `/invsee` — Inventar anderer ansehen (read-only)
 - `/ptime` / `/pweather` — eigene Zeit / eigenes Wetter
-- `/werbung` — Nachricht an alle (MVIP++)
-- `/pay *` — Geld an alle senden (MVIP++)
 
 ---
 

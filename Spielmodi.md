@@ -14,7 +14,7 @@ Die Lobby ist der zentrale Einstiegspunkt ins Netzwerk.
 - **Spieler-Einstellungen** (Sichtbarkeit, Doppelsprung, Nachrichten, Musik)
 - **Willkommens-Bildschirm** beim ersten Beitritt
 
-<!-- Bild: images/lobby-uebersicht.png -->
+➡️ Details: [Lobby](./Lobby)
 
 ---
 
@@ -29,9 +29,7 @@ Der Haupt-Spielmodus: Auf deinem eigenen Grundstück baust du, farmst und handel
 - **Arena (PvP)** und **AFK-Arena**
 - **Clans, Kisten, Upgrades** und vieles mehr
 
-➡️ Die komplette Übersicht: [Systeme](./Spielsysteme)
-
-<!-- Bild: images/citybuild-spawn.png -->
+➡️ Details: [Citybuild](./Citybuild)
 
 ---
 
@@ -43,8 +41,8 @@ Klassisches Survival mit eigenen Features:
 - **Duels** mit eigenen Karten (1v1)
 - **Kisten** mit eigener Währung (Azure)
 - **Kopfgeld-System** (Bounties)
-- **Jobs, Kits & Admin-Shop**
 - **Bee-Dungeon** (Season-Event) & **Mythic Pond**
+- **Jobs, Kits & Admin-Shop**
 
 ➡️ Details: [SMP](./SMP)
 
@@ -57,7 +55,7 @@ Die Ressourcen-Welt des Netzwerks — ideal zum Farmen und Sammeln.
 - **Alle 2 Wochen ein Reset** (sonntags, 4 Uhr)
 - **Jobs** zum Verdienen von XP & Coins
 - **Marktplatz & Auktionshaus** zum Verkaufen
-- **Clans** und Booster
+- **Clans, Booster & ChatGames**
 
 ➡️ Details: [Farmwelt](./Farmwelt)
 

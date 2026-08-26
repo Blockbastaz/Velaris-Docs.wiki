@@ -1,39 +1,81 @@
 # 🌾 Farmwelt
 
-> :information_source: **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln.
+> :information_source: **Was ist das?** Die **Farmwelt** ist die Ressourcen-Welt des Velaris Network — perfekt zum Farmen und Sammeln. Sie wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für alle da sind.
+
+---
+
+## 📌 Das Wichtigste
+
+| | |
+|:--|:--|
+| 🌍 **Welten** | Overworld · Nether · End |
+| 💰 **Währung** | Coins (+ Credits & Galaxy-Chips netzwerkweit) |
+| ⚔️ **PvP** | deaktiviert |
+| 🔄 **Reset** | alle 2 Wochen |
 
 ---
 
 ## 🔄 Reset
 
-Die Farmwelt wird regelmäßig zurückgesetzt, damit immer genug Ressourcen für alle da sind:
+Die Farmwelt wird regelmäßig zurückgesetzt:
 
 - **Rhythmus:** alle **2 Wochen**
 - **Tag:** Sonntag
 - **Uhrzeit:** 4:00 Uhr
+- Warnungen starten **30 Minuten** vorher
 
 > :warning: **Wichtig** — Nimm deine wertvollen Items vor dem Reset mit: Die Welt wird geleert.
 
 ---
 
+## 🌍 Welten & Regeln
+
+- **Overworld** (`farmwelt`) · **Nether** · **End**
+- **PvP deaktiviert** · Wither & Enderdrache spawnen nicht
+- **Keep-Inventory aus** — bei Tod verlierst du Items und wirst zum Citybuild geschickt
+- **Weltradius:** 7500 Blöcke · max. 20 Spieler pro Welt
+- Bei jedem Beitritt: **Random-Teleport** mit 5 Sekunden Schutz
+
+---
+
 ## 💼 Jobs
 
-Auch in der Farmwelt kannst du [Jobs](./Jobs) ausüben, um beim Farmen XP & Coins zu verdienen.
+Auch in der Farmwelt kannst du [Jobs](./Jobs) ausüben — **13 Berufe** für XP & Coins.
 
 ---
 
 ## 🛒 Handel
 
-- **Marktplatz** — Items direkt kaufen & verkaufen
+- **Marktplatz** — Kauf- & Verkaufsaufträge (➡️ [Marktplatz](./Marktplatz))
 - **Auktionshaus** — seltene Items versteigern
-
-➡️ Details: [Marktplatz](./Marktplatz)
+- **Trade-Level** — senkt Steuern & erhöht Anzeige-Priorität
 
 ---
 
 ## 🛡️ Clans
 
 Gründe oder tritt einem [Clan](./Clan-System) bei, um gemeinsam zu farmen und Belohnungen zu teilen.
+
+---
+
+## 📈 Booster & Wochenend-Events
+
+Netzwerkweite Booster für Job-XP, Job-Geld und Spawner. Wochenend-Events rotieren automatisch (Job-Wochenende, Spawner-Wochenende, Galaxy-Chips-Wochenende).
+
+---
+
+## 🎮 ChatGames & Belohnungen
+
+- **ChatGames** — Chat-Minispiele mit Coins & Ruhm
+- **Belohnungen** — Job-Meilensteine, Erfolge & Event-Belohnungen in `/belohnungen`
+
+---
+
+## 💤 AFK
+
+Bist du AFK, wirst du automatisch in die **AFK-Arena** verschoben.
+
+➡️ [AFK-Arena](./AFK-Arena)
 
 ---
 

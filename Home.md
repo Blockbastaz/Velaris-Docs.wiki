@@ -72,6 +72,8 @@ Das Wiki ist in Bereiche gegliedert, damit du schnell findest, was du suchst:
 - **Allgemein** — Start, Spielmodi, Währungen
 - **Spieler & Fortschritt** — Ränge, Upgrades, Jobs, Tages-Belohnungen
 - **Citybuild** — Plots, Spawner, Kisten, Marktplatz, Arena & mehr
+- **SMP** — Duels, Bounties, Bee-Dungeon, Mythic Pond & mehr
+- **Farmwelt** — Ressourcen, Handel, Booster & Reset
 
 ---
 

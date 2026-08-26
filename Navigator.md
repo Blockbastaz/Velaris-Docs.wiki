@@ -1,24 +1,25 @@
 # 🧭 Navigator
 
-> :information_source: **Was ist das?** Der **Navigator** ist dein zentrales Werkzeug, um zwischen Spielmodi und Bereichen zu wechseln.
+> :information_source: **Was ist das?** Der **Navigator** ist dein zentrales Werkzeug, um dich im Netzwerk zurechtzufinden. Je nachdem wo du bist, erfüllt er eine andere Aufgabe.
 
 ---
 
-## 📌 Was ist der Navigator?
+## 📍 Wo & was?
 
-Mit dem Navigator öffnest du ein Menü, über das du:
-
-- **Spielmodi wechseln** (Citybuild, SMP, Farmwelt)
-- **zur Lobby zurückkehren**
-- **Live-Spielerzahlen** der Bereiche sehen kannst
+| Spielmodus | Funktion |
+|:--|:--|
+| 💠 **Lobby** | Wechsel zwischen den Spielmodi (SMP, Citybuild) |
+| 🏙️ **Citybuild** | Teleport zur Farmwelt |
+| ⚔️ **SMP** | Teleport zwischen Overworld, Nether & End |
+| 🌾 **Farmwelt** | Teleport zwischen Overworld, Nether & End + Reset-Countdown |
 
 ---
 
 ## 🎮 Bedienung
 
-- **Öffnen:** `/navigator`
-- **In der Lobby:** zeigt die verfügbaren Spielmodi
-- **Im Citybuild/SMP:** Zugriff auf weitere Bereiche (z. B. Farmwelt)
+- **Öffnen:** `/navigator` (Aliase: `/nav`, `/welten`)
+- **In der Lobby:** auch über das Buch im Hotbar (Slot 5) oder die NPCs am Spawn
+- **Live-Spielerzahlen** der Bereiche werden angezeigt
 
 <!-- Bild: images/navigator-menue.png -->
 

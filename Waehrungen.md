@@ -1,6 +1,6 @@
 # 💰 Währungen
 
-> :information_source: **Was ist das?** Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck — hier ist der Überblick.
+> :information_source: **Was ist das?** Das Velaris Network nutzt mehrere Währungen. Jede hat ihren eigenen Zweck und Geltungsbereich — hier ist der Überblick.
 
 ---
 
@@ -8,8 +8,9 @@
 
 Die Standard-Währung des Netzwerks.
 
-- **Verdienen:** Jobs, Spawner, Handel, Arena, Tages-Belohnungen
-- **Ausgeben:** Upgrades, Spawner-Shop, Clan-Bank, Grundstücke
+- **Geltung:** Citybuild, SMP, Farmwelt
+- **Verdienen:** Jobs, Handel, Arena, Tages-Belohnungen, ChatGames
+- **Ausgeben:** Upgrades, Spawner, Clan-Bank, Grundstücke
 
 > :bulb: **Tipp** — Coins sind deine wichtigste Währung im Alltag.
 
@@ -17,7 +18,7 @@ Die Standard-Währung des Netzwerks.
 
 ## 💎 Credits
 
-Die Premium-Währung des Netzwerks.
+Die Premium-Währung des Netzwerks — **netzwerkweit** gültig.
 
 - **Darstellung:** Diamant-Symbol
 - **Nutzen:** Kistenpreise, Key-Käufe, einige Upgrades
@@ -43,19 +44,19 @@ Die Spezialwährung des **Citybuild**.
 
 Die Spezialwährung des **SMP** — das Gegenstück zu den Galaxy-Chips.
 
-- **Verdienen:** SMP-Aktivitäten & Belohnungen
-- **Ausgeben:** SMP-Galaxy-Kiste
+- **Verdienen:** AFK-Arena, ChatGames
+- **Ausgeben:** SMP-Kisten, Kits
 
 ---
 
 ## 📊 Überblick
 
-| Währung | Spielmodus | Darstellung | Zweck |
+| Währung | Geltung | Darstellung | Zweck |
 |:--|:--|:--|:--|
-| Coins | Überall | Münze | Alltag, Upgrades, Handel |
-| Credits | Überall | 💎 Diamant | Kisten, Premium-Inhalte |
+| Coins | Citybuild, SMP, Farmwelt | Münze | Alltag, Upgrades, Handel |
+| Credits | Netzwerkweit | 💎 Diamant | Kisten, Premium-Inhalte |
 | Galaxy-Chips | Citybuild | 🌌 | Spezial-Kisten, AFK-Belohnungen |
-| Azure | SMP | 🔷 | SMP-Spezial-Kisten |
+| Azure | SMP | 🔷 | SMP-Spezial-Kisten, Kits |
 
 ---
 

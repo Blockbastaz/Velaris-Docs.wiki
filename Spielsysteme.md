@@ -1,6 +1,6 @@
 # ⚙️ Spielsysteme
 
-> :information_source: **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick.
+> :information_source: **Übersicht** — Alle wichtigen Systeme des Velaris Network auf einen Blick, sortiert nach Spielmodus.
 
 ---
 
@@ -28,6 +28,13 @@
 | [SMP](./SMP) | Survival mit Duels, Kisten & Events |
 | [Duels](./SMP#duels) | 1v1-Kämpfe auf eigenen Karten |
 | [Kisten (SMP)](./Kisten) | Keys & Azure-Währung |
+| [AFK-Arena (SMP)](./AFK-Arena) | Passive Azure verdienen |
+| [Clan-System (SMP)](./Clan-System) | Clan-Bank, Ruhm & Clan-Krieg |
+| [Jobs (SMP)](./Jobs) | 5 Berufe für XP & Coins |
+| Bounties | Kopfgeld auf andere Spieler |
+| Bee-Dungeon | Saisonales Gruppen-Event |
+| Mythic Pond | Glücksspiel-Teich mit Wochen-Rotation |
+| Wochen-Kits | Rotierende Kauf-Kits (Credits/Azure) |
 
 ---
 
@@ -36,17 +43,20 @@
 | System | Beschreibung |
 |:--|:--|
 | [Farmwelt](./Farmwelt) | Ressourcen-Welt mit 2-Wochen-Reset |
-| [Jobs (Farmwelt)](./Farmwelt#jobs) | Berufe für XP & Coins |
-| [Marktplatz (Farmwelt)](./Farmwelt#handel) | Handel & Auktionshaus |
+| [Jobs (Farmwelt)](./Jobs) | 13 Berufe für XP & Coins |
+| [Marktplatz (Farmwelt)](./Marktplatz) | Kauf-/Verkaufsaufträge & Trade-Level |
+| [Clan-System (Farmwelt)](./Clan-System) | Gemeinsamer Fortschritt & Clan-Bank |
+| Booster & Wochenend-Events | XP-/Spawner-/Chips-Boosts |
 
 ---
 
-## 🧍 Spieler & Fortschritt
+## 🧍 Spieler & Fortschritt (netzwerkweit)
 
 | System | Beschreibung |
 |:--|:--|
 | [Ränge](./Ränge) | VIP bis MASTER |
 | [Währungen](./Waehrungen) | Coins, Credits, Galaxy-Chips & Azure |
+| [Commands](./Commands) | Alle wichtigen Befehle |
 
 ---
 

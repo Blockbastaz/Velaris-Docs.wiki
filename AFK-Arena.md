@@ -1,21 +1,23 @@
 # 💤 AFK-Arena
 
-> :information_source: **Was ist das?** In der **AFK-Arena** verdienst du automatisch **Galaxy-Chips** — passiv, während du AFK bist.
+> :information_source: **Was ist das?** In der **AFK-Arena** verdienst du automatisch passiv — während du AFK bist. Die Arena gibt es im **Citybuild** und im **SMP**; nur die Währung unterscheidet sich.
 
 ---
 
-## 📌 Zugang
+## 📍 Wo verfügbar?
 
-- Über das **Portal** am Spawn
-- Oder mit dem Befehl **`/afk`**
+| Spielmodus | Währung | Zugang |
+|:--|:--|:--|
+| 🏙️ **Citybuild** | 🌌 Galaxy-Chips | Portal am Spawn oder `/afk` |
+| ⚔️ **SMP** | 🔷 Azure | Portal am Spawn oder `/afk` |
 
-<!-- Bild: images/afk-arena.png -->
+> :bulb: **Tipp** — Die Belohnung pro Minute ist in beiden Modi identisch, nur die ausgezahlte Währung ist eine andere.
 
 ---
 
 ## 🌌 Belohnungen (pro Minute)
 
-| Rang | Galaxy-Chips / Minute |
+| Rang | Chips (Citybuild) / Azure (SMP) |
 |:--|--:|
 | Spieler | 5 |
 | VIP | 7 |

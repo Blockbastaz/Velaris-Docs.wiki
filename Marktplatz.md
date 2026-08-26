@@ -1,6 +1,17 @@
 # 🛒 Marktplatz & Auktionshaus
 
-> :information_source: **Was ist das?** Der **Marktplatz** ist dein Handelsplatz im Citybuild — für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items.
+> :information_source: **Was ist das?** Der **Marktplatz** ist dein Handelsplatz für Kauf- und Verkaufsaufträge. Im **Auktionshaus** versteigerst du seltene Items. Beide Systeme sind nicht überall verfügbar.
+
+---
+
+## 📍 Wo verfügbar?
+
+| System | Citybuild | SMP | Farmwelt |
+|:--|:--|:--|:--|
+| 🛍️ **Marktplatz** | ✅ | ➖ | ✅ |
+| 🔨 **Auktionshaus** | ✅ | ✅ | ✅ |
+
+> :bulb: **Tipp** — Im SMP gibt es statt des Marktplatzes den **Admin-Shop** (festes Kauf-/Verkaufsmenü, `/shop`).
 
 ---
 
@@ -18,6 +29,8 @@ Im Marktplatz erstellst du **Kauf- und Verkaufsaufträge**:
 
 - Max. **12 aktive Aufträge** pro Spieler
 - Max. **10.000 Items** pro Auftrag
+- Max. **1.000.000 Coins** pro Item
+- Basis-Steuer: **1 %** (sinkt mit deinem Handelslevel)
 
 ---
 
@@ -38,7 +51,9 @@ Im Auktionshaus gibt es zwei Möglichkeiten:
 | 24 Stunden | 1.500 | 4,5 % |
 | 48 Stunden | 1.700 | 5,0 % |
 
-> :hourglass: **Hinweis** — Ein Gebot in den letzten 5 Minuten verlängert die Auktion.
+> :hourglass: **Hinweis** — Ein Gebot in den letzten 5 Minuten verlängert die Auktion um 5 Minuten.
+>
+> :moneybag: **Steuern** — Verkäufer zahlen 3 %, Käufer 2 %. Max. 5 aktive Auktionen pro Spieler.
 
 ---
 
@@ -54,7 +69,7 @@ Dein Handelslevel verbessert deine Konditionen:
 | 7 | Marktexperte | 30 % |
 | 10 | Handelslegende | 50 % |
 
-> :bulb: **Tipp** — Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote.
+> :bulb: **Tipp** — Höhere Level bringen außerdem **Anzeigepriorität** für deine Angebote und Coin-Belohnungen beim Aufstieg.
 
 ---
 

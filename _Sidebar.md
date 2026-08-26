@@ -10,8 +10,10 @@
 <details open>
 <summary>🗺️ <b>Spielmodi</b></summary>
 
+- [Citybuild](./Citybuild)
 - [SMP](./SMP)
 - [Farmwelt](./Farmwelt)
+- [Lobby](./Lobby)
 
 </details>
 
