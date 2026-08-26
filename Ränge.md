@@ -4,16 +4,17 @@
 
 > :shopping_cart: **Shop** — Alle Ränge erhältst du im **Shop** — erreichbar über `/shop` oder im Discord.
 
+> :warning: **Temporäre Ränge** — **VIP** (1 Woche) und **MVIP++** (1 Woche oder 1 Monat) sind Abo-Ränge, die regelmäßig verlängert werden. Daher erhalten sie **keine** Plot-, Enderchest- oder Home-Erweiterungen: Diese lassen sich beim Rangablauf nicht zurücknehmen, ohne dass Spieler Items oder Bauten verlieren. Home-/Plot-Vorteile gibt es erst ab den **permanenten** Rängen (VIP+, MVIP, MVIP+, MASTER).
+
 <!-- Bild: images/raenge-uebersicht.png -->
 
 ---
 
 ## ⭐ VIP — 4,99 €
 
-Der perfekte Einstieg in mehr Komfort.
+Der perfekte Einstieg in mehr Komfort. *(temporärer Rang · 1 Woche)*
 
 - Farbiger Chat-Prefix
-- +2 zusätzliche Homes
 - Cosmetics (`/hat`)
 - 5 % Rabatt im Shop
 - Tägliche Bonus-Kiste
@@ -74,10 +75,9 @@ Premium-Komfort mit vollem Funktionsumfang.
 
 ## 👑 MVIP++ — 29,99 €
 
-Das Maximum an Style und Belohnungen.
+Das Maximum an Style und Belohnungen. *(temporärer Rang · 1 Woche oder 1 Monat)*
 
 - Alle MVIP+-Vorteile
-- +12 zusätzliche Homes
 - 25 % Rabatt im Shop
 - Exklusiver Rang-Glow
 - Eigene Leave-Nachricht
